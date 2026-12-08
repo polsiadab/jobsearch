@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:53+00:00",
+ "generated": "2026-12-08T20:55+00:00",
  "sources": [
   {
    "source": "USAJobs",
@@ -11,16 +11,6 @@
    "ok": true,
    "fetched": 21,
    "kept": 21
-  },
-  {
-   "source": "Texas Association of Counties - County Careers",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://imis.county.org/iMIS/TACMember/Job-Roundup/Job_Roundup.aspx"
-  },
-  {
-   "source": "Esri Community GIS Jobs",
-   "ok": false,
-   "error": "no links matched link_pattern; the page layout may have changed"
   }
  ],
  "jobs": [
@@ -75,7 +65,7 @@
    "title": "Marketing & Events Coordinator",
    "organization": "",
    "locations": [
-    "ARLINGTON, TX"
+    "Arlington, TX"
    ],
    "remote": false,
    "pay_min": 59390,
@@ -143,7 +133,7 @@
    "title": "Air Quality Conformity Analyst",
    "organization": "",
    "locations": [
-    "All positions are located in San Antonio, Texas"
+    "San Antonio, TX"
    ],
    "remote": false,
    "pay_min": null,
@@ -185,7 +175,7 @@
    "title": "Executive Director",
    "organization": "",
    "locations": [
-    "Kurth Drive Lufkin, Texas"
+    "Lufkin, TX"
    ],
    "remote": false,
    "pay_min": null,
@@ -231,7 +221,7 @@
    "title": "Intern- Fiscal Management & Project Support",
    "organization": "",
    "locations": [
-    "ARLINGTON, TX"
+    "Arlington, TX"
    ],
    "remote": false,
    "pay_min": 35568,
@@ -255,7 +245,7 @@
    "title": "Senior Administrative Assistant \u2013 Transportation Department",
    "organization": "",
    "locations": [
-    "ARLINGTON, TX"
+    "Arlington, TX"
    ],
    "remote": false,
    "pay_min": 49022,
@@ -364,7 +354,7 @@
    "title": "Executive Director",
    "organization": "",
    "locations": [
-    "Houston, Texas"
+    "Houston, TX"
    ],
    "remote": false,
    "pay_min": null,
@@ -387,7 +377,7 @@
    "title": "Principal Planner- Air Quality",
    "organization": "",
    "locations": [
-    "Experience working with agencies such as Environmental Protection Agency, Texas"
+    "Environmental Protection Agency, TX"
    ],
    "remote": false,
    "pay_min": 95000,
@@ -410,7 +400,7 @@
    "title": "Alamo Area: Short-Range Transportation Planner",
    "organization": "",
    "locations": [
-    "Street San Antonio, TX"
+    "San Antonio, TX"
    ],
    "remote": false,
    "pay_min": null,
@@ -453,7 +443,7 @@
    "title": "TRANSPORTATION PLANNING PROGRAM MANAGER",
    "organization": "",
    "locations": [
-    "Street San Antonio, TX"
+    "San Antonio, TX"
    ],
    "remote": false,
    "pay_min": null,
