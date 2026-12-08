@@ -1,0 +1,17 @@
+name: Probe sources (temporary)
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"
+          for t in cityoffortworth fortworth fortworthtexas cityoffortworthtx fortworthtx cfw; do
+            echo "GH $t: $(curl -s -o /dev/null -w '%{http_code}' https://boards-api.greenhouse.io/v1/boards/$t/jobs)"; done
+          curl -sL -A "$UA" https://www.fortworthtexas.gov/job-board | grep -oiE '(boards|job-boards)(-api)?\.greenhouse\.io[^"'"'"' ]*|gh_jid|greenhouse[^"'"'"' ]{0,80}' | sort -u | head
+          for h in careers.cpsenergy.com careers.hhs.texas.gov; do
+            echo "SF $h: $(curl -s -A "$UA" "https://$h/services/rss/job/?locale=en_US&keywords=GIS" | head -c 300)"; done
+          for w in "austintexas.wd5.myworkdayjobs.com/austintexas/COA_Careers" "dallascityhall.wd5.myworkdayjobs.com/dallascityhall/CODCareers" "tamus.wd1.myworkdayjobs.com/tamus/System-wide_External"; do
+            host=${w%%/*}; rest=${w#*/}
+            echo "WD $w: $(curl -s -X POST -H 'Content-Type: application/json' -H 'Accept: application/json' -d '{"appliedFacets":{},"limit":3,"offset":0,"searchText":"GIS"}' https://$host/wday/cxs/$rest/jobs | head -c 300)"; done
+          for h in austintexas.wd5.myworkdayjobs.com careers.cpsenergy.com careers.hhs.texas.gov; do echo "ROBOTS $h:"; curl -s -A "$UA" https://$h/robots.txt | head -15; done

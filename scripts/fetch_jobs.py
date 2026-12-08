@@ -12,7 +12,8 @@ import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse, quote
+from urllib.robotparser import RobotFileParser
 from xml.etree import ElementTree
 
 import requests
@@ -28,6 +29,33 @@ HEADERS = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.9",
 }
+
+
+# --- robots.txt: skip any URL a site asks crawlers not to fetch ---
+_robots_cache = {}
+
+
+def allowed_by_robots(url):
+    parts = urlparse(url)
+    base = f"{parts.scheme}://{parts.netloc}"
+    if base not in _robots_cache:
+        rp = RobotFileParser()
+        try:
+            resp = requests.get(base + "/robots.txt", headers=HEADERS, timeout=TIMEOUT)
+            rp.parse(resp.text.splitlines() if resp.status_code == 200 else [])
+        except requests.RequestException:
+            rp.parse([])  # no robots.txt reachable: treat as allowed
+        _robots_cache[base] = rp
+    return _robots_cache[base].can_fetch("*", url)
+
+
+def polite_get(url, **kwargs):
+    """GET that refuses URLs disallowed by robots.txt."""
+    if not allowed_by_robots(url):
+        raise RuntimeError(f"robots.txt disallows {url}")
+    resp = requests.get(url, headers=HEADERS, timeout=TIMEOUT, **kwargs)
+    resp.raise_for_status()
+    return resp
 
 
 # --- Small text helpers ---
@@ -158,10 +186,8 @@ def fetch_usajobs(cfg):
 
 
 # --- RSS boards: standard <item> elements ---
-def fetch_rss(board):
-    resp = requests.get(board["url"], headers=HEADERS, timeout=TIMEOUT)
-    resp.raise_for_status()
-    root = ElementTree.fromstring(resp.content)
+def fetch_rss(board, url=None):
+    root = ElementTree.fromstring(polite_get(url or board["url"]).content)
     items = root.findall(".//item")
     if not items:
         raise RuntimeError("feed has no items")
@@ -181,9 +207,7 @@ def fetch_html(board, url=None, link_pattern=None):
     jobs, seen = [], set()
 
     for _ in range(board.get("max_pages", 3)):
-        resp = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
-        resp.raise_for_status()
-        soup = BeautifulSoup(resp.text, "html.parser")
+        soup = BeautifulSoup(polite_get(url).text, "html.parser")
 
         for a in soup.find_all("a", href=True):
             href = urljoin(url, a["href"])
@@ -211,9 +235,7 @@ def fetch_html(board, url=None, link_pattern=None):
 # --- Optional detail pass: open each posting to get pay, location and full text ---
 def enrich_from_detail(job, board):
     try:
-        resp = requests.get(job["url"], headers=HEADERS, timeout=TIMEOUT)
-        resp.raise_for_status()
-        soup = BeautifulSoup(resp.text, "html.parser")
+        soup = BeautifulSoup(polite_get(job["url"]).text, "html.parser")
         main = soup.find("main") or soup.find("article") or soup.body or soup
         text = clean_text(main.get_text(" "))[:6000]
     except Exception:
@@ -264,7 +286,89 @@ def board_job(board, title, url, summary, posted):
     }
 
 
-def fetch_board(board):
+# --- Workday career sites (many cities, Texas A&M System incl. TDEM): public search JSON ---
+def fetch_workday(board, terms):
+    host, tenant, site = board["host"], board["tenant"], board["site"]
+    api = f"https://{host}/wday/cxs/{tenant}/{site}"
+    if not allowed_by_robots(f"https://{host}/{site}"):
+        raise RuntimeError("robots.txt disallows this Workday site")
+    postings = {}
+
+    # One search per term; Workday returns 20 per page
+    for term in board.get("search_terms", terms):
+        for offset in range(0, 100, 20):
+            resp = requests.post(f"{api}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term},
+                                 headers={**HEADERS, "Accept": "application/json", "Content-Type": "application/json"}, timeout=TIMEOUT)
+            resp.raise_for_status()
+            batch = resp.json().get("jobPostings", [])
+            for p in batch:
+                postings.setdefault(p["externalPath"], p)
+            if len(batch) < 20:
+                break
+
+    # Open each posting for the full description (pay, duties); cap to stay polite
+    jobs = []
+    for path, p in list(postings.items())[:80]:
+        text, location = "", p.get("locationsText", "")
+        try:
+            info = requests.get(f"{api}{path}", headers={**HEADERS, "Accept": "application/json"}, timeout=TIMEOUT).json()["jobPostingInfo"]
+            text = clean_text(info.get("jobDescription", ""))
+            location = info.get("location", location)
+        except Exception:
+            pass
+        job = board_job(board, p["title"], f"https://{host}/{site}{path}", text[:6000], p.get("postedOn", ""))
+        job["organization"] = board.get("organization", board["name"])
+        if location and "location" not in location.lower():
+            job["locations"] = [f"{location}, TX" if "TX" not in location and "Texas" not in location else location]
+        jobs.append(job)
+    return jobs
+
+
+# --- Greenhouse job boards (e.g. City of Fort Worth): official public API ---
+def fetch_greenhouse(board, terms):
+    resp = requests.get(f"https://boards-api.greenhouse.io/v1/boards/{board['token']}/jobs", params={"content": "true"}, timeout=TIMEOUT)
+    resp.raise_for_status()
+    jobs = []
+    for g in resp.json().get("jobs", []):
+        text = clean_text(BeautifulSoup(g.get("content", ""), "html.parser").get_text())  # content is HTML-escaped HTML
+        job = board_job(board, g["title"], g["absolute_url"], text[:6000], (g.get("updated_at") or "")[:10])
+        job["organization"] = board.get("organization", board["name"])
+        if g.get("location", {}).get("name"):
+            job["locations"] = [g["location"]["name"]]
+        jobs.append(job)
+    return jobs
+
+
+# --- SAP SuccessFactors career sites (CPS Energy, Texas HHS): keyword RSS feed ---
+def fetch_successfactors(board, terms):
+    jobs = {}
+    for term in board.get("search_terms", terms):
+        url = f"https://{board['host']}/services/rss/job/?locale=en_US&keywords={quote(term)}"
+        try:
+            for job in fetch_rss(board, url):
+                jobs.setdefault(job["url"], job)
+        except RuntimeError as exc:
+            if "no items" not in str(exc):
+                raise
+    for job in jobs.values():
+        job["organization"] = board.get("organization", board["name"])
+        # Titles look like "GIS Specialist (San Antonio, TX, US, 78215)": split out the place
+        m = re.match(r"(.+?)\s*\(([^,()]+),\s*([A-Z]{2})[^)]*\)\s*$", job["title"])
+        if m:
+            job["title"], job["locations"] = m.group(1), [f"{m.group(2)}, {m.group(3)}"]
+    return list(jobs.values())
+
+
+PLATFORMS = {"workday": fetch_workday, "greenhouse": fetch_greenhouse, "successfactors": fetch_successfactors}
+
+
+def fetch_board(board, terms=()):
+    if board["type"] in PLATFORMS:
+        return PLATFORMS[board["type"]](board, terms)
+    return fetch_classic_board(board)
+
+
+def fetch_classic_board(board):
     """Try the board's main method, then its HTML fallback, then optionally open each posting."""
     try:
         jobs = fetch_rss(board) if board["type"] == "rss" else fetch_html(board)
@@ -291,7 +395,7 @@ def main():
     for board in config["boards"]:
         if not board.get("enabled", True):
             continue
-        sources.append((board["name"], lambda b=board: fetch_board(b), board.get("require_keyword", False)))
+        sources.append((board["name"], lambda b=board: fetch_board(b, config.get("search_terms", ["GIS"])), board.get("require_keyword", False)))
 
     for name, fetcher, require_keyword in sources:
         try:
