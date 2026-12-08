@@ -25,7 +25,7 @@ CONFIG_PATH = ROOT / "config.json"
 OUTPUT_PATH = ROOT / "docs" / "data" / "jobs.json"
 TIMEOUT = 30
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+    "User-Agent": "gov-job-matcher/1.0 (personal job search; +https://github.com/polsiadab/jobsearch)",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.9",
 }
@@ -298,7 +298,7 @@ def fetch_workday(board, terms):
     for term in board.get("search_terms", terms):
         for offset in range(0, 100, 20):
             resp = requests.post(f"{api}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term},
-                                 headers={**HEADERS, "Accept": "application/json", "Content-Type": "application/json"}, timeout=TIMEOUT)
+                                 headers={**HEADERS, "Accept": "application/json"}, timeout=TIMEOUT)
             resp.raise_for_status()
             batch = resp.json().get("jobPostings", [])
             for p in batch:
@@ -339,11 +339,12 @@ def fetch_greenhouse(board, terms):
     return jobs
 
 
-# --- SAP SuccessFactors career sites (CPS Energy, Texas HHS): keyword RSS feed ---
+# --- SAP SuccessFactors career sites (CPS Energy, Texas HHS): keyword feed at /feeds/<term>/
+# (their /services/ RSS path is blocked in robots.txt, so it isn't used) ---
 def fetch_successfactors(board, terms):
     jobs = {}
     for term in board.get("search_terms", terms):
-        url = f"https://{board['host']}/services/rss/job/?locale=en_US&keywords={quote(term)}"
+        url = f"https://{board['host']}/feeds/{quote(term)}/?locale=en_US"
         try:
             for job in fetch_rss(board, url):
                 jobs.setdefault(job["url"], job)

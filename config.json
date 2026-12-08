@@ -18,6 +18,14 @@
       }
     ]
   },
+  "search_terms": [
+    "GIS",
+    "geospatial",
+    "addressing",
+    "9-1-1",
+    "mapping",
+    "emergency management"
+  ],
   "boards": [
     {
       "name": "Texas Regional Councils (COGs)",
@@ -55,6 +63,61 @@
       "max_pages": 2,
       "enabled": false,
       "_note": "Disabled: Esri Community pages load jobs with JavaScript, so there's nothing to scrape"
+    },
+    {
+      "name": "City of Austin (incl. Austin Energy, Austin Water)",
+      "type": "workday",
+      "host": "austintexas.wd5.myworkdayjobs.com",
+      "tenant": "austintexas",
+      "site": "COA_Careers",
+      "organization": "City of Austin",
+      "sector": "City Government",
+      "default_location": "Austin, TX"
+    },
+    {
+      "name": "City of Dallas (incl. Dallas Water Utilities)",
+      "type": "workday",
+      "host": "dallascityhall.wd5.myworkdayjobs.com",
+      "tenant": "dallascityhall",
+      "site": "CODCareers",
+      "organization": "City of Dallas",
+      "sector": "City Government",
+      "default_location": "Dallas, TX"
+    },
+    {
+      "name": "Texas A&M System (TDEM, TEEX, Forest Service)",
+      "type": "workday",
+      "host": "tamus.wd1.myworkdayjobs.com",
+      "tenant": "tamus",
+      "site": "System-wide_External",
+      "organization": "Texas A&M University System",
+      "sector": "State Government",
+      "default_location": "Texas"
+    },
+    {
+      "name": "City of Fort Worth",
+      "type": "greenhouse",
+      "token": "cityoffortworth",
+      "organization": "City of Fort Worth",
+      "sector": "City Government",
+      "default_location": "Fort Worth, TX",
+      "require_keyword": true
+    },
+    {
+      "name": "CPS Energy",
+      "type": "successfactors",
+      "host": "careers.cpsenergy.com",
+      "organization": "CPS Energy",
+      "sector": "Utility",
+      "default_location": "San Antonio, TX"
+    },
+    {
+      "name": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+      "type": "successfactors",
+      "host": "careers.hhs.texas.gov",
+      "organization": "Texas HHS",
+      "sector": "State Government",
+      "default_location": "Texas"
     }
   ],
   "scoring": {
