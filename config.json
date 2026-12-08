@@ -37,7 +37,9 @@
       "link_pattern": "(?i)job|posting|career|\\.pdf",
       "sector": "County Government",
       "default_location": "Texas",
-      "require_keyword": true
+      "require_keyword": true,
+      "enabled": false,
+      "_note": "Disabled: site returns 403 to GitHub's servers"
     },
     {
       "name": "Esri Community GIS Jobs",
@@ -50,7 +52,9 @@
       "sector": "Mixed",
       "default_location": "",
       "require_keyword": false,
-      "max_pages": 2
+      "max_pages": 2,
+      "enabled": false,
+      "_note": "Disabled: Esri Community pages load jobs with JavaScript, so there's nothing to scrape"
     }
   ],
   "scoring": {

@@ -227,16 +227,31 @@ def enrich_from_detail(job, board):
     return fresh
 
 
+STREET_WORDS = {"drive", "dr", "street", "st", "avenue", "ave", "road", "rd", "blvd", "suite", "lane", "ln", "hwy", "parkway", "pkwy", "way", "texas", "the", "in", "of", "located"}
+
+
+def find_texas_city(text):
+    """Return the first 'City, TX' mention, skipping street-address fragments like 'Kurth Drive Lufkin'."""
+    for m in re.finditer(r"\b((?:[A-Za-z]+ ){0,2}[A-Za-z]+),\s*(?:TX|Texas)\b", text):
+        words = m.group(1).split()
+        # Drop leading words up to and including any street/filler word
+        while words and any(w.lower() in STREET_WORDS for w in words):
+            words = words[1:]
+        if words and words[0][0].isupper():
+            return " ".join(words).title() + ", TX"
+    return None
+
+
 def board_job(board, title, url, summary, posted):
     """Build the common job shape for a non-USAJobs board."""
     pay_min, pay_max = parse_pay_from_text(f"{title} {summary}")
-    loc_match = re.search(r"\b([A-Z][a-zA-Z .]+),\s*(TX|Texas)\b", summary)
+    loc_match = find_texas_city(summary)
     return {
         "id": f"{board['name']}|{url}",
         "source": board["name"],
         "title": title,
         "organization": "",
-        "locations": [loc_match.group(0)] if loc_match else ([board["default_location"]] if board.get("default_location") else []),
+        "locations": [loc_match] if loc_match else ([board["default_location"]] if board.get("default_location") else []),
         "remote": bool(re.search(r"(?i)\bremote\b", summary)),
         "pay_min": pay_min,
         "pay_max": pay_max,
@@ -274,6 +289,8 @@ def main():
     if config["usajobs"].get("enabled"):
         sources.append(("USAJobs", lambda: fetch_usajobs(config["usajobs"]), False))
     for board in config["boards"]:
+        if not board.get("enabled", True):
+            continue
         sources.append((board["name"], lambda b=board: fetch_board(b), board.get("require_keyword", False)))
 
     for name, fetcher, require_keyword in sources:
