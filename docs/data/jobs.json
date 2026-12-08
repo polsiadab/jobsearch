@@ -1,0 +1,240 @@
+{
+ "generated": "2026-12-08T20:51+00:00",
+ "sources": [
+  {
+   "source": "USAJobs",
+   "ok": false,
+   "error": "USAJOBS_API_KEY / USAJOBS_EMAIL secrets are not set"
+  },
+  {
+   "source": "Texas Regional Councils (COGs)",
+   "ok": true,
+   "fetched": 10,
+   "kept": 10
+  },
+  {
+   "source": "Texas Association of Counties - County Careers",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://imis.county.org/iMIS/TACMember/Job-Roundup/Job_Roundup.aspx"
+  },
+  {
+   "source": "Esri Community GIS Jobs",
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://community.esri.com/en/t5/gis-jobs-questions/bd-p/gis-jobs-questions"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/building-engineer-aacog/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Building Engineer-AACOG",
+   "organization": "",
+   "locations": [
+    "San Antonio, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/building-engineer-aacog/",
+   "summary": "Building Engineer-AACOG 2700 Northeast Loop 410 suite 101, San Antonio, TX 78217, USA Read More",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/director-of-data-analytics-research/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Director of Data Analytics & Research",
+   "organization": "",
+   "locations": [
+    "Houston, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/director-of-data-analytics-research/",
+   "summary": "Director of Data Analytics & Research 100/120 Timmons Lane, Houston, TX 77027, USA Read More",
+   "score": 0,
+   "matched_terms": [
+    "-director"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/air-quality-conformity-analyst/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Air Quality Conformity Analyst",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/air-quality-conformity-analyst/",
+   "summary": "Air Quality Conformity Analyst Read More",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/public-involvement-manager/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Public Involvement Manager",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/public-involvement-manager/",
+   "summary": "Public Involvement Manager Read More",
+   "score": 0,
+   "matched_terms": [
+    "-manager"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/executive-director-2/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Executive Director",
+   "organization": "",
+   "locations": [
+    "Lufkin, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/executive-director-2/",
+   "summary": "Executive Director 1405 Kurth Drive, Lufkin, TX, USA Read More",
+   "score": 0,
+   "matched_terms": [
+    "-director"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/director-of-finance/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Director of Finance",
+   "organization": "",
+   "locations": [
+    "Lufkin, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/director-of-finance/",
+   "summary": "Director of Finance 1405 Kurth Dr, Lufkin, TX 75904, USA Read More",
+   "score": 0,
+   "matched_terms": [
+    "-director"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/intern-fiscal-management-project-support/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Intern- Fiscal Management & Project Support",
+   "organization": "",
+   "locations": [
+    "Arlington, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/intern-fiscal-management-project-support/",
+   "summary": "Intern- Fiscal Management & Project Support 616 Six Flags Drive, Arlington, TX, USA Read More",
+   "score": 0,
+   "matched_terms": [
+    "-intern"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/senior-administrative-assistant-transportation-department/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Senior Administrative Assistant \u2013 Transportation Department",
+   "organization": "",
+   "locations": [
+    "Arlington, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/senior-administrative-assistant-transportation-department/",
+   "summary": "Senior Administrative Assistant \u2013 Transportation Department 616 Six Flags Drive, Arlington, TX, USA Read More",
+   "score": 0,
+   "matched_terms": [
+    "-senior"
+   ],
+   "sector": "Transportation"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/marketing-events-coordinator/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Marketing & Events Coordinator",
+   "organization": "",
+   "locations": [
+    "Arlington, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/marketing-events-coordinator/",
+   "summary": "Marketing & Events Coordinator 616 Six Flags Drive, Arlington, TX, USA Read More",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/accountant/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Accountant",
+   "organization": "",
+   "locations": [
+    "Waco, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/accountant/",
+   "summary": "Accountant 1514 S New Rd, Waco, TX 76711, USA Read More",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Regional Government"
+  }
+ ]
+}
