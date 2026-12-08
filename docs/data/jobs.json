@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:21+00:00",
+ "generated": "2026-12-08T21:24+00:00",
  "sources": [
   {
    "source": "USAJobs",
@@ -16,17 +16,17 @@
   {
    "source": "City of Austin (incl. Austin Energy, Austin Water)",
    "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://austintexas.wd5.myworkdayjobs.com/wday/cxs/austintexas/COA_Careers/jobs"
+   "error": "429 Client Error: Too Many Requests for url: https://austintexas.wd5.myworkdayjobs.com/COA_Careers/siteMap.xml"
   },
   {
    "source": "City of Dallas (incl. Dallas Water Utilities)",
    "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://dallascityhall.wd5.myworkdayjobs.com/wday/cxs/dallascityhall/CODCareers/jobs"
+   "error": "429 Client Error: Too Many Requests for url: https://dallascityhall.wd5.myworkdayjobs.com/CODCareers/siteMap.xml"
   },
   {
    "source": "Texas A&M System (TDEM, TEEX, Forest Service)",
    "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://tamus.wd1.myworkdayjobs.com/wday/cxs/tamus/System-wide_External/jobs"
+   "error": "429 Client Error: Too Many Requests for url: https://tamus.wd1.myworkdayjobs.com/System-wide_External/siteMap.xml"
   },
   {
    "source": "City of Fort Worth",
@@ -1677,28 +1677,6 @@
    "sector": "Federal"
   },
   {
-   "id": "usajobs-893942300",
-   "source": "USAJobs",
-   "title": "Meteorologist",
-   "organization": "Department of Agriculture - Office of the Chief Economist",
-   "locations": [
-    "Washington, District of Columbia"
-   ],
-   "remote": false,
-   "pay_min": 102415,
-   "pay_max": 133142,
-   "grade": "GS-12/12",
-   "posted": "2026-11-23",
-   "closes": "2026-12-11",
-   "url": "https://www.usajobs.gov:443/job/893942300",
-   "summary": "Applicants must meet all qualifications and eligibility requirements by the closing date of the announcement including specialized experience and/or education, as defined below. Minimum Qualifications: Applicants must meet the Specialized Experience and/or Education requirements as shown below. If qualifying based on experience, your application or resume must clearly show that you possess the specialized experience requirements. Specialized experience is defined as experience that is typically in or related to the work of the position to be filled and has equipped you with the particular know",
-   "score": 2,
-   "matched_terms": [
-    "training"
-   ],
-   "sector": "Federal"
-  },
-  {
    "id": "usajobs-895424000",
    "source": "USAJobs",
    "title": "Archeologist- Field Unit Local Hiring Authority (FUL)",
@@ -1714,6 +1692,28 @@
    "closes": "2026-12-10",
    "url": "https://www.usajobs.gov:443/job/895424000",
    "summary": "All qualifications must be met by the closing date of this announcement-12/10/2026-unless otherwise stated in this vacancy announcement. All candidates must also meet Time-in-Grade requirements. To receive credit for experience, your resume MUST state either \"full-time\" (or \"40 hours a week\") or \"part-time\" with the number of hours worked per week to ensure proper crediting of specialized experience. Failure to adequately provide information needed to determine number of hours worked in each position may result in that time not being credited when evaluating qualifying experience. For periods ",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-893942300",
+   "source": "USAJobs",
+   "title": "Meteorologist",
+   "organization": "Department of Agriculture - Office of the Chief Economist",
+   "locations": [
+    "Washington, District of Columbia"
+   ],
+   "remote": false,
+   "pay_min": 102415,
+   "pay_max": 133142,
+   "grade": "GS-12/12",
+   "posted": "2026-11-23",
+   "closes": "2026-12-11",
+   "url": "https://www.usajobs.gov:443/job/893942300",
+   "summary": "Applicants must meet all qualifications and eligibility requirements by the closing date of the announcement including specialized experience and/or education, as defined below. Minimum Qualifications: Applicants must meet the Specialized Experience and/or Education requirements as shown below. If qualifying based on experience, your application or resume must clearly show that you possess the specialized experience requirements. Specialized experience is defined as experience that is typically in or related to the work of the position to be filled and has equipped you with the particular know",
    "score": 2,
    "matched_terms": [
     "training"
