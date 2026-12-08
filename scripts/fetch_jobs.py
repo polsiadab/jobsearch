@@ -23,7 +23,11 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "config.json"
 OUTPUT_PATH = ROOT / "docs" / "data" / "jobs.json"
 TIMEOUT = 30
-BROWSER_UA = "Mozilla/5.0 (compatible; gov-job-matcher/1.0; personal job search)"
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+}
 
 
 # --- Small text helpers ---
@@ -155,7 +159,7 @@ def fetch_usajobs(cfg):
 
 # --- RSS boards: standard <item> elements ---
 def fetch_rss(board):
-    resp = requests.get(board["url"], headers={"User-Agent": BROWSER_UA}, timeout=TIMEOUT)
+    resp = requests.get(board["url"], headers=HEADERS, timeout=TIMEOUT)
     resp.raise_for_status()
     root = ElementTree.fromstring(resp.content)
     items = root.findall(".//item")
@@ -170,29 +174,57 @@ def fetch_rss(board):
     return jobs
 
 
-# --- HTML boards: collect links whose URL matches link_pattern ---
+# --- HTML boards: collect links whose URL matches link_pattern, following "next page" links ---
 def fetch_html(board, url=None, link_pattern=None):
     url = url or board["url"]
     pattern = re.compile(link_pattern or board["link_pattern"])
-    resp = requests.get(url, headers={"User-Agent": BROWSER_UA}, timeout=TIMEOUT)
-    resp.raise_for_status()
-    soup = BeautifulSoup(resp.text, "html.parser")
-
     jobs, seen = [], set()
-    for a in soup.find_all("a", href=True):
-        href = urljoin(url, a["href"])
-        title = clean_text(a.get_text())
-        # Skip nav links, duplicates, and anchors with no readable title
-        if not pattern.search(href) or href in seen or len(title) < 6:
-            continue
-        seen.add(href)
-        # Use the surrounding block's text as a summary (often holds org, pay, location)
-        container = a.find_parent(["li", "tr", "article", "div"])
-        summary = clean_text(container.get_text(" ")) if container else ""
-        jobs.append(board_job(board, title, href, summary[:1500], ""))
+
+    for _ in range(board.get("max_pages", 3)):
+        resp = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "html.parser")
+
+        for a in soup.find_all("a", href=True):
+            href = urljoin(url, a["href"])
+            title = clean_text(a.get_text())
+            # Skip nav links, duplicates, and anchors with no readable title
+            if not pattern.search(href) or href in seen or len(title) < 6:
+                continue
+            seen.add(href)
+            # Use the surrounding block's text as a summary (often holds org, pay, location)
+            container = a.find_parent(["li", "tr", "article"])
+            summary = clean_text(container.get_text(" ")) if container else ""
+            jobs.append(board_job(board, title, href, summary[:1500], ""))
+
+        # Find a "next page" link; stop when there isn't one
+        nxt = soup.find("a", rel="next") or soup.find("a", string=re.compile(r"(?i)^\s*(next|»|›)"))
+        if not nxt or not nxt.get("href"):
+            break
+        url = urljoin(url, nxt["href"])
+
     if not jobs:
         raise RuntimeError("no links matched link_pattern; the page layout may have changed")
     return jobs
+
+
+# --- Optional detail pass: open each posting to get pay, location and full text ---
+def enrich_from_detail(job, board):
+    try:
+        resp = requests.get(job["url"], headers=HEADERS, timeout=TIMEOUT)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "html.parser")
+        main = soup.find("main") or soup.find("article") or soup.body or soup
+        text = clean_text(main.get_text(" "))[:6000]
+    except Exception:
+        return job  # keep the list-page version if the detail page fails
+    fresh = board_job(board, job["title"], job["url"], text, job["posted"])
+    # Keep list-page values where the detail page found nothing
+    for key in ("pay_min", "pay_max"):
+        fresh[key] = fresh[key] or job[key]
+    if job["locations"] and job["locations"] != [board.get("default_location")]:
+        fresh["locations"] = job["locations"]
+    return fresh
 
 
 def board_job(board, title, url, summary, posted):
@@ -218,14 +250,17 @@ def board_job(board, title, url, summary, posted):
 
 
 def fetch_board(board):
-    """Try the board's main method, then its HTML fallback if it has one."""
+    """Try the board's main method, then its HTML fallback, then optionally open each posting."""
     try:
-        return fetch_rss(board) if board["type"] == "rss" else fetch_html(board)
+        jobs = fetch_rss(board) if board["type"] == "rss" else fetch_html(board)
     except Exception:
         fb = board.get("fallback_html")
         if not fb:
             raise
-        return fetch_html(board, fb["url"], fb["link_pattern"])
+        jobs = fetch_html(board, fb["url"], fb["link_pattern"])
+    if board.get("fetch_details"):
+        jobs = [enrich_from_detail(j, board) for j in jobs[:60]]
+    return jobs
 
 
 # --- Main: run every source, score, tag, and write the JSON file ---
