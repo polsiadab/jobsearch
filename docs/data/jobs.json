@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:51+00:00",
+ "generated": "2026-12-08T20:53+00:00",
  "sources": [
   {
    "source": "USAJobs",
@@ -9,8 +9,8 @@
   {
    "source": "Texas Regional Councils (COGs)",
    "ok": true,
-   "fetched": 10,
-   "kept": 10
+   "fetched": 21,
+   "kept": 21
   },
   {
    "source": "Texas Association of Counties - County Careers",
@@ -20,28 +20,97 @@
   {
    "source": "Esri Community GIS Jobs",
    "ok": false,
-   "error": "404 Client Error: Not Found for url: https://community.esri.com/en/t5/gis-jobs-questions/bd-p/gis-jobs-questions"
+   "error": "no links matched link_pattern; the page layout may have changed"
   }
  ],
  "jobs": [
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/911-network-education-specialist-cbcog/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "911 Network Education Specialist-CBCOG",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": 52000,
+   "pay_max": 62000,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/911-network-education-specialist-cbcog/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb 911 Network Education Specialist-CBCOG 911 Network Education Specialist-CBCOG Coastal Bend Council of Governments Job Posting Job Title: 9-1-1 Network/Education Specialist Department: 9-1-1 Network FLSA status: Exempt Effective date: Aug",
+   "score": 22,
+   "matched_terms": [
+    "911",
+    "training"
+   ],
+   "sector": "Public Safety / 911"
+  },
   {
    "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/building-engineer-aacog/",
    "source": "Texas Regional Councils (COGs)",
    "title": "Building Engineer-AACOG",
    "organization": "",
    "locations": [
-    "San Antonio, TX"
+    "Texas"
    ],
    "remote": false,
-   "pay_min": null,
-   "pay_max": null,
+   "pay_min": 72384,
+   "pay_max": 72384,
    "grade": "",
    "posted": "",
    "closes": "",
    "url": "https://txregionalcouncil.org/job/building-engineer-aacog/",
-   "summary": "Building Engineer-AACOG 2700 Northeast Loop 410 suite 101, San Antonio, TX 78217, USA Read More",
-   "score": 0,
-   "matched_terms": [],
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Building Engineer-AACOG Building Engineer-AACOG Building Engineer Performs general preventive maintenance and corrective repair of buildings, industrial systems, equipment, and grounds while ensuring a safe and secure environment for ten",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/marketing-events-coordinator/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Marketing & Events Coordinator",
+   "organization": "",
+   "locations": [
+    "ARLINGTON, TX"
+   ],
+   "remote": false,
+   "pay_min": 59390,
+   "pay_max": 70080,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/marketing-events-coordinator/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Marketing & Events Coordinator Marketing & Events Coordinator Job Title-Marketing & Events Coordinator Job Type-Full-Time Category-Communications, Public Affairs, & Marketing Location-NCTCOG - ARLINGTON, TX 76005 US (Primary) Job Descrip",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/accountant/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Accountant",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": 40918,
+   "pay_max": 51024,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/accountant/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Accountant Accountant POSITION DESCRIPTION TITLE: Accountant SALARY: B16 ($40,918 - $51,024) FLSA: Non - Exempt SUMMARY OF POSITION: Performs accounting functions for the Administration Department under the direction of the Finance Direc",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
    "sector": "Regional Government"
   },
   {
@@ -50,18 +119,20 @@
    "title": "Director of Data Analytics & Research",
    "organization": "",
    "locations": [
-    "Houston, TX"
+    "Texas"
    ],
-   "remote": false,
+   "remote": true,
    "pay_min": null,
    "pay_max": null,
    "grade": "",
    "posted": "",
    "closes": "",
    "url": "https://txregionalcouncil.org/job/director-of-data-analytics-research/",
-   "summary": "Director of Data Analytics & Research 100/120 Timmons Lane, Houston, TX 77027, USA Read More",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Director of Data Analytics & Research Director of Data Analytics & Research The Director of Data Analytics & Research provides strategic leadership and oversight of the Houston-Galveston Area Council's (H-GAC) Data Analytics & Research (",
    "score": 0,
    "matched_terms": [
+    "automation",
+    "training",
     "-director"
    ],
    "sector": "Regional Government"
@@ -72,7 +143,7 @@
    "title": "Air Quality Conformity Analyst",
    "organization": "",
    "locations": [
-    "Texas"
+    "All positions are located in San Antonio, Texas"
    ],
    "remote": false,
    "pay_min": null,
@@ -81,7 +152,7 @@
    "posted": "",
    "closes": "",
    "url": "https://txregionalcouncil.org/job/air-quality-conformity-analyst/",
-   "summary": "Air Quality Conformity Analyst Read More",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Air Quality Conformity Analyst Air Quality Conformity Analyst At the Alamo Area Metropolitan Planning Organization (AAMPO), we are dedicated to designing safe, efficient, and sustainable transportation systems for our community. As a lea",
    "score": 0,
    "matched_terms": [],
    "sector": "Regional Government"
@@ -101,7 +172,7 @@
    "posted": "",
    "closes": "",
    "url": "https://txregionalcouncil.org/job/public-involvement-manager/",
-   "summary": "Public Involvement Manager Read More",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Public Involvement Manager Public Involvement Manager At the Alamo Area Metropolitan Planning Organization (AAMPO), we are dedicated to designing safe, efficient, and sustainable transportation systems for our community. As a leading MPO",
    "score": 0,
    "matched_terms": [
     "-manager"
@@ -114,7 +185,7 @@
    "title": "Executive Director",
    "organization": "",
    "locations": [
-    "Lufkin, TX"
+    "Kurth Drive Lufkin, Texas"
    ],
    "remote": false,
    "pay_min": null,
@@ -123,9 +194,10 @@
    "posted": "",
    "closes": "",
    "url": "https://txregionalcouncil.org/job/executive-director-2/",
-   "summary": "Executive Director 1405 Kurth Drive, Lufkin, TX, USA Read More",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Executive Director Executive Director The Deep East Texas Council of Governments and Economic Development District (DETCOG) is seeking a candidate to fill the position of Executive Director in early 2027. The Executive Director is the ch",
    "score": 0,
    "matched_terms": [
+    "address",
     "-director"
    ],
    "sector": "Regional Government"
@@ -136,18 +208,19 @@
    "title": "Director of Finance",
    "organization": "",
    "locations": [
-    "Lufkin, TX"
+    "Texas"
    ],
    "remote": false,
-   "pay_min": null,
-   "pay_max": null,
+   "pay_min": 84182,
+   "pay_max": 115374,
    "grade": "",
    "posted": "",
    "closes": "",
    "url": "https://txregionalcouncil.org/job/director-of-finance/",
-   "summary": "Director of Finance 1405 Kurth Dr, Lufkin, TX 75904, USA Read More",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Director of Finance Director of Finance DETCOG Director of Finance POSITION: Director of Finance REPORTS TO: Executive Director FLSA STATUS: EXEMPT FULL TIME BASIC FUNCTION: The Director of Finance performs highly advanced policy adminis",
    "score": 0,
    "matched_terms": [
+    "training",
     "-director"
    ],
    "sector": "Regional Government"
@@ -158,18 +231,20 @@
    "title": "Intern- Fiscal Management & Project Support",
    "organization": "",
    "locations": [
-    "Arlington, TX"
+    "ARLINGTON, TX"
    ],
    "remote": false,
-   "pay_min": null,
-   "pay_max": null,
+   "pay_min": 35568,
+   "pay_max": 35568,
    "grade": "",
    "posted": "",
    "closes": "",
    "url": "https://txregionalcouncil.org/job/intern-fiscal-management-project-support/",
-   "summary": "Intern- Fiscal Management & Project Support 616 Six Flags Drive, Arlington, TX, USA Read More",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Intern- Fiscal Management & Project Support Intern- Fiscal Management & Project Support Job Title-Intern \u2013 Fiscal Management and Project Support Job Type-Temporary Category-Internships Location-NCTCOG - ARLINGTON, TX 76005 US (Primary) T",
    "score": 0,
    "matched_terms": [
+    "address",
+    "workflow",
     "-intern"
    ],
    "sector": "Regional Government"
@@ -180,49 +255,116 @@
    "title": "Senior Administrative Assistant \u2013 Transportation Department",
    "organization": "",
    "locations": [
-    "Arlington, TX"
+    "ARLINGTON, TX"
    ],
    "remote": false,
-   "pay_min": null,
-   "pay_max": null,
+   "pay_min": 49022,
+   "pay_max": 49022,
    "grade": "",
    "posted": "",
    "closes": "",
    "url": "https://txregionalcouncil.org/job/senior-administrative-assistant-transportation-department/",
-   "summary": "Senior Administrative Assistant \u2013 Transportation Department 616 Six Flags Drive, Arlington, TX, USA Read More",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Senior Administrative Assistant \u2013 Transportation Department Senior Administrative Assistant \u2013 Transportation Department Job Title-Senior Administrative Assistant \u2013 Transportation Department Job Type-Full-Time Category-Administrative Supp",
    "score": 0,
    "matched_terms": [
+    "address",
     "-senior"
    ],
    "sector": "Transportation"
   },
   {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/marketing-events-coordinator/",
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/community-development-director-city-of-tomball/",
    "source": "Texas Regional Councils (COGs)",
-   "title": "Marketing & Events Coordinator",
+   "title": "Community Development Director- City of Tomball",
    "organization": "",
    "locations": [
-    "Arlington, TX"
+    "Texas"
    ],
    "remote": false,
-   "pay_min": null,
-   "pay_max": null,
+   "pay_min": 116480,
+   "pay_max": 145600,
    "grade": "",
    "posted": "",
    "closes": "",
-   "url": "https://txregionalcouncil.org/job/marketing-events-coordinator/",
-   "summary": "Marketing & Events Coordinator 616 Six Flags Drive, Arlington, TX, USA Read More",
+   "url": "https://txregionalcouncil.org/job/community-development-director-city-of-tomball/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Community Development Director- City of Tomball Community Development Director- City of Tomball As a senior leader in our City\u2019s executive team, the Community Development Director will have the opportunity to shape the future of our comm",
+   "score": 0,
+   "matched_terms": [
+    "-director"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/accounting-technician/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Accounting Technician",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": 43618,
+   "pay_max": 43618,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/accounting-technician/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Accounting Technician Accounting Technician This is a non-supervisory position at Alamo Area Council of Governments that will primarily be responsible for accounts receivable, accounts payable, payroll support/backup, and accountant supp",
    "score": 0,
    "matched_terms": [],
    "sector": "Regional Government"
   },
   {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/accountant/",
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/senior-accountant-iv/",
    "source": "Texas Regional Councils (COGs)",
-   "title": "Accountant",
+   "title": "Senior Accountant IV",
    "organization": "",
    "locations": [
-    "Waco, TX"
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": 63000,
+   "pay_max": 70000,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/senior-accountant-iv/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Senior Accountant IV Senior Accountant IV CAPCOG Title Senior Accountant IV Position Number FIN_08 Reports to Director of Finance Division Finance Employment Category Regular-Full Time GENERAL DESCRIPTION Performs complex (journal-level)",
+   "score": 0,
+   "matched_terms": [
+    "-senior"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/lindale-city-manager/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Lindale City Manager",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": 127000,
+   "pay_max": 166000,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/lindale-city-manager/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Lindale City Manager Lindale City Manager The City of Lindale is seeking applicants for the role of City Manager. Lindale is a member of the East Texas Council of Governments, partnering with ETCOG to fill this position as part of our Ex",
+   "score": 0,
+   "matched_terms": [
+    "-manager"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/executive-director/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Executive Director",
+   "organization": "",
+   "locations": [
+    "Houston, Texas"
    ],
    "remote": false,
    "pay_min": null,
@@ -230,8 +372,122 @@
    "grade": "",
    "posted": "",
    "closes": "",
-   "url": "https://txregionalcouncil.org/job/accountant/",
-   "summary": "Accountant 1514 S New Rd, Waco, TX 76711, USA Read More",
+   "url": "https://txregionalcouncil.org/job/executive-director/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Executive Director Executive Director Executive Director Houston-Galveston Area Council (H-GAC) Houston, Texas Mackenzie Eason & Associates has been retained by the Houston-Galveston Area Council (H-GAC) to recruit its next Executive Dir",
+   "score": 0,
+   "matched_terms": [
+    "address",
+    "-director"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/principal-planner-air-quality/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Principal Planner- Air Quality",
+   "organization": "",
+   "locations": [
+    "Experience working with agencies such as Environmental Protection Agency, Texas"
+   ],
+   "remote": false,
+   "pay_min": 95000,
+   "pay_max": 123000,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/principal-planner-air-quality/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Principal Planner- Air Quality Principal Planner- Air Quality About the Houston-Galveston Area Council The Houston-Galveston Area Council is one of the largest regional planning commissions in the country, with a diverse service area of ",
+   "score": 0,
+   "matched_terms": [
+    "address",
+    "-principal"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/alamo-area-short-range-transportation-planner/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Alamo Area: Short-Range Transportation Planner",
+   "organization": "",
+   "locations": [
+    "Street San Antonio, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/alamo-area-short-range-transportation-planner/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Alamo Area: Short-Range Transportation Planner Alamo Area: Short-Range Transportation Planner The Alamo Area Metropolitan Planning Organization (AAMPO) seeks a SHORT-RANGE TRANSPORTATION PLANNER to develop, maintain, track, and analyze i",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Transportation"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/houston-galveston-area-council-manager-human-services/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Houston-Galveston Area Council, Manager: Human Services",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": 92600,
+   "pay_max": 114000,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/houston-galveston-area-council-manager-human-services/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Houston-Galveston Area Council, Manager: Human Services Houston-Galveston Area Council, Manager: Human Services The Manager is responsible for leading and coaching employees in certain programs, grants or support services, managing and a",
+   "score": 0,
+   "matched_terms": [
+    "training",
+    "-manager"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/transportation-planning-program-manager/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "TRANSPORTATION PLANNING PROGRAM MANAGER",
+   "organization": "",
+   "locations": [
+    "Street San Antonio, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/transportation-planning-program-manager/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb TRANSPORTATION PLANNING PROGRAM MANAGER TRANSPORTATION PLANNING PROGRAM MANAGER The Alamo Area Metropolitan Planning Organization (AAMPO) seeks a motivated, well organized, detailed-oriented TRANSPORTATION PLANNING PROGRAM MANAGER. The i",
+   "score": 0,
+   "matched_terms": [
+    "address",
+    "workflow",
+    "training",
+    "-manager"
+   ],
+   "sector": "Transportation"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/accountant-major-program/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Accountant - Major Program",
+   "organization": "",
+   "locations": [
+    "Bryan, TX"
+   ],
+   "remote": false,
+   "pay_min": 55000,
+   "pay_max": 65000,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/accountant-major-program/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Accountant - Major Program Accountant - Major Program Job Description For assigned programs, serves as the Primary Point of contact for the Finance Department with Program Management. Provides reports with analysis including Cost Analysi",
    "score": 0,
    "matched_terms": [],
    "sector": "Regional Government"
