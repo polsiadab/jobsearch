@@ -1,0 +1,71 @@
+{
+  "_comment": "Edit this file to change what gets fetched and how jobs are scored. The page re-reads it on every scheduled run.",
+
+  "usajobs": {
+    "enabled": true,
+    "max_pages_per_query": 5,
+    "queries": [
+      {"name": "Geography / Cartography series", "JobCategoryCode": "0150;1370;1371"},
+      {"name": "GIS keyword, nationwide", "Keyword": "GIS"},
+      {"name": "Geospatial keyword, nationwide", "Keyword": "geospatial"}
+    ]
+  },
+
+  "boards": [
+    {
+      "name": "Texas Regional Councils (COGs)",
+      "type": "rss",
+      "url": "https://txregionalcouncil.org/job/feed/",
+      "fallback_html": {"url": "https://txregionalcouncil.org/jobs", "link_pattern": "/job/[^/]+/?$"},
+      "sector": "Regional Government",
+      "default_location": "Texas",
+      "require_keyword": false
+    },
+    {
+      "name": "Texas Association of Counties - County Careers",
+      "type": "html",
+      "url": "https://imis.county.org/iMIS/TACMember/Job-Roundup/Job_Roundup.aspx",
+      "link_pattern": "(?i)job|posting|career|\\.pdf",
+      "sector": "County Government",
+      "default_location": "Texas",
+      "require_keyword": true
+    },
+    {
+      "name": "Esri Community GIS Jobs",
+      "type": "rss",
+      "url": "https://community.esri.com/khhcw89723/rss/board?board.id=gis-jobs-questions",
+      "fallback_html": {"url": "https://community.esri.com/t5/gis-jobs-questions/bd-p/gis-jobs-questions", "link_pattern": "/t5/gis-jobs-questions/.+/m-p/\\d+"},
+      "sector": "Mixed",
+      "default_location": "",
+      "require_keyword": false
+    }
+  ],
+
+  "scoring": {
+    "_comment": "Points added when a term appears in the title (title_terms) or anywhere in the posting text (skill_terms). Taken from the resume.",
+    "title_terms": {
+      "gis analyst": 30, "gis specialist": 28, "gis coordinator": 28, "geospatial analyst": 26,
+      "addressing": 25, "9-1-1": 20, "911": 20, "gis technician": 18, "cartograph": 15,
+      "geograph": 15, "gis": 15, "geospatial": 12, "mapping": 8
+    },
+    "skill_terms": {
+      "python": 10, "arcpy": 10, "arcgis pro": 8, "arcgis enterprise": 8, "arcgis online": 5,
+      "attribute rule": 8, "geodatabase": 6, "domains": 3, "survey123": 5, "field maps": 4,
+      "ng911": 10, "next generation 911": 10, "nena": 8, "address": 6, "parcel": 4,
+      "road centerline": 6, "qa/qc": 4, "quality control": 3, "automation": 6, "workflow": 3,
+      "data integrity": 5, "training": 2
+    },
+    "negative_title_terms": {
+      "senior": -15, "sr.": -15, "manager": -20, "director": -30, "supervisor": -10,
+      "intern": -25, "lead": -8, "principal": -20
+    }
+  },
+
+  "sector_rules": [
+    {"sector": "Defense", "patterns": ["department of defense", "army", "navy", "air force", "marine corps", "defense", "national geospatial-intelligence", "nga", "space force"]},
+    {"sector": "Utility", "patterns": ["utility", "utilities", "electric", "water district", "river authority", "power", "energy", "cps energy", "lcra", "gbra", "pedernales", "guadalupe valley electric"]},
+    {"sector": "Telecom", "patterns": ["telecom", "broadband", "fiber", "wireless", "communications district"]},
+    {"sector": "Public Safety / 911", "patterns": ["9-1-1", "911", "emergency communications", "public safety", "sheriff"]},
+    {"sector": "Transportation", "patterns": ["transportation", "txdot", "highway", "transit"]}
+  ]
+}

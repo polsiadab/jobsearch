@@ -1,0 +1,40 @@
+name: Fetch jobs
+
+# Runs twice a day (6 AM and 4 PM Central) and whenever you click "Run workflow"
+on:
+  schedule:
+    - cron: "0 12 * * *"
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      # Get the repo files
+      - uses: actions/checkout@v4
+
+      # Set up Python and the two libraries the fetcher uses
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      # Pull jobs from every source and write docs/data/jobs.json
+      - name: Fetch and score jobs
+        env:
+          USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
+          USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
+        run: python scripts/fetch_jobs.py
+
+      # Commit the new data file only if something changed
+      - name: Commit updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/jobs.json
+          git diff --cached --quiet || git commit -m "Update job data"
+          git push

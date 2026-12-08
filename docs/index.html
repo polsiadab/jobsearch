@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gov GIS Job Matcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Gov GIS Job Matcher</h1>
+    <p id="meta">Loading…</p>
+  </header>
+
+  <main>
+    <aside id="filters">
+      <h2>Filters</h2>
+
+      <label>Job title contains <small>(comma-separated, any)</small>
+        <input id="f-titles" type="text" placeholder="gis, addressing, cartograph">
+      </label>
+
+      <label>Locations <small>(comma-separated, any)</small>
+        <input id="f-locations" type="text" placeholder="TX, Texas">
+      </label>
+      <label class="inline"><input id="f-remote" type="checkbox" checked> Include remote</label>
+
+      <fieldset>
+        <legend>Yearly pay</legend>
+        <div class="row">
+          <input id="f-paymin" type="number" step="1000" placeholder="Min $">
+          <input id="f-paymax" type="number" step="1000" placeholder="Max $">
+        </div>
+        <label class="inline"><input id="f-nopay" type="checkbox" checked> Include jobs with no pay listed</label>
+      </fieldset>
+
+      <label>Minimum match score: <b id="f-score-val">0</b>
+        <input id="f-score" type="range" min="0" max="120" step="5" value="15">
+      </label>
+
+      <fieldset><legend>Sector</legend><div id="f-sectors"></div></fieldset>
+      <fieldset><legend>Source</legend><div id="f-sources"></div></fieldset>
+
+      <label>Sort by
+        <select id="f-sort">
+          <option value="score">Best match</option>
+          <option value="pay">Highest pay</option>
+          <option value="posted">Newest</option>
+          <option value="closes">Closing soonest</option>
+        </select>
+      </label>
+
+      <button id="f-reset" type="button">Reset filters</button>
+      <details id="health"><summary>Source status</summary><ul id="health-list"></ul></details>
+    </aside>
+
+    <section>
+      <p id="count"></p>
+      <ol id="results"></ol>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
