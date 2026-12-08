@@ -16,9 +16,25 @@
     <aside id="filters">
       <h2>Filters</h2>
 
-      <label>Job title contains <small>(comma-separated, any)</small>
-        <input id="f-titles" type="text" placeholder="gis, addressing, cartograph">
+      <fieldset id="saved-box">
+        <legend>Saved searches</legend>
+        <ul id="saved-list"></ul>
+        <div class="row">
+          <input id="save-name" type="text" placeholder="Name this search">
+          <button id="save-search" type="button">Save</button>
+        </div>
+        <div class="row">
+          <button id="refresh" type="button">↻ Refresh</button>
+          <button id="copy-link" type="button">Copy search link</button>
+        </div>
+        <small class="muted">Saved searches live in this browser. Use "Copy search link" to open a search on another computer.</small>
+      </fieldset>
+
+      <label>Job title search
+        <input id="f-titles" type="text" placeholder='(GIS OR geospatial) AND analyst NOT senior'>
       </label>
+      <small class="muted">Use AND, OR, NOT in capitals, (parentheses), and "exact phrases". Words side by side mean AND. A comma means OR.</small>
+      <div id="title-error" class="bad"></div>
 
       <label>Locations <small>(comma-separated, any)</small>
         <input id="f-locations" type="text" placeholder="TX, Texas">
@@ -60,6 +76,7 @@
     </section>
   </main>
 
+  <script src="boolean.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

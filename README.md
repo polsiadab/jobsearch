@@ -27,3 +27,10 @@ Everything lives in `config.json`:
 - **GovernmentJobs (NEOGOV), CAPPS and WorkInTexas are not scraped.** They have no public API, and scraping GovernmentJobs goes against its terms. Use their built-in email alerts for those.
 - **HTML scrapers break when a site changes its layout.** The "Source status" panel on the page shows which sources failed on the last run.
 - **Pay on local boards is parsed from text** and can be missing or wrong. Check the posting.
+
+## Using the page
+
+- **Title search** supports `AND`, `OR`, `NOT` (capitals), `(parentheses)`, `"exact phrases"` and `-word`. Words side by side mean AND; a comma means OR. Example: `(GIS OR geospatial) AND (analyst OR specialist) NOT senior`.
+- **Saved searches** are stored in the browser you save them in. Each one shows how many matching jobs are new since you last opened it, and new jobs are highlighted.
+- **Refresh** reloads the latest data file and re-checks the open saved search. The data itself updates when the Action runs (6 AM and 4 PM Central, or on demand from the Actions tab).
+- **Copy search link** packs the whole search into the URL, so you can bookmark it or open it on another computer.
