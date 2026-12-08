@@ -286,41 +286,29 @@ def board_job(board, title, url, summary, posted):
     }
 
 
-# --- Workday career sites (many cities, Texas A&M System incl. TDEM): public search JSON ---
+# --- Workday career sites (Austin, Dallas, Texas A&M System incl. TDEM) ---
+# Workday rate-limits scripted searches (HTTP 429), so this reads the sitemap each site
+# publishes for crawlers in its robots.txt. Titles and locations come from the job URLs.
 def fetch_workday(board, terms):
-    host, tenant, site = board["host"], board["tenant"], board["site"]
-    api = f"https://{host}/wday/cxs/{tenant}/{site}"
-    if not allowed_by_robots(f"https://{host}/{site}"):
-        raise RuntimeError("robots.txt disallows this Workday site")
-    postings = {}
-
-    # One search per term; Workday returns 20 per page
-    for term in board.get("search_terms", terms):
-        for offset in range(0, 100, 20):
-            resp = requests.post(f"{api}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term},
-                                 headers={**HEADERS, "Accept": "application/json"}, timeout=TIMEOUT)
-            resp.raise_for_status()
-            batch = resp.json().get("jobPostings", [])
-            for p in batch:
-                postings.setdefault(p["externalPath"], p)
-            if len(batch) < 20:
-                break
-
-    # Open each posting for the full description (pay, duties); cap to stay polite
+    host, site = board["host"], board["site"]
+    xml = polite_get(f"https://{host}/{site}/siteMap.xml").content
+    ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     jobs = []
-    for path, p in list(postings.items())[:80]:
-        text, location = "", p.get("locationsText", "")
-        try:
-            info = requests.get(f"{api}{path}", headers={**HEADERS, "Accept": "application/json"}, timeout=TIMEOUT).json()["jobPostingInfo"]
-            text = clean_text(info.get("jobDescription", ""))
-            location = info.get("location", location)
-        except Exception:
-            pass
-        job = board_job(board, p["title"], f"https://{host}/{site}{path}", text[:6000], p.get("postedOn", ""))
+    for node in ElementTree.fromstring(xml).findall(".//sm:url", ns):
+        url = node.findtext("sm:loc", "", ns)
+        m = re.search(r"/job/([^/]+)/([^/]+?)_[A-Z0-9-]+/?$", url)
+        if not m:
+            continue
+        # URL pieces look like /job/College-Station-TX/GIS-Analyst-II_R-012345
+        place = m.group(1).replace("-", " ")
+        title = re.sub(r"\s+", " ", re.sub(r"-{2,}", " \x00 ", m.group(2)).replace("-", " ").replace("\x00", "-")).strip()
+        job = board_job(board, title, url, "", (node.findtext("sm:lastmod", "", ns) or "")[:10])
         job["organization"] = board.get("organization", board["name"])
-        if location and "location" not in location.lower():
-            job["locations"] = [f"{location}, TX" if "TX" not in location and "Texas" not in location else location]
+        # City sites put the department in the URL, so use the board's fixed city when given
+        job["locations"] = [board.get("fixed_location") or (place if re.search(r"\b(TX|Texas)$", place) else f"{place}, TX")]
         jobs.append(job)
+    if not jobs:
+        raise RuntimeError("sitemap had no job URLs")
     return jobs
 
 

@@ -72,7 +72,9 @@
       "site": "COA_Careers",
       "organization": "City of Austin",
       "sector": "City Government",
-      "default_location": "Austin, TX"
+      "default_location": "Austin, TX",
+      "require_keyword": true,
+      "fixed_location": "Austin, TX"
     },
     {
       "name": "City of Dallas (incl. Dallas Water Utilities)",
@@ -82,7 +84,9 @@
       "site": "CODCareers",
       "organization": "City of Dallas",
       "sector": "City Government",
-      "default_location": "Dallas, TX"
+      "default_location": "Dallas, TX",
+      "require_keyword": true,
+      "fixed_location": "Dallas, TX"
     },
     {
       "name": "Texas A&M System (TDEM, TEEX, Forest Service)",
@@ -92,7 +96,8 @@
       "site": "System-wide_External",
       "organization": "Texas A&M University System",
       "sector": "State Government",
-      "default_location": "Texas"
+      "default_location": "Texas",
+      "require_keyword": true
     },
     {
       "name": "City of Fort Worth",
