@@ -74,7 +74,9 @@
       "sector": "City Government",
       "default_location": "Austin, TX",
       "require_keyword": true,
-      "fixed_location": "Austin, TX"
+      "fixed_location": "Austin, TX",
+      "enabled": false,
+      "_note": "Disabled: Workday returns 429 to any non-browser request (even its sitemap). Use the site's own job alerts instead."
     },
     {
       "name": "City of Dallas (incl. Dallas Water Utilities)",
@@ -86,7 +88,9 @@
       "sector": "City Government",
       "default_location": "Dallas, TX",
       "require_keyword": true,
-      "fixed_location": "Dallas, TX"
+      "fixed_location": "Dallas, TX",
+      "enabled": false,
+      "_note": "Disabled: Workday returns 429 to any non-browser request (even its sitemap). Use the site's own job alerts instead."
     },
     {
       "name": "Texas A&M System (TDEM, TEEX, Forest Service)",
@@ -97,7 +101,9 @@
       "organization": "Texas A&M University System",
       "sector": "State Government",
       "default_location": "Texas",
-      "require_keyword": true
+      "require_keyword": true,
+      "enabled": false,
+      "_note": "Disabled: Workday returns 429 to any non-browser request (even its sitemap). Use the site's own job alerts instead."
     },
     {
       "name": "City of Fort Worth",
