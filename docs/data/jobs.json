@@ -1,10 +1,11 @@
 {
- "generated": "2026-12-08T20:55+00:00",
+ "generated": "2026-12-08T21:03+00:00",
  "sources": [
   {
    "source": "USAJobs",
-   "ok": false,
-   "error": "USAJOBS_API_KEY / USAJOBS_EMAIL secrets are not set"
+   "ok": true,
+   "fetched": 68,
+   "kept": 68
   },
   {
    "source": "Texas Regional Councils (COGs)",
@@ -14,6 +15,75 @@
   }
  ],
  "jobs": [
+  {
+   "id": "usajobs-894364700",
+   "source": "USAJobs",
+   "title": "GEOGRAPHER",
+   "organization": "Department of the Navy - Commander, Navy Installations Command",
+   "locations": [
+    "Broadway Complex, San Diego, California"
+   ],
+   "remote": false,
+   "pay_min": 70507,
+   "pay_max": 110905,
+   "grade": "GS-9/11",
+   "posted": "2026-11-27",
+   "closes": "2026-12-08",
+   "url": "https://www.usajobs.gov:443/job/894364700",
+   "summary": "For the GS-11: In addition to the Basic Requirements for this position, your resume must also demonstrate at least one year of specialized experience at or equivalent to the GS-09 grade level or pay band in the Federal service or equivalent experience in the private or public sector. Specialized experience must demonstrate the following: 1) Independently plan and execute conventional project or task management under general supervision; 2) Possess robust professional knowledge of Geographic Information Systems (GIS) principles to serve as an active local analyst promoting Installation Geospati",
+   "score": 33,
+   "matched_terms": [
+    "geograph",
+    "python",
+    "automation",
+    "training"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895653200",
+   "source": "USAJobs",
+   "title": "DATA SCIENTIST",
+   "organization": "Department of Agriculture - Risk Management Agency",
+   "locations": [
+    "Salt Lake City, Utah",
+    "Seattle, Washington",
+    "Phoenix, Arizona",
+    "Los Angeles, California",
+    "San Francisco, California",
+    "Denver, Colorado",
+    "Washington, District of Columbia",
+    "Miami, Florida",
+    "Atlanta, Georgia",
+    "Chicago, Illinois",
+    "Indianapolis, Indiana",
+    "New Orleans, Louisiana",
+    "Boston, Massachusetts",
+    "Minneapolis, Minnesota",
+    "Kansas City, Missouri",
+    "Albuquerque, New Mexico",
+    "New York, New York",
+    "Oklahoma City, Oklahoma",
+    "Portland, Oregon",
+    "Austin, Texas"
+   ],
+   "remote": false,
+   "pay_min": 107446,
+   "pay_max": 139684,
+   "grade": "GS-14/14",
+   "posted": "2026-12-08",
+   "closes": "2026-12-15",
+   "url": "https://www.usajobs.gov:443/job/895653200",
+   "summary": "In order to qualify, you must meet the eligibility and qualifications requirements as defined below by the closing date of the announcement. For more information on the qualifications for this position, visit the Office of Personnel Management's General Schedule Qualification Standards. Time-in-Grade Requirement: If you are a current federal employee in the General Schedule (GS) pay plan and applying for a promotion opportunity, you must meet time-in-grade (TIG) requirements of 52 weeks of service at the next lower grade level in the normal line of progression for the position being filled. Yo",
+   "score": 26,
+   "matched_terms": [
+    "python",
+    "arcgis pro",
+    "address",
+    "training"
+   ],
+   "sector": "Federal"
+  },
   {
    "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/911-network-education-specialist-cbcog/",
    "source": "Texas Regional Councils (COGs)",
@@ -36,6 +106,819 @@
     "training"
    ],
    "sector": "Public Safety / 911"
+  },
+  {
+   "id": "usajobs-894970300",
+   "source": "USAJobs",
+   "title": "CARTOGRAPHIC TECHNICIAN",
+   "organization": "Department of the Air Force - Air Combat Command",
+   "locations": [
+    "Nellis AFB, Nevada"
+   ],
+   "remote": false,
+   "pay_min": 76280,
+   "pay_max": 99169,
+   "grade": "GS-11/11",
+   "posted": "2026-12-03",
+   "closes": "2026-12-09",
+   "url": "https://www.usajobs.gov:443/job/894970300",
+   "summary": "In order to qualify, you must meet the specialized experience requirements described in the Office of Personnel Management (OPM) Qualification Standards for General Schedule Positions, Technical and Medical Support Positions. SPECIALIZED EXPERIENCE: Applicants must have at least one (1) year of specialized experience at the next lower grade GS-10, or equivalent in other pay systems. Examples of specialized experience includes expertise in refining and developing analytical techniques, methods, and approaches, to research, gather, analyze, and manipulate geospatial data; interpret the patterns ",
+   "score": 21,
+   "matched_terms": [
+    "cartograph",
+    "geodatabase"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-759326100",
+   "source": "USAJobs",
+   "title": "Data Engineer",
+   "organization": "Other Agencies and Independent Organizations - Central Intelligence Agency",
+   "locations": [
+    "Washington, District of Columbia"
+   ],
+   "remote": false,
+   "pay_min": 74584,
+   "pay_max": 156755,
+   "grade": "GS-9/13",
+   "posted": "2026-09-01",
+   "closes": "2027-01-31",
+   "url": "https://www.usajobs.gov:443/job/759326100",
+   "summary": "Minimum Qualifications Interested candidates should be passionate about the ideals of our American republic, committed to upholding the rule of law and the U.S. Constitution, and committed to improving the efficiency of the Federal government. Hiring decisions will not be based on race, sex, color, religion, or national origin. Proficiency with computer programming languages like Python, Java, Scala, or equivalent Object-Oriented Programming Language and knowledge of SQL Knowledge of data ingestion, transformation, modeling, and storage: Strong critical thinking and problem-solving skills Abil",
+   "score": 21,
+   "matched_terms": [
+    "python",
+    "automation",
+    "workflow",
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-895593000",
+   "source": "USAJobs",
+   "title": "Program Analyst (Informatics)",
+   "organization": "Department of Veterans Affairs - Veterans Health Administration",
+   "locations": [
+    "Saint Louis, Missouri"
+   ],
+   "remote": false,
+   "pay_min": 91779,
+   "pay_max": 119315,
+   "grade": "GS-12/12",
+   "posted": "2026-12-07",
+   "closes": "2026-12-11",
+   "url": "https://www.usajobs.gov:443/job/895593000",
+   "summary": "Applicants pending the completion of educational or certification/licensure requirements may be referred and tentatively selected but may not be hired until all requirements are met. Basic Requirements: United States Citizenship: Non-citizens may only be appointed when it is not possible to recruit qualified citizens in accordance with VA Policy. May qualify based on being covered by the Grandfathering Provision as described in the VA Qualification Standard for this occupation (only applicable to current VHA employees who are in this occupation and meet the criteria). Grade Determinations GS-1",
+   "score": 18,
+   "matched_terms": [
+    "python",
+    "automation",
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-756730800",
+   "source": "USAJobs",
+   "title": "Cartographer",
+   "organization": "Other Agencies and Independent Organizations - Central Intelligence Agency",
+   "locations": [
+    "Washington, District of Columbia"
+   ],
+   "remote": false,
+   "pay_min": 68202,
+   "pay_max": 172579,
+   "grade": "GS-8/15",
+   "posted": "2026-09-01",
+   "closes": "2027-01-31",
+   "url": "https://www.usajobs.gov:443/job/756730800",
+   "summary": "Minimum Qualifications Interested candidates should be passionate about the ideals of our American republic, committed to upholding the rule of law and the U.S. Constitution, and committed to improving the efficiency of the Federal government. Hiring decisions will not be based on race, sex, color, religion, or national origin. Ability to collect, analyze, and integrate geographic and substantive data into an effectively designed cartographic product Knowledge of cartographic design principles including color and symbology theory, map projections, thematic and statistical mapping, topographic ",
+   "score": 17,
+   "matched_terms": [
+    "cartograph",
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-895152600",
+   "source": "USAJobs",
+   "title": "Student Trainee (Geography)",
+   "organization": "Department of the Army - US Army Civilian Human Resources Agency",
+   "locations": [
+    "Fort Jackson, South Carolina"
+   ],
+   "remote": false,
+   "pay_min": 36464,
+   "pay_max": 47334,
+   "grade": "GS-3/4",
+   "posted": "2026-12-08",
+   "closes": "2026-12-22",
+   "url": "https://www.usajobs.gov:443/job/895152600",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program. Click here for more information on Pathways program participation. Who May Apply: Students who are eligible for participation in the Department of the Army Internship Program Positions are open to current students pursuing a qualifying degree or certificate in an accredited high school, college (including 4-year colleges/universities, community colleges, and junior colleges); professional, technical, vocational, and trade school; advanced degree programs; or other qualifying educational institution on at least",
+   "score": 17,
+   "matched_terms": [
+    "geograph",
+    "training"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895422800",
+   "source": "USAJobs",
+   "title": "Geographer/Biologist/Physical Scientist/Cartographer",
+   "organization": "Department of the Interior - National Park Service",
+   "locations": [
+    "Anchorage, Alaska"
+   ],
+   "remote": false,
+   "pay_min": 101206,
+   "pay_max": 131571,
+   "grade": "GS-12/12",
+   "posted": "2026-12-08",
+   "closes": "2026-12-15",
+   "url": "https://www.usajobs.gov:443/job/895422800",
+   "summary": "Qualifications: All qualifications must be met by the closing date of this announcement - 12/15/2026-unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. For current Federal employees, if hours worked per week are not included on your resume, you must submit a non-award SF-50 as part of your application to be used to validate your work schedule and determine the amount of specialized experience that you will be granted. An award SF-50 will not be acceptable documentation for which to consider ",
+   "score": 15,
+   "matched_terms": [
+    "geograph"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-895432200",
+   "source": "USAJobs",
+   "title": "Geographer/Biologist/ Physical Scientist/Cartographer (Interdisciplinary) (Seasonal)",
+   "organization": "Department of the Interior - National Park Service",
+   "locations": [
+    "Saint Croix Falls, Wisconsin"
+   ],
+   "remote": false,
+   "pay_min": 54829,
+   "pay_max": 71282,
+   "grade": "GS-7/7",
+   "posted": "2026-12-07",
+   "closes": "2026-12-12",
+   "url": "https://www.usajobs.gov:443/job/895432200",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/12/2026-unless otherwise stated in this vacancy announcement. To receive credit for experience, your resume MUST state either \"full-time\" (or \"40 hours a week\") or \"part-time\" with the number of hours worked per week to ensure proper crediting of specialized experience. Failure to adequately provide information needed to determine number of hours worked in each position may result in that time not being credited when evaluating qualifying experience. For periods of time that reflect military service, the DD-214 or State",
+   "score": 15,
+   "matched_terms": [
+    "geograph"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-839081400",
+   "source": "USAJobs",
+   "title": "Technical Careers",
+   "organization": "Other Agencies and Independent Organizations - Central Intelligence Agency",
+   "locations": [
+    "Washington, District of Columbia"
+   ],
+   "remote": false,
+   "pay_min": 69923,
+   "pay_max": 185234,
+   "grade": "GS-9/14",
+   "posted": "2026-09-01",
+   "closes": "2027-01-31",
+   "url": "https://www.usajobs.gov:443/job/839081400",
+   "summary": "Interested candidates should be passionate about the ideals of our American republic, committed to upholding the rule of law and the U.S. Constitution, and committed to improving the efficiency of the Federal government. Hiring decisions will not be based on race, sex, color, religion, or national origin. CIA has a variety of technical opportunities; all candidates should possess the following attributes: Patriotism Integrity Strong communication skills Critical thinking skills Ability to multi-task Creativity Ability to work within a team Sound time management Initiative Self-awareness Genera",
+   "score": 10,
+   "matched_terms": [
+    "python"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-895460500",
+   "source": "USAJobs",
+   "title": "Interdiciplinary",
+   "organization": "Department of the Army - U.S. Army Corps of Engineers",
+   "locations": [
+    "New Orleans, Louisiana"
+   ],
+   "remote": false,
+   "pay_min": 89508,
+   "pay_max": 116362,
+   "grade": "GS-12/12",
+   "posted": "2026-12-07",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/895460500",
+   "summary": "Who May Apply: Only applicants who meet one of the employment authority categories below are eligible to apply for this job. You will be asked to identify which category or categories you meet, and to provide documents which prove you meet the category or categories you selected. See Proof of Eligibility for an extensive list of document requirements for all employment authorities. Current U.S. Army Corps of Engineers with competitive status. Current Civilian Employees of the Command Interagency Career Transition Assistance Plan Land Management Workforce Flexibility Act Military Spouses, under",
+   "score": 8,
+   "matched_terms": [
+    "workflow",
+    "data integrity"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895592900",
+   "source": "USAJobs",
+   "title": "Program Analyst (Informatics)",
+   "organization": "Department of Veterans Affairs - Veterans Health Administration",
+   "locations": [
+    "Saint Louis, Missouri"
+   ],
+   "remote": false,
+   "pay_min": 41769,
+   "pay_max": 119315,
+   "grade": "GS-5/12",
+   "posted": "2026-12-07",
+   "closes": "2026-12-11",
+   "url": "https://www.usajobs.gov:443/job/895592900",
+   "summary": "Applicants pending the completion of educational or certification/licensure requirements may be referred and tentatively selected but may not be hired until all requirements are met. Basic Requirements: United States Citizenship: Non-citizens may only be appointed when it is not possible to recruit qualified citizens in accordance with VA Policy. May qualify based on being covered by the Grandfathering Provision as described in the VA Qualification Standard for this occupation (only applicable to current VHA employees who are in this occupation and meet the criteria). Grade Determinations GS-5",
+   "score": 8,
+   "matched_terms": [
+    "automation",
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-894117600",
+   "source": "USAJobs",
+   "title": "Cryptologic Intelligence Analyst",
+   "organization": "Department of Defense - National Security Agency/Central Security Service",
+   "locations": [
+    "Kunia, Hawaii",
+    "Fort Meade, Maryland"
+   ],
+   "remote": false,
+   "pay_min": 111119,
+   "pay_max": 187093,
+   "grade": "GG-13/14",
+   "posted": "2026-12-01",
+   "closes": "2026-12-08",
+   "url": "https://www.usajobs.gov:443/job/894117600",
+   "summary": "The qualifications listed are the minimum acceptable to be considered for the position. See the Education section for qualifying degrees. Relevant experience must be in one or more of the following: performing intelligence or language analysis; writing, editing, or producing technical/analytic reports or products (e.g., working aids, briefings); conducting research and analysis using established professional methods and techniques; data/information management in an area directly related to an NSA mission; threat analysis, risk analysis, or traffic analysis; geospatial analysis and/or geospatia",
+   "score": 6,
+   "matched_terms": [
+    "address"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-894120600",
+   "source": "USAJobs",
+   "title": "Cryptologic Intelligence Analyst",
+   "organization": "Department of Defense - National Security Agency/Central Security Service",
+   "locations": [
+    "Kunia, Hawaii",
+    "Fort Meade, Maryland"
+   ],
+   "remote": false,
+   "pay_min": 77964,
+   "pay_max": 133142,
+   "grade": "GG-11/12",
+   "posted": "2026-12-01",
+   "closes": "2026-12-08",
+   "url": "https://www.usajobs.gov:443/job/894120600",
+   "summary": "The qualifications listed are the minimum acceptable to be considered for the position. See the Education section for qualifying degrees. Relevant experience must be in one or more of the following: performing intelligence or language analysis; writing, editing, or producing technical/analytic reports or products (e.g., working aids, briefings); conducting research and analysis using established professional methods and techniques; data/information management in an area directly related to an NSA mission; threat analysis, risk analysis, or traffic analysis; geospatial analysis and/or geospatia",
+   "score": 6,
+   "matched_terms": [
+    "address"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-894578600",
+   "source": "USAJobs",
+   "title": "Deputy Assistant Secretary of the Army (Policy and Legislation)",
+   "organization": "Department of the Army - Office of the Secretary of the Army",
+   "locations": [
+    "Pentagon, Arlington, Virginia"
+   ],
+   "remote": false,
+   "pay_min": 151662,
+   "pay_max": 228000,
+   "grade": "ES-00/00",
+   "posted": "2026-11-30",
+   "closes": "2026-12-14",
+   "url": "https://www.usajobs.gov:443/job/894578600",
+   "summary": "Candidates should be committed to improving the efficiency of the Federal Government, passionate about the ideals of our American republic, and committed to upholding the rule of law and the United States Constitution. Candidates will not be hired based on their race, sex, color, religion, or national origin. To meet the minimum qualification requirements for this position, you must show that you possess the Executive Core Qualifications (ECQ) and Technical Qualifications (TQ) related to this position within your resume. Your Resume must be 2 pages. If you submit a resume that exceeds the two-",
+   "score": 6,
+   "matched_terms": [
+    "address"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895429000",
+   "source": "USAJobs",
+   "title": "Security Liaison Specialist",
+   "organization": "Legislative Branch - House of Representatives",
+   "locations": [
+    "Washington, District of Columbia"
+   ],
+   "remote": false,
+   "pay_min": 84271,
+   "pay_max": 90661,
+   "grade": "HS-7/9",
+   "posted": "2026-12-04",
+   "closes": "2026-12-18",
+   "url": "https://www.usajobs.gov:443/job/895429000",
+   "summary": "Job Requirements: Experience supporting threat assessments, situational awareness, intelligence reporting, incident monitoring, or emergency response activities to inform operational decision-making. Experience serving as a liaison between multiple organizations, law enforcement agencies, government entities, or external partners to facilitate communication, collaboration, and operational coordination. Preferred Qualifications: Bachelor\u2019s degree in Criminal Justice, Emergency Management, Homeland Security, other related fields, or equivalent experience. Experience administering security or pub",
+   "score": 6,
+   "matched_terms": [
+    "address"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-894851500",
+   "source": "USAJobs",
+   "title": "FUL - Data Scientist",
+   "organization": "Department of the Interior - Bureau of Reclamation",
+   "locations": [
+    "Lakewood, Colorado"
+   ],
+   "remote": false,
+   "pay_min": 56262,
+   "pay_max": 73142,
+   "grade": "GS-7/7",
+   "posted": "2026-12-02",
+   "closes": "2026-12-08",
+   "url": "https://www.usajobs.gov:443/job/894851500",
+   "summary": "Minimum Qualification Requirements: To qualify for this position you must first meet the Basic Educational Requirements: Basic Educational Requirements: Please Note: This position requires specific educational coursework to qualify. You MUST provide transcripts (unofficial are acceptable) in order to verify that the educational requirements have been met. This information must be received by the closing date of the announcement. Failure to provide this information may result in you receiving an \"INELIGIBLE\" rating. Data Science Series, 1560: To be eligible for this position, you must meet eith",
+   "score": 3,
+   "matched_terms": [
+    "workflow"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-894480000",
+   "source": "USAJobs",
+   "title": "INTELLIGENCE SPECIALIST",
+   "organization": "Department of the Air Force - Department of the Air Force Headquarters",
+   "locations": [
+    "Osan, South Korea"
+   ],
+   "remote": false,
+   "pay_min": 121785,
+   "pay_max": 158322,
+   "grade": "GG-13/13",
+   "posted": "2026-12-02",
+   "closes": "2026-12-09",
+   "url": "https://www.usajobs.gov:443/job/894480000",
+   "summary": "This is a GG-13 position in the Defense Civilian Intelligence Personnel System (DCIPS). The GG-13 duties for the \"Professional\" work category are at the \"Full Performance\" work level and are equivalent to those at the GS-13 level. The selectee's salary will be set within the grade equivalent to a GS/GG grade based on the selectee's qualifications in relation to the job. To qualify, you must meet the specialized experience requirements describes in the Office of Personnel Management (OPM) Qualification Standards for General Schedule Positions, Administrative and Management Positions. EXPERIENCE",
+   "score": 3,
+   "matched_terms": [
+    "quality control"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895324700",
+   "source": "USAJobs",
+   "title": "INTERDISCIPLINARY",
+   "organization": "Department of the Army - U.S. Army Corps of Engineers",
+   "locations": [
+    "Tulsa, Oklahoma"
+   ],
+   "remote": false,
+   "pay_min": 106437,
+   "pay_max": 138370,
+   "grade": "GS-13/13",
+   "posted": "2026-12-04",
+   "closes": "2026-12-10",
+   "url": "https://www.usajobs.gov:443/job/895324700",
+   "summary": "Who May Apply: Only applicants who meet one of the employment authority categories below are eligible to apply for this job. You will be asked to identify which category or categories you meet, and to provide documents which prove you meet the category or categories you selected. See Proof of Eligibility for an extensive list of document requirements for all employment authorities. Current Department of Army Civilian Employees Current Department of Defense (DOD) Civilian Employee (non-Army) Interagency Career Transition Assistance Plan Land Management Workforce Flexibility Act Military Spouses",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895751000",
+   "source": "USAJobs",
+   "title": "Interdisciplinary",
+   "organization": "Department of the Army - U.S. Army Corps of Engineers",
+   "locations": [
+    "Vicksburg, Mississippi"
+   ],
+   "remote": false,
+   "pay_min": 90925,
+   "pay_max": 145483,
+   "grade": "GS-13/13",
+   "posted": "2026-12-08",
+   "closes": "2026-12-18",
+   "url": "https://www.usajobs.gov:443/job/895751000",
+   "summary": "Who May Apply: Only applicants who meet one of the employment authority categories below are eligible to apply for this job. You will be asked to identify which category or categories you meet, and to provide documents which prove you meet the category or categories you selected. See Proof of Eligibility for an extensive list of document requirements for all employment authorities. Current Department of Army Civilian Employees Interagency Career Transition Assistance Plan Land Management Workforce Flexibility Act Military Spouses, under Executive Order (E.O.) 13473 Priority Placement Program, ",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-894228300",
+   "source": "USAJobs",
+   "title": "Ecologist (General) (Seasonal)",
+   "organization": "Department of the Interior - National Park Service",
+   "locations": [
+    "Anchorage, Alaska",
+    "King Salmon, Alaska"
+   ],
+   "remote": false,
+   "pay_min": 69555,
+   "pay_max": 90418,
+   "grade": "GS-9/9",
+   "posted": "2026-11-25",
+   "closes": "2026-12-09",
+   "url": "https://www.usajobs.gov:443/job/894228300",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/09/2026-unless otherwise stated in this vacancy announcement. To receive credit for experience, your resume MUST state either \"full-time\" (or \"40 hours a week\") or \"part-time\" with the number of hours worked per week to ensure proper crediting of specialized experience. Failure to adequately provide information needed to determine number of hours worked in each position may result in that time not being credited when evaluating qualifying experience. For periods of time that reflect military service, the DD-214 or State",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-895114800",
+   "source": "USAJobs",
+   "title": "COMMUNITY PLANNER",
+   "organization": "Department of the Navy - Commander, Navy Installations Command",
+   "locations": [
+    "Washington Navy Yard, District of Columbia"
+   ],
+   "remote": false,
+   "pay_min": 102415,
+   "pay_max": 133142,
+   "grade": "GS-12/12",
+   "posted": "2026-12-03",
+   "closes": "2026-12-09",
+   "url": "https://www.usajobs.gov:443/job/895114800",
+   "summary": "In addition to the Basic Requirements for this position, your resume must also demonstrate at least one year of specialized experience at or equivalent to the GS-11 grade level or pay band in the Federal service or equivalent experience in the private or public sector. Specialized experience must demonstrate the following: 1) Utilizing the Navy Shore Facility Planning System (SFPS) and demonstrate experience with all major components of that system; 2) Utilizing analytic skills to analyze engineering, management, and economic data; develop appropriate alternatives; and identify benefits and li",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895470700",
+   "source": "USAJobs",
+   "title": "General Engineer",
+   "organization": "Department of the Army - United States Army Installation Management Command",
+   "locations": [
+    "Carlisle Barracks, Pennsylvania"
+   ],
+   "remote": false,
+   "pay_min": 91320,
+   "pay_max": 118718,
+   "grade": "GS-12/12",
+   "posted": "2026-12-07",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/895470700",
+   "summary": "Who May Apply: Only applicants who meet one of the employment authority categories below are eligible to apply for this job. You will be asked to identify which category or categories you meet, and to provide documents which prove you meet the category or categories you selected. See Proof of Eligibility for an extensive list of document requirements for all employment authorities. Current Army Materiel Command (AMC) employees with competitive status Current Civilian Employees of the Command Interagency Career Transition Assistance Plan Land Management Workforce Flexibility Act Military Spouse",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-894700000",
+   "source": "USAJobs",
+   "title": "Interdisciplinary",
+   "organization": "Department of the Army - United States Army Installation Management Command",
+   "locations": [
+    "Fort Myer, Virginia"
+   ],
+   "remote": false,
+   "pay_min": 102415,
+   "pay_max": 133142,
+   "grade": "GS-12/12",
+   "posted": "2026-12-02",
+   "closes": "2026-12-14",
+   "url": "https://www.usajobs.gov:443/job/894700000",
+   "summary": "Who May Apply: Only applicants who meet one of the employment authority categories below are eligible to apply for this job. You will be asked to identify which category or categories you meet, and to provide documents which prove you meet the category or categories you selected. See Proof of Eligibility for an extensive list of document requirements for all employment authorities. Army Material Command (AMC) employees with competitive status Current Civilian Employees of the Command Interagency Career Transition Assistance Plan Land Management Workforce Flexibility Act Military Spouses, under",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895434600",
+   "source": "USAJobs",
+   "title": "INTERDISCIPLINARY COMMUNITY PLANNER/ENGINEER/ARCHITECT",
+   "organization": "Department of the Navy - Commander, Navy Installations Command",
+   "locations": [
+    "Guantanamo Bay, Cuba"
+   ],
+   "remote": false,
+   "pay_min": 76463,
+   "pay_max": 99404,
+   "grade": "GS-12/12",
+   "posted": "2026-12-04",
+   "closes": "2026-12-09",
+   "url": "https://www.usajobs.gov:443/job/895434600",
+   "summary": "In addition to the Basic Requirements for this position, your resume must also demonstrate at least one year of specialized experience at or equivalent to the (GS-11) grade level or pay band in the Federal service or equivalent experience in the private or public sector. Specialized experience must demonstrate the following: 1) developing or reviewing master plans, Military Construction (MCON) and special project planning for preparing forms, Asset Evaluations, Basic Facility Requirements and economic analysis; 2) preparing statements of works and independent government estimates; 3) performin",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895552200",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (Temporary)",
+   "organization": "Department of the Interior - National Park Service",
+   "locations": [
+    "Tucson, Arizona"
+   ],
+   "remote": false,
+   "pay_min": 51251,
+   "pay_max": 66622,
+   "grade": "GS-7/7",
+   "posted": "2026-12-07",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/895552200",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. To receive credit for experience, your resume MUST state either \"full-time\" (or \"40 hours a week\") or \"part-time\" with the number of hours worked per week to ensure proper crediting of specialized experience. Failure to adequately provide information needed to determine number of hours worked in each position may result in that time not being credited when evaluating qualifying experience. For periods of time that reflect military service, the DD-214 or State",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-894978000",
+   "source": "USAJobs",
+   "title": "Emergency Management Specialist",
+   "organization": "Executive Office of the President - Office of Administration",
+   "locations": [
+    "Washington, District of Columbia"
+   ],
+   "remote": false,
+   "pay_min": 85447,
+   "pay_max": 111087,
+   "grade": "GS-11/11",
+   "posted": "2026-12-03",
+   "closes": "2026-12-10",
+   "url": "https://www.usajobs.gov:443/job/894978000",
+   "summary": "ALL QUALIFICATION REQUIREMENTS, INCLUDING EDUCATION, SPECIALIZED EXPERIENCE, CERTIFICATIONS, AND APPLICABLE ELIGIBILITY REQUIREMENTS, MUST BE MET BY THE CLOSING DATE OF THE ANNOUNCEMENT. MINIMUM QUALIFICATION REQUIREMENTS: Applicants must meet the applicable qualification requirements established by the Office of Personnel Management (OPM) for the occupational series and grade level of the position. To be considered qualified, applicants must demonstrate that they possess the required experience, education, or an appropriate combination of education and experience, as applicable to the positio",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-895424000",
+   "source": "USAJobs",
+   "title": "Archeologist- Field Unit Local Hiring Authority (FUL)",
+   "organization": "Department of the Interior - National Park Service",
+   "locations": [
+    "El Portal, California"
+   ],
+   "remote": false,
+   "pay_min": 62033,
+   "pay_max": 80648,
+   "grade": "GS-9/9",
+   "posted": "2026-12-04",
+   "closes": "2026-12-10",
+   "url": "https://www.usajobs.gov:443/job/895424000",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/10/2026-unless otherwise stated in this vacancy announcement. All candidates must also meet Time-in-Grade requirements. To receive credit for experience, your resume MUST state either \"full-time\" (or \"40 hours a week\") or \"part-time\" with the number of hours worked per week to ensure proper crediting of specialized experience. Failure to adequately provide information needed to determine number of hours worked in each position may result in that time not being credited when evaluating qualifying experience. For periods ",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-893942300",
+   "source": "USAJobs",
+   "title": "Meteorologist",
+   "organization": "Department of Agriculture - Office of the Chief Economist",
+   "locations": [
+    "Washington, District of Columbia"
+   ],
+   "remote": false,
+   "pay_min": 102415,
+   "pay_max": 133142,
+   "grade": "GS-12/12",
+   "posted": "2026-11-23",
+   "closes": "2026-12-11",
+   "url": "https://www.usajobs.gov:443/job/893942300",
+   "summary": "Applicants must meet all qualifications and eligibility requirements by the closing date of the announcement including specialized experience and/or education, as defined below. Minimum Qualifications: Applicants must meet the Specialized Experience and/or Education requirements as shown below. If qualifying based on experience, your application or resume must clearly show that you possess the specialized experience requirements. Specialized experience is defined as experience that is typically in or related to the work of the position to be filled and has equipped you with the particular know",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-893941500",
+   "source": "USAJobs",
+   "title": "Meteorologist",
+   "organization": "Department of Agriculture - Office of the Chief Economist",
+   "locations": [
+    "Washington, District of Columbia"
+   ],
+   "remote": false,
+   "pay_min": 121785,
+   "pay_max": 158322,
+   "grade": "GS-13/13",
+   "posted": "2026-11-23",
+   "closes": "2026-12-11",
+   "url": "https://www.usajobs.gov:443/job/893941500",
+   "summary": "Applicants must meet all qualifications and eligibility requirements by the closing date of the announcement including specialized experience and/or education, as defined below. Minimum Qualifications: Applicants must meet the Specialized Experience and/or Education requirements as shown below. If qualifying based on experience, your application or resume must clearly show that you possess the specialized experience requirements. Specialized experience is defined as experience that is typically in or related to the work of the position to be filled and has equipped you with the particular know",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-853050700",
+   "source": "USAJobs",
+   "title": "GENERAL ENGINEER",
+   "organization": "Department of the Air Force - Department of the Air Force Headquarters",
+   "locations": [
+    "Eielson AFB, Alaska",
+    "Elmendorf AFB, Alaska",
+    "Fort Richardson, Alaska",
+    "Maxwell AFB, Alabama",
+    "Little Rock AFB, Arkansas",
+    "Davis Monthan AFB, Arizona",
+    "Davis Monthan AFB, Arizona",
+    "Luke AFB, Arizona",
+    "Beale AFB, California",
+    "Edwards AFB, California",
+    "El Segundo, California",
+    "Los Angeles, California",
+    "March AFB, California",
+    "Travis AFB, California",
+    "Vandenberg AFB, California",
+    "Air Force Academy, Colorado",
+    "Buckley AFB, Colorado",
+    "Cheyenne Mountain AFB, Colorado",
+    "Colorado Springs, Colorado",
+    "Peterson AFB, Colorado",
+    "Schriever AFB, Colorado",
+    "Joint Base Anacostia-Bolling, District of Columbia",
+    "Dover AFB, Delaware",
+    "Cape Canaveral, Florida",
+    "Cape Canaveral AFS, Florida",
+    "Eglin AFB, Florida",
+    "Homestead AFB, Florida",
+    "Hurlburt Field, Florida",
+    "MacDill AFB, Florida",
+    "Patrick AFB, Florida",
+    "Tyndall AFB, Florida",
+    "Dobbins AFB, Georgia",
+    "Moody AFB, Georgia",
+    "Robins AFB, Georgia",
+    "Hickam AFB, Hawaii",
+    "Pearl Harbor, Hawaii",
+    "Mountain Home AFB, Idaho",
+    "Scott AFB, Illinois",
+    "Grissom AFB, Indiana",
+    "McConnell AFB, Kansas",
+    "Barksdale AFB, Louisiana",
+    "Hanscom AFB, Massachusetts",
+    "Westover Air Reserve Base, Massachusetts",
+    "Andrews AFB, Maryland",
+    "Linthicum Heights, Maryland",
+    "Selfridge ANG Base, Michigan",
+    "Whiteman AFB, Missouri",
+    "Columbus AFB, Mississippi",
+    "Keesler AFB, Mississippi",
+    "Malmstrom AFB, Montana",
+    "Pope AFB, North Carolina",
+    "Seymour Johnson AFB, North Carolina",
+    "Grand Forks AFB, North Dakota",
+    "Minot AFB, North Dakota",
+    "Offutt AFB, Nebraska",
+    "New Boston, New Hampshire",
+    "Fort Dix, New Jersey",
+    "Lakehurst, New Jersey",
+    "McGuire AFB, New Jersey",
+    "Cannon AFB, New Mexico",
+    "Holloman AFB, New Mexico",
+    "Kirtland AFB, New Mexico",
+    "Nellis AFB, Nevada",
+    "Niagara Falls, New York",
+    "Wright-Patterson AFB, Ohio",
+    "Wright-Patterson AFB, Ohio",
+    "Youngstown, Ohio",
+    "Youngstown, Ohio",
+    "Altus AFB, Oklahoma",
+    "Tinker AFB, Oklahoma",
+    "Vance AFB, Oklahoma",
+    "Greater Pittsburgh Airport, Pennsylvania",
+    "Pittsburgh, Pennsylvania",
+    "Charleston AFB, South Carolina",
+    "Shaw AFB, South Carolina",
+    "Ellsworth AFB, South Dakota",
+    "Arnold AFB, Tennessee",
+    "Dyess AFB, Texas",
+    "Fort Sam Houston, Texas",
+    "Goodfellow AFB, Texas",
+    "Kelly AFB, Texas",
+    "Lackland AFB, Texas",
+    "Laughlin AFB, Texas",
+    "Randolph AFB, Texas",
+    "San Antonio, Texas",
+    "Sheppard AFB, Texas",
+    "Hill AFB, Utah",
+    "Alexandria, Virginia",
+    "Arlington, Virginia",
+    "Dahlgren, Virginia",
+    "Fort Eustis, Virginia",
+    "Langley AFB, Virginia",
+    "Pentagon, Arlington, Virginia",
+    "Fairchild AFB, Washington",
+    "McChord AFB, Washington",
+    "Warren AFB, Wyoming"
+   ],
+   "remote": false,
+   "pay_min": 74678,
+   "pay_max": 192331,
+   "grade": "GS-11/15",
+   "posted": "2025-12-22",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/853050700",
+   "summary": "Qualifications In order to qualify, you must meet the specialized experience requirements described in the Office of Personnel Management (OPM) Qualification Standards for General Schedule, Qualification Standard for Professional and Scientific Positions. BASIC REQUIREMENTS: Degree: Professional Engineering. To be acceptable, the curriculum must: (1) be in a school of engineering with at least one curriculum accredited by the Accreditation Board for Engineering and Technology (ABET) as a professional engineering curriculum; or (2) include differential and integral calculus and courses (more ad",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-894704800",
+   "source": "USAJobs",
+   "title": "Fish and Wildlife Biologist",
+   "organization": "Department of the Interior - U.S. Fish and Wildlife Service",
+   "locations": [
+    "Hagatna, Guam",
+    "Honolulu, Hawaii"
+   ],
+   "remote": false,
+   "pay_min": 89508,
+   "pay_max": 121482,
+   "grade": "GS-12/12",
+   "posted": "2026-12-02",
+   "closes": "2026-12-16",
+   "url": "https://www.usajobs.gov:443/job/894704800",
+   "summary": "All qualifications must be met by the closing date of this announcement - 12/16/2026-unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. For current Federal employees, if hours worked per week are not included on your resume, you must submit a non-award SF-50 as part of your application to be used to validate your work schedule and determine the amount of specialized experience that you will be granted. An award SF-50 will not be acceptable documentation for which to consider your amount of q",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-894866100",
+   "source": "USAJobs",
+   "title": "IT Cybersecurity Specialist (Digital Forensics)",
+   "organization": "Department of Justice - U.S. Marshals Service",
+   "locations": [
+    "Springfield, Virginia"
+   ],
+   "remote": false,
+   "pay_min": 121785,
+   "pay_max": 158322,
+   "grade": "GS-13/13",
+   "posted": "2026-12-03",
+   "closes": "2026-12-10",
+   "url": "https://www.usajobs.gov:443/job/894866100",
+   "summary": "You may qualify at the GS-2210-13 level, if you fulfill the following qualifications: Specialized Experience: Must have one year (52 weeks) of full-time specialized experience equivalent to at least the GS-12 grade level in the federal service performing the following duties: 1. Provide technical advice, guidance, and assistance on cybersecurity and digital forensic capabilities. 2. Manage a secure IT program consistent with organizational guidelines and standards. 3. Knowledge of the principles, methods, or tools for developing, scheduling, coordinating, and managing projects and resources, i",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-895084300",
+   "source": "USAJobs",
+   "title": "INTELLIGENCE SPECIALIST",
+   "organization": "Department of the Air Force - Department of the Air Force Headquarters",
+   "locations": [
+    "Wright-Patterson AFB, Ohio"
+   ],
+   "remote": false,
+   "pay_min": 77460,
+   "pay_max": 100703,
+   "grade": "GG-11/11",
+   "posted": "2026-12-04",
+   "closes": "2026-12-10",
+   "url": "https://www.usajobs.gov:443/job/895084300",
+   "summary": "*********THIS IS AN AIR RESERVE TECHNICIAN (ART) POSITION*********** ARTs are part of the regular career civil service and enjoy all the benefits granted to Federal employees in the competitive civil service. In addition, ARTs are required to maintain their active membership in the Air Force (AF0 Reserve unit where assigned. ARTs receive on average one weekend of military training per month. They are eligible for 15 days active duty tour each year for which military leave is granted with full civilian pay. Air Reserve units and members are subject to immediate call to active duty in mobilizati",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Defense"
   },
   {
    "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/building-engineer-aacog/",
@@ -102,6 +985,788 @@
     "training"
    ],
    "sector": "Regional Government"
+  },
+  {
+   "id": "usajobs-863324300",
+   "source": "USAJobs",
+   "title": "Physical Science",
+   "organization": "Department of the Air Force - Department of the Air Force Headquarters",
+   "locations": [
+    "Salt Lake City, Utah",
+    "Seattle, Washington",
+    "Phoenix, Arizona",
+    "Los Angeles, California",
+    "San Francisco, California",
+    "Denver, Colorado",
+    "Washington, District of Columbia",
+    "Miami, Florida",
+    "Atlanta, Georgia",
+    "Chicago, Illinois",
+    "Indianapolis, Indiana",
+    "New Orleans, Louisiana",
+    "Boston, Massachusetts",
+    "Minneapolis, Minnesota",
+    "Kansas City, Missouri",
+    "Albuquerque, New Mexico",
+    "New York, New York",
+    "Oklahoma City, Oklahoma",
+    "Portland, Oregon",
+    "Austin, Texas"
+   ],
+   "remote": false,
+   "pay_min": 22584,
+   "pay_max": 164301,
+   "grade": "GS-1/15",
+   "posted": "2026-03-31",
+   "closes": "2027-03-30",
+   "url": "https://www.usajobs.gov:443/job/863324300",
+   "summary": "For additional information on direct hire opportunities with the Air Force please click here. The Air Force offers qualified applicants opportunities to be hired for certain occupations covered by Direct Hire Authorities (DHA). The use of DHA is a fast-track method of hiring applicants from the public with no prior federal status using a non-traditional method of recruitment. To find additional information on \"What Is DHA\" and to view and/or apply to current DHA opportunities listed on Air Force Civilian Service's \"Direct Hire Job Board\", please click here. For additional information on direct",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895147300",
+   "source": "USAJobs",
+   "title": "Interdisciplinary",
+   "organization": "Department of the Army - U.S. Army Corps of Engineers",
+   "locations": [
+    "District of Columbia, District of Columbia"
+   ],
+   "remote": false,
+   "pay_min": 169279,
+   "pay_max": 197200,
+   "grade": "DB-5/5",
+   "posted": "2026-12-04",
+   "closes": "2026-12-18",
+   "url": "https://www.usajobs.gov:443/job/895147300",
+   "summary": "Who May Apply: Only applicants who meet one of the employment authority categories below are eligible to apply for this job. You will be asked to identify which category or categories you meet, and to provide documents which prove you meet the category or categories you selected. See Proof of Eligibility for an extensive list of document requirements for all employment authorities. Current Civilian Employees of the Command Interagency Career Transition Assistance Plan Land Management Workforce Flexibility Act Military Spouses, under Executive Order (E.O.) 13473 Veterans Employment Opportunity ",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895241500",
+   "source": "USAJobs",
+   "title": "Supervisory Interdisciplinary",
+   "organization": "Department of the Army - U.S. Army Corps of Engineers",
+   "locations": [
+    "Tulsa, Oklahoma"
+   ],
+   "remote": false,
+   "pay_min": 106437,
+   "pay_max": 138370,
+   "grade": "GS-13/13",
+   "posted": "2026-12-04",
+   "closes": "2026-12-10",
+   "url": "https://www.usajobs.gov:443/job/895241500",
+   "summary": "Who May Apply: Only applicants who meet one of the employment authority categories below are eligible to apply for this job. You will be asked to identify which category or categories you meet, and to provide documents which prove you meet the category or categories you selected. See Proof of Eligibility for an extensive list of document requirements for all employment authorities. Current Department of Army Civilian Employees Current Department of Defense (DOD) Civilian Employee (non-Army) Interagency Career Transition Assistance Plan Land Management Workforce Flexibility Act Military Spouses",
+   "score": 0,
+   "matched_terms": [
+    "-supervisor"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895583500",
+   "source": "USAJobs",
+   "title": "ASSISTANT/SENIOR WARGAMING FELLOW",
+   "organization": "Department of Defense - National Defense University",
+   "locations": [
+    "Bethesda, Maryland"
+   ],
+   "remote": false,
+   "pay_min": 57736,
+   "pay_max": 183428,
+   "grade": "AD-1/4",
+   "posted": "2026-12-08",
+   "closes": "2026-12-22",
+   "url": "https://www.usajobs.gov:443/job/895583500",
+   "summary": "Required Qualifications: AD-0101-01 Wargaming Assistant: A bachelor's degree from a regionally accredited institution of higher education (or equivalent) in an appropriate discipline (such as political science, history, international relations, intelligence analysis, economics, etc.) is required for the position. Demonstrated potential to conduct research, academic writing, and perform teaching tasks, particularly in the fields of international relations and national/homeland security. Experience relevant to planning academic-oriented programs and events, working with program stakeholders/clie",
+   "score": 0,
+   "matched_terms": [
+    "training",
+    "-senior"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-892927900",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (Biochemistry) (Seasonal)",
+   "organization": "Department of the Interior - National Park Service",
+   "locations": [
+    "Empire, Michigan"
+   ],
+   "remote": false,
+   "pay_min": 50294,
+   "pay_max": 65374,
+   "grade": "GS-6/7",
+   "posted": "2026-11-16",
+   "closes": "2027-03-17",
+   "url": "https://www.usajobs.gov:443/job/892927900",
+   "summary": "All qualifications must be met by the closing date of this announcement-03/17/2027-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-890212100",
+   "source": "USAJobs",
+   "title": "Land Surveyor",
+   "organization": "Department of the Army - U.S. Army Corps of Engineers",
+   "locations": [
+    "Portland, Oregon"
+   ],
+   "remote": false,
+   "pay_min": 96443,
+   "pay_max": 125378,
+   "grade": "GS-12/12",
+   "posted": "2026-10-26",
+   "closes": "2026-12-23",
+   "url": "https://www.usajobs.gov:443/job/890212100",
+   "summary": "Who May Apply: Only applicants who meet one of the employment authority categories below are eligible to apply for this job. You will be asked to identify which category or categories you meet, and to provide documents which prove you meet the category or categories you selected. See Proof of Eligibility for an extensive list of document requirements for all employment authorities. 30 Percent or More Disabled Veterans Current Department of Army Civilian Employees Interagency Career Transition Assistance Plan Land Management Workforce Flexibility Act Military Spouses, under Executive Order (E.O",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-891900000",
+   "source": "USAJobs",
+   "title": "Summer 2027 SEC Scholars Business Program- RO (Volunteer)",
+   "organization": "Other Agencies and Independent Organizations - Securities and Exchange Commission",
+   "locations": [
+    "Los Angeles, California",
+    "San Francisco, California",
+    "Denver, Colorado",
+    "Miami, Florida",
+    "Atlanta, Georgia",
+    "Chicago, Illinois",
+    "Boston, Massachusetts",
+    "New York, New York",
+    "Philadelphia, Pennsylvania",
+    "Fort Worth, Texas"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "SK-00/00",
+   "posted": "2026-11-09",
+   "closes": "2026-12-14",
+   "url": "https://www.usajobs.gov:443/job/891900000",
+   "summary": "The SEC is looking for students in the following fields of study: Accounting Bio-Technology Business Administration Chemistry Communications Computer Science Contracts/Purchasing Criminal Justice Cybersecurity Data Science Engineering English Finance Geographic Information Systems (GIS) Government Graphic/Web Design History Human Resources Information Technology/Systems International Affairs Journalism Library Sciences Literature Marketing Mathematics Political Science Project Management Psychology Public Administration Social Media Sociology Eligibility Requirements: In order to be eligible f",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-891901100",
+   "source": "USAJobs",
+   "title": "Summer 2027 SEC Scholars Business Program- HQ (Volunteer)",
+   "organization": "Other Agencies and Independent Organizations - Securities and Exchange Commission",
+   "locations": [
+    "Washington, District of Columbia"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "SK-00/00",
+   "posted": "2026-11-09",
+   "closes": "2026-12-14",
+   "url": "https://www.usajobs.gov:443/job/891901100",
+   "summary": "The SEC is looking for students in the following fields of study: Accounting Bio-Technology Business Administration Chemistry Communications Computer Science Contracts/Purchasing Criminal Justice Cybersecurity Data Science Engineering English Finance Geographic Information Systems (GIS) Government Graphic/Web Design History Human Resources Information Technology/Systems International Affairs Journalism Library Sciences Literature Marketing Mathematics Political Science Project Management Psychology Public Administration Social Media Sociology Eligibility Requirements: In order to be eligible f",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-895062800",
+   "source": "USAJobs",
+   "title": "Supervisory Management and Program Analyst",
+   "organization": "Department of the Interior - Bureau of Reclamation",
+   "locations": [
+    "Lakewood, Colorado",
+    "Boise, Idaho",
+    "Tacoma, Washington"
+   ],
+   "remote": false,
+   "pay_min": 125776,
+   "pay_max": 183782,
+   "grade": "GS-14/14",
+   "posted": "2026-12-04",
+   "closes": "2026-12-11",
+   "url": "https://www.usajobs.gov:443/job/895062800",
+   "summary": "All qualifications must be met by the closing date of this announcement - 12/11/2026-unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. For current Federal employees, if hours worked per week are not included on your resume, you must submit a non-award SF-50 as part of your application to be used to validate your work schedule and determine the amount of specialized experience that you will be granted. An award SF-50 will not be acceptable documentation for which to consider your amount of q",
+   "score": 0,
+   "matched_terms": [
+    "training",
+    "-supervisor"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-894366400",
+   "source": "USAJobs",
+   "title": "REAL PROPERTY MANAGEMENT BRANCH MANAGER",
+   "organization": "Department of the Navy - Commander, Navy Installations Command",
+   "locations": [
+    "Bangor, Washington"
+   ],
+   "remote": false,
+   "pay_min": 119630,
+   "pay_max": 155521,
+   "grade": "GS-13/13",
+   "posted": "2026-11-25",
+   "closes": "2026-12-08",
+   "url": "https://www.usajobs.gov:443/job/894366400",
+   "summary": "Your resume must demonstrate at least one year of specialized experience at or equivalent to the GS-12 grade level or pay band in the Federal service or equivalent experience in the private or public sector. Specialized experience must demonstrate the following: 1) Managing real property portfolios and shore facility planning systems, including utilizing esystems to develop facility requirements and planning documents that drive facility and land use in alignment with the installation's future mission requirements. 2.) Developing long-term shore infrastructure strategies and providing clear, c",
+   "score": 0,
+   "matched_terms": [
+    "training",
+    "-manager"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-892928200",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (Plants) (Seasonal)",
+   "organization": "Department of the Interior - National Park Service",
+   "locations": [
+    "Bar Harbor, Maine"
+   ],
+   "remote": false,
+   "pay_min": 40602,
+   "pay_max": 65374,
+   "grade": "GS-5/7",
+   "posted": "2026-11-16",
+   "closes": "2027-03-17",
+   "url": "https://www.usajobs.gov:443/job/892928200",
+   "summary": "All qualifications must be met by the closing date of this announcement-03/17/2027-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-892915700",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (Wildlife) (Seasonal)",
+   "organization": "Department of the Interior - National Park Service",
+   "locations": [
+    "Bar Harbor, Maine"
+   ],
+   "remote": false,
+   "pay_min": 40602,
+   "pay_max": 58843,
+   "grade": "GS-5/6",
+   "posted": "2026-11-16",
+   "closes": "2027-03-17",
+   "url": "https://www.usajobs.gov:443/job/892915700",
+   "summary": "All qualifications must be met by the closing date of this announcement-03/17/2027-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-894919700",
+   "source": "USAJobs",
+   "title": "COMMUNITY PLANNER",
+   "organization": "Department of the Air Force - U.S. Air Forces, Europe",
+   "locations": [
+    "Mildenhall, United Kingdom"
+   ],
+   "remote": false,
+   "pay_min": 76463,
+   "pay_max": 99404,
+   "grade": "GS-12/12",
+   "posted": "2026-12-02",
+   "closes": "2026-12-09",
+   "url": "https://www.usajobs.gov:443/job/894919700",
+   "summary": "In order to qualify, you must meet the specialized experience requirements described in the Office of Personnel Management (OPM) Qualification Standards for General Schedule Positions, Community Planning Series 0020; Group Coverage Qualification Standard for Professional and Scientific Positions. BASIC REQUIREMENT: Degree: community planning; or related field such as urban affairs, architecture, landscape architecture, engineering, sociology, geography, economics, political science, or public administration that included at least 12 semester hours in the planning process, socioeconomic and phy",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-894751700",
+   "source": "USAJobs",
+   "title": "Supervisory General Engineer",
+   "organization": "Department of the Army - U.S. Army Sustainment Command",
+   "locations": [
+    "Pine Bluff Arsenal, Arkansas"
+   ],
+   "remote": false,
+   "pay_min": 106437,
+   "pay_max": 138370,
+   "grade": "GS-13/13",
+   "posted": "2026-12-02",
+   "closes": "2026-12-16",
+   "url": "https://www.usajobs.gov:443/job/894751700",
+   "summary": "Who May Apply: US Citizens In order to qualify, you must meet the education and/or experience requirements described below. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community; student; social). You will receive credit for all qualifying experience, including volunteer experience. Your resume must clearly describe your relevant experience; if qualifying based on education, your transcripts will be required as pa",
+   "score": 0,
+   "matched_terms": [
+    "training",
+    "-supervisor"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895314800",
+   "source": "USAJobs",
+   "title": "COMMUNITY PLANNER INTERDISCIPLINARY",
+   "organization": "Department of the Air Force - Air Combat Command",
+   "locations": [
+    "Nellis AFB, Nevada"
+   ],
+   "remote": false,
+   "pay_min": 51542,
+   "pay_max": 118857,
+   "grade": "GS-7/12",
+   "posted": "2026-12-07",
+   "closes": "2026-12-18",
+   "url": "https://www.usajobs.gov:443/job/895314800",
+   "summary": "In order to qualify, you must meet the specialized experience requirements described in the Office of Personnel Management (OPM) Qualification Standards for General Schedule Positions, Group Coverage Qualification Standard for Professional and Scientific Positions. BASIC REQUIREMENT OR INDIVIDUAL OCCUPATIONAL REQUIREMENT GS-0020 COMMUNITY PLANNER: https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/0000/community-planning-series-0020/ BASIC REQUIREMENT OR INDIVIDUAL OCCUPATIONAL REQUIREMENT GS-0801 GENERAL ENGINEER: https://www.opm.g",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-894353200",
+   "source": "USAJobs",
+   "title": "Engineering Technician-Direct Hire Authority",
+   "organization": "Department of the Air Force - Air Force Materiel Command",
+   "locations": [
+    "Edwards AFB, California",
+    "Eglin AFB, Florida",
+    "Holloman AFB, New Mexico",
+    "Nellis AFB, Nevada",
+    "Arnold AFB, Tennessee",
+    "Hill AFB, Utah"
+   ],
+   "remote": false,
+   "pay_min": 61722,
+   "pay_max": 97087,
+   "grade": "NJ-3/3",
+   "posted": "2026-11-27",
+   "closes": "2026-12-11",
+   "url": "https://www.usajobs.gov:443/job/894353200",
+   "summary": "Experience requirements are described in the Office of Personnel Management (OPM) Qualification Standards for General Schedule Positions, Engineering Technical Series 0802 .BASIC REQUIREMENT OR INDIVIDUAL OCCUPATIONAL REQUIREMENT: This series covers technical positions supervising, leading, or performing work involving applying a practical knowledge of the: Methods and techniques of engineering or architecture; and Construction, application, properties, operations, and limitations of engineering systems, processes, structures, machinery, devices, and materials. Specialized Experience (for posi",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-894751000",
+   "source": "USAJobs",
+   "title": "Supervisory General Engineer",
+   "organization": "Department of the Army - U.S. Army Sustainment Command",
+   "locations": [
+    "Pine Bluff Arsenal, Arkansas"
+   ],
+   "remote": false,
+   "pay_min": 106437,
+   "pay_max": 138370,
+   "grade": "GS-13/13",
+   "posted": "2026-12-02",
+   "closes": "2026-12-16",
+   "url": "https://www.usajobs.gov:443/job/894751000",
+   "summary": "Who May Apply: Only applicants who meet one of the employment authority categories below are eligible to apply for this job. You will be asked to identify which category or categories you meet, and to provide documents which prove you meet the category or categories you selected. See Proof of Eligibility for an extensive list of document requirements for all employment authorities. Current Department of Army Civilian Employees Interagency Career Transition Assistance Plan Land Management Workforce Flexibility Act Military Spouses, under Executive Order (E.O.) 13473 Priority Placement Program, ",
+   "score": 0,
+   "matched_terms": [
+    "training",
+    "-supervisor"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895583800",
+   "source": "USAJobs",
+   "title": "Environmental Protection Specialist",
+   "organization": "Department of Homeland Security - Federal Emergency Management Agency",
+   "locations": [
+    "Oakland, California"
+   ],
+   "remote": false,
+   "pay_min": 77161,
+   "pay_max": 145468,
+   "grade": "IC-9/12",
+   "posted": "2026-12-08",
+   "closes": "2026-12-18",
+   "url": "https://www.usajobs.gov:443/job/895583800",
+   "summary": "All qualifications and eligibility requirements must be met by the closing date of the announcement. To qualify for this Environmental Protection Specialist position at the IC-09 level, you must possess one full year of specialized experience equivalent to at least the IC-07 level in the Federal government, which has equipped you with the skills needed to successfully perform the duties of the position. Experience may be obtained in the federal government, a state or local government, or private sector, and must demonstrate the following: Assisting with project reviews to evaluate compliance w",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-893240600",
+   "source": "USAJobs",
+   "title": "Director, Human Development Directorate",
+   "organization": "Department of Defense - National Geospatial-Intelligence Agency",
+   "locations": [
+    "Springfield, Virginia"
+   ],
+   "remote": false,
+   "pay_min": 151661,
+   "pay_max": 228000,
+   "grade": "IE-03/03",
+   "posted": "2026-11-10",
+   "closes": "2026-12-10",
+   "url": "https://www.usajobs.gov:443/job/893240600",
+   "summary": "Eligibility for this executive level position will be based upon a clear demonstration that the applicant has experience of the scope and quality sufficient to effectively carry out the assignments of the position. Successful applicants will be distinguished from other applicants by a review of the Executive Competencies, Technical Competencies, Technical Qualifications, Executive Core Qualifications, Intelligence Community Senior Officer Core Qualifications, and Education Requirements, if required. An applicant's resume must show that their experience, education and accomplishments reflect th",
+   "score": 0,
+   "matched_terms": [
+    "-director"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-893595300",
+   "source": "USAJobs",
+   "title": "Program Director, Collection Services (IPC) and Data Services (IPD) Program Management Office",
+   "organization": "Department of Defense - National Geospatial-Intelligence Agency",
+   "locations": [
+    "Springfield, Virginia"
+   ],
+   "remote": false,
+   "pay_min": 151661,
+   "pay_max": 209600,
+   "grade": "IP-01/01",
+   "posted": "2026-11-17",
+   "closes": "2026-12-08",
+   "url": "https://www.usajobs.gov:443/job/893595300",
+   "summary": "Eligibility for this executive level position will be based upon a clear demonstration that the applicant has experience of the scope and quality sufficient to effectively carry out the assignments of the position. Successful applicants will be distinguished from other applicants by a review of the Executive Competencies, Technical Competencies, Mandatory Qualifications, Intelligence Community Senior Officer Core Qualifications, and Education Requirements, if required. An applicant's resume must show that their experience, education and accomplishments reflect the competence and professional s",
+   "score": 0,
+   "matched_terms": [
+    "workflow",
+    "-director"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895456100",
+   "source": "USAJobs",
+   "title": "Director, GEOINT Innovation an",
+   "organization": "Department of Defense - National Geospatial-Intelligence Agency",
+   "locations": [
+    "Springfield, Virginia"
+   ],
+   "remote": false,
+   "pay_min": 151661,
+   "pay_max": 219000,
+   "grade": "IE-02/02",
+   "posted": "2026-11-30",
+   "closes": "2026-12-15",
+   "url": "https://www.usajobs.gov:443/job/895456100",
+   "summary": "Eligibility for this executive level position will be based upon a clear demonstration that the applicant has experience of the scope and quality sufficient to effectively carry out the assignments of the position. Successful applicants will be distinguished from other applicants by a review of the Executive Competencies, Technical Competencies, Technical Qualifications, Executive Core Qualifications, Intelligence Community Senior Officer Core Qualifications, and Education Requirements, if required. An applicant's resume must show that their experience, education and accomplishments reflect th",
+   "score": 0,
+   "matched_terms": [
+    "-director"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895460400",
+   "source": "USAJobs",
+   "title": "Director, GEOINT Innovation an",
+   "organization": "Department of Defense - National Geospatial-Intelligence Agency",
+   "locations": [
+    "Springfield, Virginia"
+   ],
+   "remote": false,
+   "pay_min": 151661,
+   "pay_max": 219000,
+   "grade": "IE-02/02",
+   "posted": "2026-11-30",
+   "closes": "2026-12-15",
+   "url": "https://www.usajobs.gov:443/job/895460400",
+   "summary": "Eligibility for this executive level position will be based upon a clear demonstration that the applicant has experience of the scope and quality sufficient to effectively carry out the assignments of the position. Successful applicants will be distinguished from other applicants by a review of the Executive Competencies, Technical Competencies, Technical Qualifications, Executive Core Qualifications, Intelligence Community Senior Officer Core Qualifications, and Education Requirements, if required. An applicant's resume must show that their experience, education and accomplishments reflect th",
+   "score": 0,
+   "matched_terms": [
+    "-director"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-873443700",
+   "source": "USAJobs",
+   "title": "Security Guard",
+   "organization": "Department of the Army - U.S. Army Corps of Engineers",
+   "locations": [
+    "Alexandria, Virginia"
+   ],
+   "remote": false,
+   "pay_min": 51442,
+   "pay_max": 66872,
+   "grade": "GS-6/6",
+   "posted": "2026-06-18",
+   "closes": "2026-12-18",
+   "url": "https://www.usajobs.gov:443/job/873443700",
+   "summary": "This is an open continuous announcement. The announcement will close, without notice, when all the vacancies have been filled. The first applicant list will be pulled on 09 July 2026, which means the applications received between 18 June and 08 July 2026 will be the first to be reviewed. Applicant lists will be pulled in three week increments until the vacancies have been filled. Who May Apply: US Citizens In order to qualify, you must meet the experience requirements described below. Experience refers to paid and unpaid experience, including volunteer work done through National Service progra",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-895091800",
+   "source": "USAJobs",
+   "title": "Supervisory Data Scientist",
+   "organization": "Department of Homeland Security - Federal Emergency Management Agency",
+   "locations": [
+    "Atlanta, Georgia"
+   ],
+   "remote": false,
+   "pay_min": 133007,
+   "pay_max": 172915,
+   "grade": "GS-14/14",
+   "posted": "2026-12-03",
+   "closes": "2026-12-09",
+   "url": "https://www.usajobs.gov:443/job/895091800",
+   "summary": "Basic Requirements: Degree: Mathematics, statistics, computer science, data science or field directly related to the position. The degree must be in a major field of study (at least at the baccalaureate level) that is appropriate for the position. or Combination of education and experience: Courses equivalent to a major field of study (30 semester hours) as shown in paragraph A above, plus additional education or appropriate experience. Submission of transcript is required. Unofficial is acceptable at time of application. Official transcript will be required if selected. AND In addition to the",
+   "score": 0,
+   "matched_terms": [
+    "-supervisor"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-895138600",
+   "source": "USAJobs",
+   "title": "SUPERVISORY INTELLIGENCE OPERATIONS SPECIALIST",
+   "organization": "Department of the Navy - United States Fleet Forces Command",
+   "locations": [
+    "Stennis Space Center, Mississippi"
+   ],
+   "remote": false,
+   "pay_min": 106437,
+   "pay_max": 138370,
+   "grade": "GG-13/13",
+   "posted": "2026-12-04",
+   "closes": "2026-12-10",
+   "url": "https://www.usajobs.gov:443/job/895138600",
+   "summary": "Your resume must demonstrate at least one year of specialized experience at or equivalent to the next lower grade level (GG/GS-12) or pay band in the Federal service or equivalent experience in the private or public sector, such as: Experience as a supervisor or project manager directing subordinate employees or small project teams in the creation of all source intelligence products. Comprehensive knowledge of the Tasking, Collection, Processing, Exploitation, and Dissemination (TCPED) process. Knowledge of a wide range of Intelligence, Surveillance, and Reconnaissance (ISR) imagery systems, a",
+   "score": 0,
+   "matched_terms": [
+    "-supervisor"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-894581200",
+   "source": "USAJobs",
+   "title": "SUPERVISORY BORDER PATROL AGENT (INTELLIGENCE)",
+   "organization": "Department of Homeland Security - Customs and Border Protection",
+   "locations": [
+    "Spokane, Washington"
+   ],
+   "remote": false,
+   "pay_min": 109956,
+   "pay_max": 142944,
+   "grade": "GS-13/13",
+   "posted": "2026-12-03",
+   "closes": "2026-12-16",
+   "url": "https://www.usajobs.gov:443/job/894581200",
+   "summary": "You qualify for the GS-13 grade level if you possess 1 year of specialized experience equivalent to at least the next lower grade level, performing duties such as: Collecting, refining, analyzing, and disseminating strategic and tactical intelligence to identify trends, patterns, targets, and emerging threats related to border-security or law-enforcement operations; Using law-enforcement or intelligence information systems and databases to conduct queries, update records, produce intelligence or operational reports, and maintain data accuracy and integrity in accordance with applicable policy;",
+   "score": 0,
+   "matched_terms": [
+    "-supervisor"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-894167100",
+   "source": "USAJobs",
+   "title": "Supervisory Law Enforcement Information Systems Specialist",
+   "organization": "Department of Homeland Security - Customs and Border Protection",
+   "locations": [
+    "El Paso, Texas"
+   ],
+   "remote": false,
+   "pay_min": 74678,
+   "pay_max": 97087,
+   "grade": "GS-11/11",
+   "posted": "2026-12-02",
+   "closes": "2026-12-08",
+   "url": "https://www.usajobs.gov:443/job/894167100",
+   "summary": "Required Experience: To qualify for the GS-11 grade level you must possess 1 year of specialized experience equivalent to at least the next lower grade level, performing duties such as: Utilizing a variety of law enforcement databases and information systems, video/remote sensor data, geospatial information to collect and analyze tactical intelligence and produce intelligence reports. Identifying and reporting criminal history information, federal/state/local warrants, and driver's license information. Identifying threats and quickly relaying intelligence information, reports, and support to n",
+   "score": 0,
+   "matched_terms": [
+    "training",
+    "-supervisor"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-895292100",
+   "source": "USAJobs",
+   "title": "Supervisory Law Enforcement Information Systems Specialist",
+   "organization": "Department of Homeland Security - Customs and Border Protection",
+   "locations": [
+    "Pembroke Pines, Florida"
+   ],
+   "remote": false,
+   "pay_min": 79533,
+   "pay_max": 103399,
+   "grade": "GS-11/11",
+   "posted": "2026-12-08",
+   "closes": "2026-12-14",
+   "url": "https://www.usajobs.gov:443/job/895292100",
+   "summary": "Experience: You qualify for the GS-11 grade level if you possess 1 year of specialized experience equivalent to at least the next lower grade level, performing duties such as: Utilizing a variety of law enforcement databases and information systems, video/remote sensor data, geospatial information to collect and analyze tactical intelligence and produce intelligence reports. Identifying and reporting criminal history information, federal/state/local warrants, and driver's license information. Identifying threats and quickly relaying intelligence information, reports, and support to numerous fe",
+   "score": 0,
+   "matched_terms": [
+    "training",
+    "-supervisor"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-894472100",
+   "source": "USAJobs",
+   "title": "REAL PROPERTY ACCOUNTABILITY OFFICER (RPAO)",
+   "organization": "Department of the Navy - Commander, Navy Installations Command",
+   "locations": [
+    "Coronado, California"
+   ],
+   "remote": false,
+   "pay_min": 85307,
+   "pay_max": 132923,
+   "grade": "GS-11/12",
+   "posted": "2026-11-30",
+   "closes": "2026-12-14",
+   "url": "https://www.usajobs.gov:443/job/894472100",
+   "summary": "For GS-12: Your resume must demonstrate at least one year of specialized experience at or equivalent to the GS-11 grade level or pay band in the Federal service or equivalent experience in the private or public sector. Specialized experience must demonstrate the following such as: 1) Maintain and update land, buildings, structure, utilities, and relocatable property records to reflect additions, deletions and changes to a Real Property Inventory; 2) Coordinate with Project Managers and Acquisition personnel to draft technical documents required for construction and capital improvement projects",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-894191700",
+   "source": "USAJobs",
+   "title": "Supervisory Physical Scientist",
+   "organization": "Other Agencies and Independent Organizations - Environmental Protection Agency",
+   "locations": [
+    "Fort Meade, Maryland",
+    "Philadelphia, Pennsylvania"
+   ],
+   "remote": false,
+   "pay_min": 138595,
+   "pay_max": 180178,
+   "grade": "GS-14/14",
+   "posted": "2026-11-24",
+   "closes": "2026-12-08",
+   "url": "https://www.usajobs.gov:443/job/894191700",
+   "summary": "NOTE: You must meet qualification requirements, including any requirements described in the Education section, by the closing date of this announcement. To qualify for the GS-14 level, you must have 1 year of full-time* specialized experience equivalent to at least the GS-13 level defined as providing leadership, oversight, and technical expertise in quality assurance and data management; disseminating scientific and technical information through oral briefings and written documents; and coaching, mentoring, or leading others. You will need the following competencies in order to perform the du",
+   "score": 0,
+   "matched_terms": [
+    "training",
+    "-supervisor"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-852368000",
+   "source": "USAJobs",
+   "title": "NRO OIG Inspector",
+   "organization": "Other Agencies and Independent Organizations - Central Intelligence Agency",
+   "locations": [
+    "Washington, District of Columbia"
+   ],
+   "remote": false,
+   "pay_min": 136658,
+   "pay_max": 180484,
+   "grade": "GS-13/14",
+   "posted": "2026-09-01",
+   "closes": "2027-01-31",
+   "url": "https://www.usajobs.gov:443/job/852368000",
+   "summary": "Minimum Qualifications Interested candidates should be committed to improving the efficiency of the Federal government, passionate about the ideals of our American republic, and committed to upholding the rule of law and the US Constitution. Hiring decisions will not be based on race, sex, color, religion, or national origin. The NRO OIG will consider work experience, educational background, and professional certifications in assessing your skills and knowledge to determine eligibility for a specific grade and step. Minimum qualifications include: A minimum of five (5) years of professional ex",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-895103800",
+   "source": "USAJobs",
+   "title": "PROGRAM ANALYST",
+   "organization": "Department of the Air Force - Department of the Air Force Headquarters",
+   "locations": [
+    "Hickam AFB, Hawaii"
+   ],
+   "remote": false,
+   "pay_min": 93445,
+   "pay_max": 121482,
+   "grade": "GG-12/12",
+   "posted": "2026-12-04",
+   "closes": "2026-12-17",
+   "url": "https://www.usajobs.gov:443/job/895103800",
+   "summary": "This is a GG-12 position in the Defense Civilian Intelligence Personnel System (DCIPS). The GG-12 duties for the \"Professional\" work category are at the \"Full Performance\" work level and are equivalent to those at the GS-12 level. The selectee's salary will be set within the grade equivalent to a GS/GG grade based on the selectee's qualifications in relation to the job. In order to qualify, you must meet the specialized experience requirements described in the Office of Personnel Management (OPM) Qualification Standards for General Schedule Positions, Administrative and Management Positions. E",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-893944300",
+   "source": "USAJobs",
+   "title": "Supervisory Border Patrol Agent (Intelligence)",
+   "organization": "Department of Homeland Security - Customs and Border Protection",
+   "locations": [
+    "Santee, California"
+   ],
+   "remote": false,
+   "pay_min": 124949,
+   "pay_max": 162436,
+   "grade": "GS-13/13",
+   "posted": "2026-11-27",
+   "closes": "2026-12-10",
+   "url": "https://www.usajobs.gov:443/job/893944300",
+   "summary": "You qualify for the GS-13 grade level if you possess 1 year of specialized experience equivalent to at least the next lower grade level, performing duties such as: Interpreting and enforcing immigration or comparable laws, rules, and regulations. Gathering and analyzing intelligence from a variety of sources. Developing case work pertaining to criminal prosecutions and investigations. Identifying and investigating smuggling operations. Devising and recommending solutions to operational problems, and apprising management of identified deficiencies and solutions. Ensuring compliance with enforce",
+   "score": 0,
+   "matched_terms": [
+    "training",
+    "-supervisor"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-894605700",
+   "source": "USAJobs",
+   "title": "Executive Director Performance Management and Data Operations",
+   "organization": "Department of Veterans Affairs - Veterans Health Administration",
+   "locations": [
+    "Salt Lake City, Utah",
+    "Seattle, Washington",
+    "Phoenix, Arizona",
+    "Los Angeles, California",
+    "San Francisco, California",
+    "Denver, Colorado",
+    "Washington, District of Columbia",
+    "Miami, Florida",
+    "Atlanta, Georgia",
+    "Chicago, Illinois",
+    "Indianapolis, Indiana",
+    "New Orleans, Louisiana",
+    "Boston, Massachusetts",
+    "Minneapolis, Minnesota",
+    "Kansas City, Missouri",
+    "Albuquerque, New Mexico",
+    "New York, New York",
+    "Oklahoma City, Oklahoma",
+    "Portland, Oregon",
+    "Austin, Texas"
+   ],
+   "remote": false,
+   "pay_min": 151661,
+   "pay_max": 220200,
+   "grade": "ES-00/00",
+   "posted": "2026-12-01",
+   "closes": "2026-12-15",
+   "url": "https://www.usajobs.gov:443/job/894605700",
+   "summary": "To meet the minimum qualification requirements for this position, you must show that you possess the Executive Core Qualifications (ECQ), and Technical Qualifications (TQ) related to this position within your resume - NOT TO EXCEED 2 PAGES. Resumes over the 2-page limit will be disqualified. Please see \"Required Documents\" section below for all resume formatting requirements. Your resume should include examples of experience, education, and accomplishments applicable to the qualification(s). If your resume does not reflect demonstrated evidence of these qualifications, you may not receive cons",
+   "score": 0,
+   "matched_terms": [
+    "address",
+    "-director"
+   ],
+   "sector": "Federal"
   },
   {
    "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/director-of-data-analytics-research/",
@@ -354,7 +2019,7 @@
    "title": "Executive Director",
    "organization": "",
    "locations": [
-    "Houston, TX"
+    "Texas"
    ],
    "remote": false,
    "pay_min": null,
@@ -363,10 +2028,9 @@
    "posted": "",
    "closes": "",
    "url": "https://txregionalcouncil.org/job/executive-director/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Executive Director Executive Director Executive Director Houston-Galveston Area Council (H-GAC) Houston, Texas Mackenzie Eason & Associates has been retained by the Houston-Galveston Area Council (H-GAC) to recruit its next Executive Dir",
+   "summary": "",
    "score": 0,
    "matched_terms": [
-    "address",
     "-director"
    ],
    "sector": "Regional Government"
