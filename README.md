@@ -11,7 +11,7 @@ A free job search page for government GIS roles. A scheduled GitHub Action pulls
 3. **Turn on Pages** under Settings → Pages: Source = "Deploy from a branch", Branch = `main`, folder = `/docs`.
 4. **Run it once** under Actions → "Fetch jobs" → Run workflow. After that it runs at 6 AM and 4 PM Central.
 
-The site will be at `https://<your-username>.github.io/gov-job-matcher/`.
+The site will be at `https://polsiadab.github.io/jobsearch/`.
 
 ## Changing what it looks for
 
