@@ -16,6 +16,8 @@ jobs:
     steps:
       # Get the repo files
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       # Set up Python and the two libraries the fetcher uses
       - uses: actions/setup-python@v5
@@ -30,11 +32,15 @@ jobs:
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
         run: python scripts/fetch_jobs.py
 
-      # Commit the new data file only if something changed
+      # Commit the new data file on top of the latest main (so re-runs of old runs still push)
       - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp docs/data/jobs.json "$RUNNER_TEMP/jobs.json"
+          git fetch origin main
+          git reset --hard origin/main
+          cp "$RUNNER_TEMP/jobs.json" docs/data/jobs.json
           git add docs/data/jobs.json
           git diff --cached --quiet || git commit -m "Update job data"
           git push
