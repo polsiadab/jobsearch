@@ -348,7 +348,31 @@ def fetch_successfactors(board, terms):
     return list(jobs.values())
 
 
-PLATFORMS = {"workday": fetch_workday, "greenhouse": fetch_greenhouse, "successfactors": fetch_successfactors}
+# --- Job alert emails, read by the Google Apps Script in apps-script/Code.gs ---
+# The script's web app URL (with ?key=...) is stored in the EMAIL_FEED_URL secret.
+def fetch_email_alerts(board, terms):
+    feed_url = os.environ.get("EMAIL_FEED_URL")
+    if not feed_url:
+        raise RuntimeError("EMAIL_FEED_URL secret is not set (see README: Email alerts)")
+    data = requests.get(feed_url, timeout=120).json()  # Google redirects once; requests follows it
+    if "error" in data:
+        raise RuntimeError(f"Apps Script said: {data['error']}")
+
+    jobs = []
+    for item in data.get("jobs", []):
+        # Name the source after the site that sent the alert
+        host = urlparse(item["url"]).netloc
+        site = ("GovernmentJobs" if "governmentjobs" in host else
+                "Workday: " + host.split(".")[0] if "myworkday" in host else item.get("sender") or host)
+        job = board_job({**board, "name": f"Email alert - {site}"}, item["title"], item["url"],
+                        item.get("context", ""), item.get("received", ""))
+        # Employer is usually the first chunk of text after the title (e.g. "Bexar County, TX ...")
+        job["organization"] = re.split(r"\s{2,}|\$|,", item.get("context", ""))[0][:80].strip()
+        jobs.append(job)
+    return jobs
+
+
+PLATFORMS = {"email_alerts": fetch_email_alerts, "workday": fetch_workday, "greenhouse": fetch_greenhouse, "successfactors": fetch_successfactors}
 
 
 def fetch_board(board, terms=()):

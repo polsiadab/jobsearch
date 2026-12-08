@@ -30,6 +30,7 @@ jobs:
         env:
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
+          EMAIL_FEED_URL: ${{ secrets.EMAIL_FEED_URL }}
         run: python scripts/fetch_jobs.py
 
       # Commit the new data file on top of the latest main (so re-runs of old runs still push)

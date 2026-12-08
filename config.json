@@ -28,6 +28,13 @@
   ],
   "boards": [
     {
+      "name": "Email alerts",
+      "type": "email_alerts",
+      "sector": "Local Government",
+      "default_location": "Texas",
+      "_note": "Jobs from GovernmentJobs, Workday and other alert emails, read by apps-script/Code.gs"
+    },
+    {
       "name": "Texas Regional Councils (COGs)",
       "type": "html",
       "url": "https://txregionalcouncil.org/jobs",

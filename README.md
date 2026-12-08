@@ -34,3 +34,17 @@ Everything lives in `config.json`:
 - **Saved searches** are stored in the browser you save them in. Each one shows how many matching jobs are new since you last opened it, and new jobs are highlighted.
 - **Refresh** reloads the latest data file and re-checks the open saved search. The data itself updates when the Action runs (6 AM and 4 PM Central, or on demand from the Actions tab).
 - **Copy search link** packs the whole search into the URL, so you can bookmark it or open it on another computer.
+
+## Email alerts (GovernmentJobs, Workday sites, and others that block scripts)
+
+Sites like GovernmentJobs and Workday block automated reading, but they will email you job alerts. A small Google Apps Script reads those emails and hands the jobs to the GitHub Action, which scores them with everything else. It runs on Google's servers, so you don't need to be signed in anywhere.
+
+1. **Use a dedicated Gmail address** and point every job alert at it.
+2. Go to https://script.google.com while signed in to that Gmail and click **New project**.
+3. Delete the starter code, paste in everything from [`apps-script/Code.gs`](apps-script/Code.gs), and click **Save** (disk icon).
+4. In the function drop-down at the top choose **setup**, then click **Run**. Google asks for permission to read Gmail. Because this is your own unpublished script, it shows "Google hasn't verified this app". Click **Advanced → Go to (project name) → Allow**. The log at the bottom shows **Your key: ...**. Copy it.
+5. Click **Deploy → New deployment**. Click the gear and choose **Web app**. Set **Execute as: Me** and **Who has access: Anyone**, then click **Deploy**. Copy the **Web app URL**.
+6. In this repo, add a secret named `EMAIL_FEED_URL` (Settings → Secrets and variables → Actions). Its value is the web app URL with `?key=` and your key on the end, like `https://script.google.com/macros/s/AKfy.../exec?key=abc123...`
+7. Run the **Fetch jobs** action. On the page, the "Source status" panel should show "Email alerts" with a count.
+
+"Anyone" access is safe here because the script returns nothing without the key, and the key lives only in a GitHub secret. Any email you label `job-alerts` in Gmail is picked up too, whoever sent it.
