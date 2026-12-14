@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-14T03:18+00:00",
+ "generated": "2026-12-14T09:49+00:00",
  "sources": [
   {
    "source": "USAJobs",
    "ok": true,
-   "fetched": 57,
-   "kept": 57
+   "fetched": 81,
+   "kept": 81
   },
   {
    "source": "Email alerts",
@@ -14,14 +14,15 @@
   },
   {
    "source": "Texas Regional Councils (COGs)",
-   "ok": false,
-   "error": "504 Server Error: Gateway Timeout for url: https://txregionalcouncil.org/jobs"
+   "ok": true,
+   "fetched": 22,
+   "kept": 22
   },
   {
    "source": "City of Fort Worth",
    "ok": true,
-   "fetched": 50,
-   "kept": 24
+   "fetched": 48,
+   "kept": 22
   },
   {
    "source": "CPS Energy",
@@ -32,37 +33,11 @@
   {
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
    "ok": true,
-   "fetched": 40,
-   "kept": 40
+   "fetched": 41,
+   "kept": 41
   }
  ],
  "jobs": [
-  {
-   "id": "City of Fort Worth|https://boards.greenhouse.io/cityoffortworth/jobs/8231681003?gh_jid=8231681003",
-   "source": "City of Fort Worth",
-   "title": "Business Process Analyst I  - GIS",
-   "organization": "City of Fort Worth",
-   "locations": [
-    "Transportation & Public Works"
-   ],
-   "remote": false,
-   "pay_min": 55266,
-   "pay_max": 69077,
-   "grade": "",
-   "posted": "2026-12-10",
-   "closes": "",
-   "url": "https://boards.greenhouse.io/cityoffortworth/jobs/8231681003?gh_jid=8231681003",
-   "summary": "Pay Range: $26.57 - $33.21/hr. Job Posting Closing on: Sunday, December 13, 2026 \ud83d\udcc5 Workdays & Hours: Monday \u2013 Friday, 8 am \u2013 5 pm Benefits for this position include: 11 Paid Holidays, Medical, Dental, Vision, Paid Time Off, Pension Plan, Professional Development Opportunities. Find Out More! The City of Fort Worth is one of the fastest-growing large cities in the U.S. Our employees serve the needs of over 1,000,000 residents, promoting our values of exceptional customer experience, mutual respect, embracing our diversity, continuous improvement, ethical behavior, and accountability. \ud83c\udf06 A Busine",
-   "score": 35,
-   "matched_terms": [
-    "gis",
-    "arcgis pro",
-    "arcgis online",
-    "data integrity",
-    "training"
-   ],
-   "sector": "City Government"
-  },
   {
    "id": "usajobs-895653200",
    "source": "USAJobs",
@@ -158,29 +133,27 @@
    "sector": "State Government"
   },
   {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Epidemiologist-II-TX-78756/1450744100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Epidemiologist II",
-   "organization": "Texas HHS",
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/911-network-education-specialist-cbcog/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "911 Network Education Specialist-CBCOG",
+   "organization": "",
    "locations": [
-    "AUSTIN, TX"
+    "Texas"
    ],
    "remote": false,
-   "pay_min": null,
-   "pay_max": null,
+   "pay_min": 52000,
+   "pay_max": 62000,
    "grade": "",
-   "posted": "Sat, 12 Dec 2026",
+   "posted": "",
    "closes": "",
-   "url": "https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Epidemiologist-II-TX-78756/1450744100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "DSHS is committed to hiring skilled and dedicated individuals who share a passion for public health to pursue our vision of A Healthy Texas . If you are looking to make an impact and tackle new challenges, we encourage you to consider a career with us. Employee Benefits: DSHS offers insurance coverage and other benefits available through the State of Texas Group Benefits Plan administered by the Employee Retirement System of Texas (ERS). To learn more about all the benefits available to you as a DSHS employee and other DSHS opportunities for early career pathways, visit the DSHS Careers Page .",
+   "url": "https://txregionalcouncil.org/job/911-network-education-specialist-cbcog/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb 911 Network Education Specialist-CBCOG 911 Network Education Specialist-CBCOG Coastal Bend Council of Governments Job Posting Job Title: 9-1-1 Network/Education Specialist Department: 9-1-1 Network FLSA status: Exempt Effective date: Aug",
    "score": 22,
    "matched_terms": [
-    "python",
-    "address",
-    "quality control",
-    "workflow"
+    "911",
+    "training"
    ],
-   "sector": "State Government"
+   "sector": "Public Safety / 911"
   },
   {
    "id": "usajobs-895728400",
@@ -281,6 +254,31 @@
    "sector": "Federal"
   },
   {
+   "id": "usajobs-896410700",
+   "source": "USAJobs",
+   "title": "Cartographic Technician (Seasonal)",
+   "organization": "Department of the Interior - National Park Service",
+   "locations": [
+    "West Glacier, Montana",
+    "Moose, Wyoming",
+    "Yellowstone National Park, Wyoming"
+   ],
+   "remote": false,
+   "pay_min": 50294,
+   "pay_max": 65374,
+   "grade": "GS-7/7",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896410700",
+   "summary": "Qualifications: All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated ",
+   "score": 17,
+   "matched_terms": [
+    "cartograph",
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
    "id": "usajobs-895152600",
    "source": "USAJobs",
    "title": "Student Trainee (Geography)",
@@ -302,29 +300,6 @@
     "training"
    ],
    "sector": "Defense"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Quality-Review-Data-Analyst-V-TX-78751/1450750500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Quality Review Data Analyst V",
-   "organization": "Texas HHS",
-   "locations": [
-    "AUSTIN, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Sat, 12 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Quality-Review-Data-Analyst-V-TX-78751/1450750500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Quality Review Data Analyst V Job T",
-   "score": 16,
-   "matched_terms": [
-    "python",
-    "address"
-   ],
-   "sector": "State Government"
   },
   {
    "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Database-Administrator-ETL-&-Data-Integration-Engineer-TX-78751/1457798600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
@@ -813,29 +788,6 @@
    "sector": "Federal"
   },
   {
-   "id": "City of Fort Worth|https://boards.greenhouse.io/cityoffortworth/jobs/8051737003?gh_jid=8051737003",
-   "source": "City of Fort Worth",
-   "title": "Emergency Medical Technician (EMT) Trainee ",
-   "organization": "City of Fort Worth",
-   "locations": [
-    "Fire"
-   ],
-   "remote": false,
-   "pay_min": 37440,
-   "pay_max": 50437,
-   "grade": "",
-   "posted": "2026-10-30",
-   "closes": "",
-   "url": "https://boards.greenhouse.io/cityoffortworth/jobs/8051737003?gh_jid=8051737003",
-   "summary": "THE CITY OF FORT WORTH FIRE DEPARTMENT EMERGENCY MEDICAL TECHNICIAN (EMT) TRAINEE $ 18.00 hourly ($37,440 annually while in training) $ 22.04 hourly ($50,437 annually upon graduation) ACCEPTING APPLICATIONS: October 30, 2026 \u2013 December 13, 2026 CIVIL SERVICE EXAM DATE: January 7, 2027 @ 6:30PM Qualified Applicants must provide a valid email address and phone number to receive test notifications. QUALIFICATIONS: 18-35 YEARS OF AGE (cannot have reached 36 th birthday by January 7, 2027) VALID and CURRENT DRIVER\u2019S LICENSE HIGH SCHOOL DIPLOMA , GED CERTIFICATE or 12 SEMESTER HOURS from an accredit",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "City Government"
-  },
-  {
    "id": "City of Fort Worth|https://boards.greenhouse.io/cityoffortworth/jobs/8217001003?gh_jid=8217001003",
    "source": "City of Fort Worth",
    "title": "Police Trainee",
@@ -903,6 +855,98 @@
     "training"
    ],
    "sector": "Utility"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/EL-PASO-DSP-III-TX-79905/1421588700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "DSP III",
+   "organization": "Texas HHS",
+   "locations": [
+    "EL PASO, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Mon, 14 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/EL-PASO-DSP-III-TX-79905/1421588700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: DSP III Job Title: Direct Support P",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/BIG-SPRING-Psychiatric-Nursing-Asst-IV-TX-79720/1431726800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Psychiatric Nursing Asst IV",
+   "organization": "Texas HHS",
+   "locations": [
+    "BIG SPRING, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Mon, 14 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/BIG-SPRING-Psychiatric-Nursing-Asst-IV-TX-79720/1431726800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Psychiatric Nursing Asst IV Job Tit",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dfpsjobs/job/LUBBOCK-APS-Regional-Attorney-TX-79401/1402577500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "APS Regional Attorney",
+   "organization": "Texas HHS",
+   "locations": [
+    "LUBBOCK, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Mon, 14 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/dfpsjobs/job/LUBBOCK-APS-Regional-Attorney-TX-79401/1402577500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "The Texas Department of Family and Protective Services (DFPS) works to build on strengths of families and communities to keep children and vulnerable adults safe, so they thrive. We do this through investigations, services, and referrals. What You Get Beyond Your Paycheck When you join the State of Texas, your monthly paycheck is just one part of your real income. Our benefits provide extra value that many private employers simply don\u2019t match\u2014often adding hundreds of dollars each month to what you take home or save. Here\u2019s what you get as a full-time employee: 100% paid health insurance for yo",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Data-Entry-Operator-TX-78756/1421704800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Data Entry Operator",
+   "organization": "Texas HHS",
+   "locations": [
+    "AUSTIN, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Mon, 14 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Data-Entry-Operator-TX-78756/1421704800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "DSHS is committed to hiring skilled and dedicated individuals who share a passion for public health to pursue our vision of A Healthy Texas . If you are looking to make an impact and tackle new challenges, we encourage you to consider a career with us. Employee Benefits: DSHS offers insurance coverage and other benefits available through the State of Texas Group Benefits Plan administered by the Employee Retirement System of Texas (ERS). To learn more about all the benefits available to you as a DSHS employee and other DSHS opportunities for early career pathways, visit the DSHS Careers Page .",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
   },
   {
    "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dfpsjobs/job/MIDLAND-Regional-Attorney-TX-79705/1431212900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
@@ -1066,29 +1110,6 @@
    "sector": "State Government"
   },
   {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dfpsjobs/job/AUSTIN-Financial-Analyst-III-TX-78751/1450613600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Financial Analyst III",
-   "organization": "Texas HHS",
-   "locations": [
-    "AUSTIN, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Sat, 12 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/dfpsjobs/job/AUSTIN-Financial-Analyst-III-TX-78751/1450613600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "The Texas Department of Family and Protective Services (DFPS) works to build on strengths of families and communities to keep children and vulnerable adults safe, so they thrive. We do this through investigations, services, and referrals. What You Get Beyond Your Paycheck When you join the State of Texas, your monthly paycheck is just one part of your real income. Our benefits provide extra value that many private employers simply don\u2019t match\u2014often adding hundreds of dollars each month to what you take home or save. Here\u2019s what you get as a full-time employee: 100% paid health insurance for yo",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
    "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/BIG-SPRING-Rehab-Therapy-Tech-Patient-Services-TX-79720/1430074300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
    "title": "Rehab Therapy Tech - Patient Services",
@@ -1104,75 +1125,6 @@
    "closes": "",
    "url": "https://careers.hhs.texas.gov/hhscjobs/job/BIG-SPRING-Rehab-Therapy-Tech-Patient-Services-TX-79720/1430074300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Rehab Therapy Tech - Patient Servic",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/DENTON-Warehouse-Specialist-I-TX-76210/1430554200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Warehouse Specialist I",
-   "organization": "Texas HHS",
-   "locations": [
-    "DENTON, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Sat, 12 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/DENTON-Warehouse-Specialist-I-TX-76210/1430554200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Warehouse Specialist I Job Title: I",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dfpsjobs/job/LAMESA-CPS-Conservatorship-Worker-TX-79331/1450742600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "CPS Conservatorship Worker",
-   "organization": "Texas HHS",
-   "locations": [
-    "LAMESA, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Sat, 12 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/dfpsjobs/job/LAMESA-CPS-Conservatorship-Worker-TX-79331/1450742600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "The Texas Department of Family and Protective Services (DFPS) works to build on strengths of families and communities to keep children and vulnerable adults safe, so they thrive. We do this through investigations, services, and referrals. What You Get Beyond Your Paycheck When you join the State of Texas, your monthly paycheck is just one part of your real income. Our benefits provide extra value that many private employers simply don\u2019t match\u2014often adding hundreds of dollars each month to what you take home or save. Here\u2019s what you get as a full-time employee: 100% paid health insurance for yo",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/DALLAS-Program-Policy-Fellow-TX-75235/1429903400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Program Policy Fellow",
-   "organization": "Texas HHS",
-   "locations": [
-    "DALLAS, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Thu, 10 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/DALLAS-Program-Policy-Fellow-TX-75235/1429903400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Program Policy Fellow Job Title: Ma",
    "score": 8,
    "matched_terms": [
     "address",
@@ -1227,6 +1179,52 @@
    "sector": "State Government"
   },
   {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dfpsjobs/job/AUSTIN-Enterprise-Data-Architect-TX-78751/1451832600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Enterprise Data Architect",
+   "organization": "Texas HHS",
+   "locations": [
+    "AUSTIN, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Wed, 18 Nov 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/dfpsjobs/job/AUSTIN-Enterprise-Data-Architect-TX-78751/1451832600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "The Texas Department of Family and Protective Services (DFPS) works to build on strengths of families and communities to keep children and vulnerable adults safe, so they thrive. We do this through investigations, services, and referrals. What You Get Beyond Your Paycheck When you join the State of Texas, your monthly paycheck is just one part of your real income. Our benefits provide extra value that many private employers simply don\u2019t match\u2014often adding hundreds of dollars each month to what you take home or save. Here\u2019s what you get as a full-time employee: 100% paid health insurance for yo",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/DENTON-Warehouse-Specialist-I-TX-76210/1430554200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Warehouse Specialist I",
+   "organization": "Texas HHS",
+   "locations": [
+    "DENTON, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 12 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/DENTON-Warehouse-Specialist-I-TX-76210/1430554200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Warehouse Specialist I Job Title: I",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
    "id": "usajobs-891909000",
    "source": "USAJobs",
    "title": "Biological Science Technician (General) (Seasonal)",
@@ -1244,6 +1242,61 @@
    "closes": "2026-12-18",
    "url": "https://www.usajobs.gov:443/job/891909000",
    "summary": "All qualifications must be met by the closing date of this announcement-12/18/2026-unless otherwise stated in this vacancy announcement. To qualify for this position at the GS-04 grade level, you must possess one of the following: A. Six (6) months general experience and six (6) months of specialized experience for a total of one year of experience. In making this claim, General Experience is any type of work that demonstrates the applicant's ability to perform the work of the position, or experience that provided a familiarity with the subject matter or processes of the broad subject area of ",
+   "score": 6,
+   "matched_terms": [
+    "address"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-896039500",
+   "source": "USAJobs",
+   "title": "Biological Science Aid/Technician (General) (Seasonal)",
+   "organization": "Department of the Interior - U.S. Fish and Wildlife Service",
+   "locations": [
+    "Soldotna, Alaska",
+    "Tok, Alaska",
+    "Decatur, Alabama",
+    "Whiteriver, Arizona",
+    "Grand Junction, Colorado",
+    "Townsend, Georgia",
+    "Windom, Minnesota",
+    "Medicine Lake, Montana",
+    "Cayuga, North Dakota",
+    "Devils Lake, North Dakota",
+    "Kenmare, North Dakota",
+    "Yankton, South Dakota"
+   ],
+   "remote": false,
+   "pay_min": 32323,
+   "pay_max": 47174,
+   "grade": "GS-3/4",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896039500",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 6,
+   "matched_terms": [
+    "address"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-895778500",
+   "source": "USAJobs",
+   "title": "Intelligence Operations Specialist (Department Requirements Officer)",
+   "organization": "Department of Homeland Security - Office of Intelligence and Analysis",
+   "locations": [
+    "Springfield, Virginia"
+   ],
+   "remote": false,
+   "pay_min": 70623,
+   "pay_max": 158322,
+   "grade": "GS-9/13",
+   "posted": "2026-12-14",
+   "closes": "2026-12-18",
+   "url": "https://www.usajobs.gov:443/job/895778500",
+   "summary": "GS-09 Level: You may qualify at this grade level by meeting one (1) of the following below: Specialized Experience: You must possess the specialized experience equivalent to the next lower grade level in federal service (GS-7) or public or private sector equivalent. Specialized experience is defined as: Leverage GEOINT products to address intelligence needs. Utilize GEOINT collection capabilities Collaborate across DHS Components to understand the full scope of DHS missions and how intelligence can support those missions. -OR- Substitution of Education for Experience: You may substitute educat",
    "score": 6,
    "matched_terms": [
     "address"
@@ -1428,6 +1481,50 @@
    "sector": "State Government"
   },
   {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/MEXIA-Dentist-II-TX-76667/1411744200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Dentist II",
+   "organization": "Texas HHS",
+   "locations": [
+    "MEXIA, TX"
+   ],
+   "remote": false,
+   "pay_min": 17370,
+   "pay_max": 17370,
+   "grade": "",
+   "posted": "Mon, 14 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/MEXIA-Dentist-II-TX-76667/1411744200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Dentist II Job Title: Dentist II Ag",
+   "score": 6,
+   "matched_terms": [
+    "address"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/MEXIA-PASRR-Nurse-TX-76667/1421710000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "PASRR Nurse",
+   "organization": "Texas HHS",
+   "locations": [
+    "MEXIA, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Mon, 14 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/MEXIA-PASRR-Nurse-TX-76667/1421710000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: PASRR Nurse Job Title: Nurse III Ag",
+   "score": 6,
+   "matched_terms": [
+    "address"
+   ],
+   "sector": "State Government"
+  },
+  {
    "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/SAN-ANTONIO-LTCR-Nursing-Facilities-Investigator-V-TX-78228/1440823100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
    "title": "LTCR Nursing Facilities Investigator V",
@@ -1540,6 +1637,28 @@
    "sector": "Utility"
   },
   {
+   "id": "usajobs-896281900",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (Wildlife)",
+   "organization": "Department of the Interior - National Park Service",
+   "locations": [
+    "Buxton, North Carolina"
+   ],
+   "remote": false,
+   "pay_min": 46084,
+   "pay_max": 66574,
+   "grade": "GS-6/7",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896281900",
+   "summary": "All qualifications must be met by the closing date of this announcement - 12/21/2026-unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. For current Federal employees, if hours worked per week are not included on your resume, you must submit a non-award SF-50 as part of your application to be used to validate your work schedule and determine the amount of specialized experience that you will be granted. An award SF-50 will not be acceptable documentation for which to consider your amount of q",
+   "score": 3,
+   "matched_terms": [
+    "quality control"
+   ],
+   "sector": "Federal"
+  },
+  {
    "id": "usajobs-895751000",
    "source": "USAJobs",
    "title": "Interdisciplinary",
@@ -1562,6 +1681,68 @@
    "sector": "Defense"
   },
   {
+   "id": "usajobs-895101100",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (Plants) (Seasonal)",
+   "organization": "Department of the Interior - Department of the Interior Headquarters",
+   "locations": [
+    "Dingmans Ferry, Pennsylvania",
+    "Luray, Virginia"
+   ],
+   "remote": false,
+   "pay_min": 40602,
+   "pay_max": 52770,
+   "grade": "GS-5/5",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/895101100",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-896044300",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (Habitat) (Seasonal)",
+   "organization": "Department of the Interior - U.S. Fish and Wildlife Service",
+   "locations": [
+    "Homer, Alaska",
+    "Kotzebue, Alaska",
+    "Soldotna, Alaska",
+    "Commerce City, Colorado",
+    "Maybell, Colorado",
+    "Prairie City, Iowa",
+    "Kirwin, Kansas",
+    "Stafford, Kansas",
+    "Seney, Michigan",
+    "Bloomington, Minnesota",
+    "Cayuga, North Dakota",
+    "Devils Lake, North Dakota",
+    "Upham, North Dakota",
+    "Denio, Nevada",
+    "Bandon, Oregon",
+    "Cloverdale, Oregon",
+    "Plush, Oregon",
+    "Cheney, Washington"
+   ],
+   "remote": false,
+   "pay_min": 40602,
+   "pay_max": 52770,
+   "grade": "GS-5/5",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896044300",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
    "id": "usajobs-895877500",
    "source": "USAJobs",
    "title": "Biological Science Technician (Plants)(Seasonal)",
@@ -1576,6 +1757,74 @@
    "posted": "2026-12-11",
    "closes": "2026-12-21",
    "url": "https://www.usajobs.gov:443/job/895877500",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-896041300",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (General) (Seasonal)",
+   "organization": "Department of the Interior - U.S. Fish and Wildlife Service",
+   "locations": [
+    "Decatur, Alabama",
+    "Whiteriver, Arizona",
+    "Calipatria, California",
+    "Carr, Colorado",
+    "Colorado Springs, Colorado",
+    "Grand Junction, Colorado",
+    "Walden, Colorado",
+    "Milton, Delaware",
+    "Immokalee, Florida",
+    "Harpers Ferry, Iowa",
+    "Wapello, Iowa",
+    "Montpelier, Idaho",
+    "Orofino, Idaho",
+    "Rupert, Idaho",
+    "Thomson, Illinois",
+    "Annapolis, Maryland",
+    "Trenton, Michigan",
+    "Windom, Minnesota",
+    "Winona, Minnesota",
+    "Sumner, Missouri",
+    "Bozeman, Montana",
+    "Lima, Montana",
+    "Medicine Lake, Montana",
+    "Foxholm, North Dakota",
+    "Kenmare, North Dakota",
+    "Nashua, New Hampshire",
+    "Oak Harbor, Ohio",
+    "Irrigon, Oregon",
+    "Plush, Oregon",
+    "Lajas, Puerto Rico",
+    "Vieques, Puerto Rico",
+    "Spearfish, South Dakota",
+    "Yankton, South Dakota",
+    "Cookeville, Tennessee",
+    "Vernal, Utah",
+    "Virginia Beach, Virginia",
+    "Chittenden, Vermont",
+    "Essex Junction, Vermont",
+    "Burbank, Washington",
+    "Cook, Washington",
+    "Ashland, Wisconsin",
+    "Mayville, Wisconsin",
+    "New Richmond, Wisconsin",
+    "Onalaska, Wisconsin",
+    "Trempealeau, Wisconsin",
+    "Green River, Wyoming",
+    "Lander, Wyoming"
+   ],
+   "remote": false,
+   "pay_min": 40602,
+   "pay_max": 52770,
+   "grade": "GS-5/5",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896041300",
    "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
    "score": 2,
    "matched_terms": [
@@ -1606,6 +1855,37 @@
    "sector": "Defense"
   },
   {
+   "id": "usajobs-896043800",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (General) (Seasonal)",
+   "organization": "Department of the Interior - U.S. Fish and Wildlife Service",
+   "locations": [
+    "Anchorage, Alaska",
+    "Cold Bay, Alaska",
+    "Dillingham, Alaska",
+    "Fairbanks, Alaska",
+    "Homer, Alaska",
+    "Kodiak, Alaska",
+    "Kotzebue, Alaska",
+    "Soldotna, Alaska",
+    "Tok, Alaska",
+    "Honolulu, Hawaii"
+   ],
+   "remote": false,
+   "pay_min": 42390,
+   "pay_max": 59675,
+   "grade": "GS-5/5",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896043800",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
    "id": "usajobs-895552200",
    "source": "USAJobs",
    "title": "Biological Science Technician (Temporary)",
@@ -1621,6 +1901,72 @@
    "closes": "2026-12-21",
    "url": "https://www.usajobs.gov:443/job/895552200",
    "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. To receive credit for experience, your resume MUST state either \"full-time\" (or \"40 hours a week\") or \"part-time\" with the number of hours worked per week to ensure proper crediting of specialized experience. Failure to adequately provide information needed to determine number of hours worked in each position may result in that time not being credited when evaluating qualifying experience. For periods of time that reflect military service, the DD-214 or State",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-896313900",
+   "source": "USAJobs",
+   "title": "PHYSICAL SCIENTIST",
+   "organization": "Department of the Navy - United States Fleet Forces Command",
+   "locations": [
+    "Stennis Space Center, Mississippi"
+   ],
+   "remote": false,
+   "pay_min": 106437,
+   "pay_max": 138370,
+   "grade": "GS-13/13",
+   "posted": "2026-12-14",
+   "closes": "2026-12-18",
+   "url": "https://www.usajobs.gov:443/job/896313900",
+   "summary": "In addition to the Basic Requirements for this position, your resume must also demonstrate at least one year of specialized experience at or equivalent to the GS-12 grade level or pay band in the Federal service or equivalent experience in the private or public sector. Specialized experience must demonstrate the following: Experience designing, planning, preparing, executing, post-processing, delivering data, and reporting the results within varying aspects of hydrography/bathymetry or related field and extensive survey experience. Experience utilizing advanced software and systems such as geo",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-896455200",
+   "source": "USAJobs",
+   "title": "Range Technician (Invasive Species) (Seasonal)",
+   "organization": "Department of the Interior - U.S. Fish and Wildlife Service",
+   "locations": [
+    "Sherwood, Oregon"
+   ],
+   "remote": false,
+   "pay_min": 43742,
+   "pay_max": 56867,
+   "grade": "GS-5/5",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896455200",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-896341900",
+   "source": "USAJobs",
+   "title": "Physical Science Technician (Seasonal)",
+   "organization": "Department of the Interior - National Park Service",
+   "locations": [
+    "Hot Springs, South Dakota"
+   ],
+   "remote": false,
+   "pay_min": 40602,
+   "pay_max": 52770,
+   "grade": "GS-5/5",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896341900",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
    "score": 2,
    "matched_terms": [
     "training"
@@ -1694,21 +2040,43 @@
    "sector": "Federal"
   },
   {
-   "id": "usajobs-895510200",
+   "id": "usajobs-896421900",
    "source": "USAJobs",
-   "title": "Assistant State Coordinator for Private Lands",
-   "organization": "Department of the Interior - U.S. Fish and Wildlife Service",
+   "title": "Law Enforcement Specialist (General Investigative Skill Instructor)",
+   "organization": "Department of Homeland Security - Federal Law Enforcement Training Centers",
    "locations": [
-    "Brookings, South Dakota"
+    "Glynco, Georgia"
    ],
    "remote": false,
    "pay_min": 89508,
    "pay_max": 116362,
    "grade": "GS-12/12",
-   "posted": "2026-12-11",
-   "closes": "2026-12-31",
-   "url": "https://www.usajobs.gov:443/job/895510200",
-   "summary": "All qualifications must be met by the closing date of this announcement - 12/31/2026-unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. For current Federal employees, if hours worked per week are not included on your resume, you must submit a non-award SF-50 as part of your application to be used to validate your work schedule and determine the amount of specialized experience that you will be granted. An award SF-50 will not be acceptable documentation for which to consider your amount of q",
+   "posted": "2026-12-14",
+   "closes": "2026-12-18",
+   "url": "https://www.usajobs.gov:443/job/896421900",
+   "summary": "A resume must be no more than two pages. If an applicant's resume exceeds two pages, the USAJOBS database will not allow the application to be submitted. For additional assistance, please visit: USAJOBS Help Center - Update your resume now so it meets new resume requirements This position has a Selective Placement Factor (SPF). If your resume does not demonstrate possession of the SPF, you will be rated ineligible. SELECTIVE PLACEMENT FACTOR: In order to be considered for this position you must: A. Possess experience as a sworn law enforcement officer or agent with full arrest authority in the",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-894284700",
+   "source": "USAJobs",
+   "title": "Law Enforcement Information Systems Specialist",
+   "organization": "Department of Homeland Security - Customs and Border Protection",
+   "locations": [
+    "Laredo, Texas"
+   ],
+   "remote": false,
+   "pay_min": 52413,
+   "pay_max": 83349,
+   "grade": "GS-7/9",
+   "posted": "2026-12-14",
+   "closes": "2026-12-18",
+   "url": "https://www.usajobs.gov:443/job/894284700",
+   "summary": "Required Experience:To qualify for the GS-07 grade level you must possess 1 year of specialized experience equivalent to at least the next lower grade level, performing duties such as: Receiving, compiling and updating intelligence reports during real-time law enforcement operations. Gathering and analyzing data collected through numerous automated systems ensuring proper status determinations are quick and accurate. Directing and advising law enforcement officers using information derived automated systems. Analyzing actionable information during specific events that involve officer safety. I",
    "score": 2,
    "matched_terms": [
     "training"
@@ -1733,6 +2101,56 @@
    "closes": "2026-12-23",
    "url": "https://www.usajobs.gov:443/job/896024600",
    "summary": "To qualify for this position, your resume must state sufficient experience and/or education, to perform the duties of the specific position for which you are applying. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community; social). You will receive credit for all qualifying experience, including volunteer and part time experience. You must clearly identify the duties and responsibilities in each position held and ",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-895510200",
+   "source": "USAJobs",
+   "title": "Assistant State Coordinator for Private Lands",
+   "organization": "Department of the Interior - U.S. Fish and Wildlife Service",
+   "locations": [
+    "Brookings, South Dakota"
+   ],
+   "remote": false,
+   "pay_min": 89508,
+   "pay_max": 116362,
+   "grade": "GS-12/12",
+   "posted": "2026-12-11",
+   "closes": "2026-12-31",
+   "url": "https://www.usajobs.gov:443/job/895510200",
+   "summary": "All qualifications must be met by the closing date of this announcement - 12/31/2026-unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. For current Federal employees, if hours worked per week are not included on your resume, you must submit a non-award SF-50 as part of your application to be used to validate your work schedule and determine the amount of specialized experience that you will be granted. An award SF-50 will not be acceptable documentation for which to consider your amount of q",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-896045500",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (NWRS) (Seasonal)",
+   "organization": "Department of the Interior - U.S. Fish and Wildlife Service",
+   "locations": [
+    "Trenton, Michigan",
+    "Fergus Falls, Minnesota",
+    "Bismarck, North Dakota",
+    "Foxholm, North Dakota",
+    "Kenmare, North Dakota",
+    "Upham, North Dakota",
+    "Seneca Falls, New York"
+   ],
+   "remote": false,
+   "pay_min": 45261,
+   "pay_max": 58843,
+   "grade": "GS-6/6",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896045500",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
    "score": 2,
    "matched_terms": [
     "training"
@@ -1900,6 +2318,72 @@
     "training"
    ],
    "sector": "Defense"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/building-engineer-aacog/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Building Engineer-AACOG",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": 72384,
+   "pay_max": 72384,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/building-engineer-aacog/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Building Engineer-AACOG Building Engineer-AACOG Building Engineer Performs general preventive maintenance and corrective repair of buildings, industrial systems, equipment, and grounds while ensuring a safe and secure environment for ten",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/marketing-events-coordinator/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Marketing & Events Coordinator",
+   "organization": "",
+   "locations": [
+    "Arlington, TX"
+   ],
+   "remote": false,
+   "pay_min": 59390,
+   "pay_max": 70080,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/marketing-events-coordinator/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Marketing & Events Coordinator Marketing & Events Coordinator Job Title-Marketing & Events Coordinator Job Type-Full-Time Category-Communications, Public Affairs, & Marketing Location-NCTCOG - ARLINGTON, TX 76005 US (Primary) Job Descrip",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/accountant/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Accountant",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": 40918,
+   "pay_max": 51024,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/accountant/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Accountant Accountant POSITION DESCRIPTION TITLE: Accountant SALARY: B16 ($40,918 - $51,024) FLSA: Non - Exempt SUMMARY OF POSITION: Performs accounting functions for the Administration Department under the direction of the Finance Direc",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Regional Government"
   },
   {
    "id": "City of Fort Worth|https://boards.greenhouse.io/cityoffortworth/jobs/8228513003?gh_jid=8228513003",
@@ -2351,21 +2835,150 @@
    "sector": "Federal"
   },
   {
-   "id": "usajobs-892915700",
+   "id": "usajobs-896041500",
    "source": "USAJobs",
-   "title": "Biological Science Technician (Wildlife) (Seasonal)",
-   "organization": "Department of the Interior - National Park Service",
+   "title": "Biological Science Technician (General) (Seasonal)",
+   "organization": "Department of the Interior - U.S. Fish and Wildlife Service",
    "locations": [
-    "Bar Harbor, Maine"
+    "Calipatria, California",
+    "Fremont, California",
+    "Colorado Springs, Colorado",
+    "Montpelier, Idaho",
+    "Orofino, Idaho",
+    "Wichita, Kansas",
+    "Annapolis, Maryland",
+    "Morris, Minnesota",
+    "Odessa, Minnesota",
+    "Bozeman, Montana",
+    "Albuquerque, New Mexico",
+    "San Acacia, New Mexico",
+    "Spearfish, South Dakota",
+    "Yankton, South Dakota",
+    "Vernal, Utah",
+    "Burbank, Washington",
+    "Othello, Washington",
+    "Winthrop, Washington",
+    "Cheyenne, Wyoming"
+   ],
+   "remote": false,
+   "pay_min": 45261,
+   "pay_max": 65374,
+   "grade": "GS-6/7",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896041500",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-896448300",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (Plants) (Seasonal)",
+   "organization": "Department of the Interior - Bureau of Land Management",
+   "locations": [
+    "Spokane, Washington",
+    "Wenatchee, Washington"
    ],
    "remote": false,
    "pay_min": 40602,
-   "pay_max": 58843,
-   "grade": "GS-5/6",
-   "posted": "2026-11-16",
-   "closes": "2027-03-17",
-   "url": "https://www.usajobs.gov:443/job/892915700",
-   "summary": "All qualifications must be met by the closing date of this announcement-03/17/2027-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "pay_max": 65374,
+   "grade": "GS-5/7",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896448300",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-896043700",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (Avian) (Seasonal)",
+   "organization": "Department of the Interior - U.S. Fish and Wildlife Service",
+   "locations": [
+    "Anchorage, Alaska",
+    "Bethel, Alaska",
+    "Fairbanks, Alaska",
+    "Galena, Alaska",
+    "King Salmon, Alaska",
+    "Kodiak, Alaska",
+    "Soldotna, Alaska",
+    "Tok, Alaska",
+    "Errol, New Hampshire",
+    "Fallon, Nevada",
+    "Warsaw, Virginia"
+   ],
+   "remote": false,
+   "pay_min": 36296,
+   "pay_max": 65374,
+   "grade": "GS-4/7",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896043700",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-896046000",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (Wildlife) (Seasonal)",
+   "organization": "Department of the Interior - U.S. Fish and Wildlife Service",
+   "locations": [
+    "Galena, Alaska",
+    "King Salmon, Alaska",
+    "Kodiak, Alaska",
+    "Soldotna, Alaska",
+    "Carr, Colorado",
+    "Commerce City, Colorado",
+    "Honolulu, Hawaii",
+    "Coeur d'Alene, Idaho",
+    "Fergus Falls, Minnesota",
+    "Gautier, Mississippi",
+    "Bismarck, North Dakota",
+    "Kenmare, North Dakota",
+    "Moffit, North Dakota",
+    "Basom, New York",
+    "Warsaw, Virginia",
+    "Swanton, Vermont",
+    "Cheney, Washington",
+    "Ridgefield, Washington"
+   ],
+   "remote": false,
+   "pay_min": 36296,
+   "pay_max": 65374,
+   "grade": "GS-4/7",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896046000",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-896446000",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (Seasonal)",
+   "organization": "Department of the Interior - Bureau of Land Management",
+   "locations": [
+    "Bishop, California",
+    "El Centro, California",
+    "Marina, California",
+    "Ridgecrest, California"
+   ],
+   "remote": false,
+   "pay_min": 40602,
+   "pay_max": 65187,
+   "grade": "GS-5/7",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896446000",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
    "score": 0,
    "matched_terms": [],
    "sector": "Federal"
@@ -2389,6 +3002,26 @@
    "score": 0,
    "matched_terms": [],
    "sector": "Defense"
+  },
+  {
+   "id": "usajobs-892915700",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (Wildlife) (Seasonal)",
+   "organization": "Department of the Interior - National Park Service",
+   "locations": [
+    "Bar Harbor, Maine"
+   ],
+   "remote": false,
+   "pay_min": 40602,
+   "pay_max": 58843,
+   "grade": "GS-5/6",
+   "posted": "2026-11-16",
+   "closes": "2027-03-17",
+   "url": "https://www.usajobs.gov:443/job/892915700",
+   "summary": "All qualifications must be met by the closing date of this announcement-03/17/2027-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
   },
   {
    "id": "usajobs-895917400",
@@ -2460,6 +3093,84 @@
    "sector": "Federal"
   },
   {
+   "id": "usajobs-896432700",
+   "source": "USAJobs",
+   "title": "Ecologist (Seasonal)",
+   "organization": "Department of the Interior - National Park Service",
+   "locations": [
+    "Gustavus, Alaska"
+   ],
+   "remote": false,
+   "pay_min": 69555,
+   "pay_max": 90418,
+   "grade": "GS-9/9",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896432700",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pro-rate ",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-896043300",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (Fish) (Seasonal)",
+   "organization": "Department of the Interior - U.S. Fish and Wildlife Service",
+   "locations": [
+    "Bethel, Alaska",
+    "Kotzebue, Alaska",
+    "Lodi, California",
+    "Red Bluff, California",
+    "Grand Junction, Colorado",
+    "Hotchkiss, Colorado",
+    "Orofino, Idaho",
+    "Carbondale, Illinois",
+    "Wilmington, Illinois",
+    "Michigan City, Indiana",
+    "Ellsworth, Maine",
+    "Alpena, Michigan",
+    "Brimley, Michigan",
+    "Ludington, Michigan",
+    "Marquette, Michigan",
+    "Muskegon, Michigan",
+    "Trenton, Michigan",
+    "Columbia, Missouri",
+    "Bismarck, North Dakota",
+    "Nashua, New Hampshire",
+    "Reno, Nevada",
+    "Basom, New York",
+    "Fort Drum, New York",
+    "Tishomingo, Oklahoma",
+    "Klamath Falls, Oregon",
+    "Madison, South Dakota",
+    "Pierre, South Dakota",
+    "Randlett, Utah",
+    "Vernal, Utah",
+    "Leavenworth, Washington",
+    "Vancouver, Washington",
+    "Winthrop, Washington",
+    "Yakima, Washington",
+    "Ashland, Wisconsin",
+    "Genoa, Wisconsin",
+    "Milwaukee, Wisconsin",
+    "New Franken, Wisconsin",
+    "Onalaska, Wisconsin",
+    "Williamstown, West Virginia"
+   ],
+   "remote": false,
+   "pay_min": 36296,
+   "pay_max": 65374,
+   "grade": "GS-4/7",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896043300",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
+  },
+  {
    "id": "usajobs-895314800",
    "source": "USAJobs",
    "title": "COMMUNITY PLANNER INTERDISCIPLINARY",
@@ -2480,6 +3191,26 @@
    "sector": "Defense"
   },
   {
+   "id": "usajobs-896455300",
+   "source": "USAJobs",
+   "title": "Forestry Technician (Seasonal)",
+   "organization": "Department of the Interior - U.S. Fish and Wildlife Service",
+   "locations": [
+    "Kennebunk, Maine"
+   ],
+   "remote": false,
+   "pay_min": 45989,
+   "pay_max": 74048,
+   "grade": "GS-5/7",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896455300",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
+  },
+  {
    "id": "usajobs-896407900",
    "source": "USAJobs",
    "title": "Biological Science Technician",
@@ -2497,6 +3228,28 @@
    "summary": "All qualifications must be met by the closing date of this announcement - 01/04/2027-unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. For current Federal employees, if hours worked per week are not included on your resume, you must submit a non-award SF-50 as part of your application to be used to validate your work schedule and determine the amount of specialized experience that you will be granted. An award SF-50 will not be acceptable documentation for which to consider your amount of q",
    "score": 0,
    "matched_terms": [],
+   "sector": "Federal"
+  },
+  {
+   "id": "usajobs-896304900",
+   "source": "USAJobs",
+   "title": "Natural Resource Program Manager (Biologist/Physical Scientist)",
+   "organization": "Department of the Interior - National Park Service",
+   "locations": [
+    "Cross Plains, Wisconsin"
+   ],
+   "remote": false,
+   "pay_min": 50460,
+   "pay_max": 80243,
+   "grade": "GS-7/9",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896304900",
+   "summary": "All qualifications must be met by the closing date of this announcement - 12/21/2026-unless otherwise stated in this vacancy announcement. Competitive candidates must also meet Time-in-Grade requirements as defined in 5 CFR 300, Subpart F. Minimum Qualification Requirements: To qualify for this position, you must meet the following minimum qualifications: Basic Educational Requirement AND Specialized Experience for the series to which you are applying. BASIC EDUCATION REQUIREMENT: All applicants must meet the basic education requirement for the GS-0401 series or the GS-1301 series AND the spec",
+   "score": 0,
+   "matched_terms": [
+    "-manager"
+   ],
    "sector": "Federal"
   },
   {
@@ -2567,6 +3320,26 @@
     "-supervisor"
    ],
    "sector": "Defense"
+  },
+  {
+   "id": "usajobs-896322800",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (Plants) (Seasonal)",
+   "organization": "Department of the Interior - National Park Service",
+   "locations": [
+    "Interior, South Dakota"
+   ],
+   "remote": false,
+   "pay_min": 36296,
+   "pay_max": 58843,
+   "grade": "GS-4/6",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896322800",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
   },
   {
    "id": "usajobs-895970600",
@@ -2909,6 +3682,407 @@
    "sector": "Federal"
   },
   {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/director-of-workforce-and-economic-development/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Director of Workforce and Economic Development",
+   "organization": "",
+   "locations": [
+    "Kilgore, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/director-of-workforce-and-economic-development/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Director of Workforce and Economic Development Director of Workforce and Economic Development Director of Workforce and Economic Development East Texas Council of Governments (ETCOG) | Kilgore, Texas The East Texas Council of Governments",
+   "score": 0,
+   "matched_terms": [
+    "-director"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/director-of-data-analytics-research/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Director of Data Analytics & Research",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": true,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/director-of-data-analytics-research/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Director of Data Analytics & Research Director of Data Analytics & Research The Director of Data Analytics & Research provides strategic leadership and oversight of the Houston-Galveston Area Council's (H-GAC) Data Analytics & Research (",
+   "score": 0,
+   "matched_terms": [
+    "automation",
+    "training",
+    "-director"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/air-quality-conformity-analyst/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Air Quality Conformity Analyst",
+   "organization": "",
+   "locations": [
+    "San Antonio, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/air-quality-conformity-analyst/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Air Quality Conformity Analyst Air Quality Conformity Analyst At the Alamo Area Metropolitan Planning Organization (AAMPO), we are dedicated to designing safe, efficient, and sustainable transportation systems for our community. As a lea",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/public-involvement-manager/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Public Involvement Manager",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/public-involvement-manager/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Public Involvement Manager Public Involvement Manager At the Alamo Area Metropolitan Planning Organization (AAMPO), we are dedicated to designing safe, efficient, and sustainable transportation systems for our community. As a leading MPO",
+   "score": 0,
+   "matched_terms": [
+    "-manager"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/executive-director-2/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Executive Director",
+   "organization": "",
+   "locations": [
+    "Lufkin, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/executive-director-2/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Executive Director Executive Director The Deep East Texas Council of Governments and Economic Development District (DETCOG) is seeking a candidate to fill the position of Executive Director in early 2027. The Executive Director is the ch",
+   "score": 0,
+   "matched_terms": [
+    "address",
+    "-director"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/director-of-finance/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Director of Finance",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": 84182,
+   "pay_max": 115374,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/director-of-finance/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Director of Finance Director of Finance DETCOG Director of Finance POSITION: Director of Finance REPORTS TO: Executive Director FLSA STATUS: EXEMPT FULL TIME BASIC FUNCTION: The Director of Finance performs highly advanced policy adminis",
+   "score": 0,
+   "matched_terms": [
+    "training",
+    "-director"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/intern-fiscal-management-project-support/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Intern- Fiscal Management & Project Support",
+   "organization": "",
+   "locations": [
+    "Arlington, TX"
+   ],
+   "remote": false,
+   "pay_min": 35568,
+   "pay_max": 35568,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/intern-fiscal-management-project-support/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Intern- Fiscal Management & Project Support Intern- Fiscal Management & Project Support Job Title-Intern \u2013 Fiscal Management and Project Support Job Type-Temporary Category-Internships Location-NCTCOG - ARLINGTON, TX 76005 US (Primary) T",
+   "score": 0,
+   "matched_terms": [
+    "address",
+    "workflow",
+    "-intern"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/senior-administrative-assistant-transportation-department/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Senior Administrative Assistant \u2013 Transportation Department",
+   "organization": "",
+   "locations": [
+    "Arlington, TX"
+   ],
+   "remote": false,
+   "pay_min": 49022,
+   "pay_max": 49022,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/senior-administrative-assistant-transportation-department/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Senior Administrative Assistant \u2013 Transportation Department Senior Administrative Assistant \u2013 Transportation Department Job Title-Senior Administrative Assistant \u2013 Transportation Department Job Type-Full-Time Category-Administrative Supp",
+   "score": 0,
+   "matched_terms": [
+    "address",
+    "-senior"
+   ],
+   "sector": "Transportation"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/community-development-director-city-of-tomball/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Community Development Director- City of Tomball",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": 116480,
+   "pay_max": 145600,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/community-development-director-city-of-tomball/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Community Development Director- City of Tomball Community Development Director- City of Tomball As a senior leader in our City\u2019s executive team, the Community Development Director will have the opportunity to shape the future of our comm",
+   "score": 0,
+   "matched_terms": [
+    "-director"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/accounting-technician/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Accounting Technician",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": 43618,
+   "pay_max": 43618,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/accounting-technician/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Accounting Technician Accounting Technician This is a non-supervisory position at Alamo Area Council of Governments that will primarily be responsible for accounts receivable, accounts payable, payroll support/backup, and accountant supp",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/senior-accountant-iv/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Senior Accountant IV",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": 63000,
+   "pay_max": 70000,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/senior-accountant-iv/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Senior Accountant IV Senior Accountant IV CAPCOG Title Senior Accountant IV Position Number FIN_08 Reports to Director of Finance Division Finance Employment Category Regular-Full Time GENERAL DESCRIPTION Performs complex (journal-level)",
+   "score": 0,
+   "matched_terms": [
+    "-senior"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/lindale-city-manager/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Lindale City Manager",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": 127000,
+   "pay_max": 166000,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/lindale-city-manager/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Lindale City Manager Lindale City Manager The City of Lindale is seeking applicants for the role of City Manager. Lindale is a member of the East Texas Council of Governments, partnering with ETCOG to fill this position as part of our Ex",
+   "score": 0,
+   "matched_terms": [
+    "-manager"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/executive-director/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Executive Director",
+   "organization": "",
+   "locations": [
+    "Houston, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/executive-director/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Executive Director Executive Director Executive Director Houston-Galveston Area Council (H-GAC) Houston, Texas Mackenzie Eason & Associates has been retained by the Houston-Galveston Area Council (H-GAC) to recruit its next Executive Dir",
+   "score": 0,
+   "matched_terms": [
+    "address",
+    "-director"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/principal-planner-air-quality/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Principal Planner- Air Quality",
+   "organization": "",
+   "locations": [
+    "Environmental Protection Agency, TX"
+   ],
+   "remote": false,
+   "pay_min": 95000,
+   "pay_max": 123000,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/principal-planner-air-quality/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Principal Planner- Air Quality Principal Planner- Air Quality About the Houston-Galveston Area Council The Houston-Galveston Area Council is one of the largest regional planning commissions in the country, with a diverse service area of ",
+   "score": 0,
+   "matched_terms": [
+    "address",
+    "-principal"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/alamo-area-short-range-transportation-planner/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Alamo Area: Short-Range Transportation Planner",
+   "organization": "",
+   "locations": [
+    "San Antonio, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/alamo-area-short-range-transportation-planner/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Alamo Area: Short-Range Transportation Planner Alamo Area: Short-Range Transportation Planner The Alamo Area Metropolitan Planning Organization (AAMPO) seeks a SHORT-RANGE TRANSPORTATION PLANNER to develop, maintain, track, and analyze i",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Transportation"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/houston-galveston-area-council-manager-human-services/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Houston-Galveston Area Council, Manager: Human Services",
+   "organization": "",
+   "locations": [
+    "Texas"
+   ],
+   "remote": false,
+   "pay_min": 92600,
+   "pay_max": 114000,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/houston-galveston-area-council-manager-human-services/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Houston-Galveston Area Council, Manager: Human Services Houston-Galveston Area Council, Manager: Human Services The Manager is responsible for leading and coaching employees in certain programs, grants or support services, managing and a",
+   "score": 0,
+   "matched_terms": [
+    "training",
+    "-manager"
+   ],
+   "sector": "Regional Government"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/transportation-planning-program-manager/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "TRANSPORTATION PLANNING PROGRAM MANAGER",
+   "organization": "",
+   "locations": [
+    "San Antonio, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/transportation-planning-program-manager/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb TRANSPORTATION PLANNING PROGRAM MANAGER TRANSPORTATION PLANNING PROGRAM MANAGER The Alamo Area Metropolitan Planning Organization (AAMPO) seeks a motivated, well organized, detailed-oriented TRANSPORTATION PLANNING PROGRAM MANAGER. The i",
+   "score": 0,
+   "matched_terms": [
+    "address",
+    "workflow",
+    "training",
+    "-manager"
+   ],
+   "sector": "Transportation"
+  },
+  {
+   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/accountant-major-program/",
+   "source": "Texas Regional Councils (COGs)",
+   "title": "Accountant - Major Program",
+   "organization": "",
+   "locations": [
+    "Bryan, TX"
+   ],
+   "remote": false,
+   "pay_min": 55000,
+   "pay_max": 65000,
+   "grade": "",
+   "posted": "",
+   "closes": "",
+   "url": "https://txregionalcouncil.org/job/accountant-major-program/",
+   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Accountant - Major Program Accountant - Major Program Job Description For assigned programs, serves as the Primary Point of contact for the Finance Department with Program Management. Provides reports with analysis including Cost Analysi",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Regional Government"
+  },
+  {
    "id": "City of Fort Worth|https://boards.greenhouse.io/cityoffortworth/jobs/8208315003?gh_jid=8208315003",
    "source": "City of Fort Worth",
    "title": "Assistant Development Services Director",
@@ -3183,30 +4357,6 @@
     "address",
     "training",
     "-supervisor"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Director-I-TX-78751/1450714200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Director I",
-   "organization": "Texas HHS",
-   "locations": [
-    "AUSTIN, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Sat, 12 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Director-I-TX-78751/1450714200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Director I Job Title: Director I Ag",
-   "score": 0,
-   "matched_terms": [
-    "address",
-    "training",
-    "-director"
    ],
    "sector": "State Government"
   },
