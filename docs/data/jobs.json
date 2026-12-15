@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-15T09:32+00:00",
+ "generated": "2026-12-15T15:54+00:00",
  "sources": [
   {
    "source": "USAJobs",
    "ok": true,
-   "fetched": 80,
-   "kept": 80
+   "fetched": 84,
+   "kept": 84
   },
   {
    "source": "Email alerts",
@@ -44,25 +44,25 @@
    "title": "DATA SCIENTIST",
    "organization": "Department of Agriculture - Risk Management Agency",
    "locations": [
-    "Albuquerque, New Mexico",
-    "Oklahoma City, Oklahoma",
-    "Portland, Oregon",
-    "Kansas City, Missouri",
-    "Chicago, Illinois",
+    "Salt Lake City, Utah",
+    "Seattle, Washington",
+    "Phoenix, Arizona",
+    "Los Angeles, California",
+    "San Francisco, California",
     "Denver, Colorado",
     "Washington, District of Columbia",
-    "Atlanta, Georgia",
-    "Minneapolis, Minnesota",
-    "Seattle, Washington",
-    "Los Angeles, California",
-    "Phoenix, Arizona",
-    "Indianapolis, Indiana",
     "Miami, Florida",
-    "New York, New York",
+    "Atlanta, Georgia",
+    "Chicago, Illinois",
+    "Indianapolis, Indiana",
     "New Orleans, Louisiana",
-    "Salt Lake City, Utah",
-    "San Francisco, California",
     "Boston, Massachusetts",
+    "Minneapolis, Minnesota",
+    "Kansas City, Missouri",
+    "Albuquerque, New Mexico",
+    "New York, New York",
+    "Oklahoma City, Oklahoma",
+    "Portland, Oregon",
     "Austin, Texas"
    ],
    "remote": false,
@@ -70,7 +70,7 @@
    "pay_max": 139684,
    "grade": "GS-14/14",
    "posted": "2026-12-08",
-   "closes": "2026-12-15",
+   "closes": "2026-12-18",
    "url": "https://www.usajobs.gov:443/job/895653200",
    "summary": "In order to qualify, you must meet the eligibility and qualifications requirements as defined below by the closing date of the announcement. For more information on the qualifications for this position, visit the Office of Personnel Management's General Schedule Qualification Standards. Time-in-Grade Requirement: If you are a current federal employee in the General Schedule (GS) pay plan and applying for a promotion opportunity, you must meet time-in-grade (TIG) requirements of 52 weeks of service at the next lower grade level in the normal line of progression for the position being filled. Yo",
    "score": 26,
@@ -1797,6 +1797,29 @@
    "sector": "Defense"
   },
   {
+   "id": "usajobs-896663700",
+   "source": "USAJobs",
+   "title": "ASSISTANT WARGAMING FELLOW",
+   "organization": "Department of Defense - National Defense University",
+   "locations": [
+    "Fort McNair, District of Columbia",
+    "Bethesda, Maryland"
+   ],
+   "remote": false,
+   "pay_min": 88695,
+   "pay_max": 116488,
+   "grade": "AD-2/2",
+   "posted": "2026-12-15",
+   "closes": "2026-12-29",
+   "url": "https://www.usajobs.gov:443/job/896663700",
+   "summary": "Required Qualifications: Possess a master's degree from a regionally accredited institution of higher education (or international equivalent) in political science, history, international relations, economics, security policy, public administration or other appropriate discipline. Experience in the study of national-level policy formulation, planning, implementation, and management of national security-related programs (e.g. humanitarian assistance/disaster relief, defense resourcing, homeland security, transregional multi-domain warfighting, cybersecurity, intelligence analysis, or stability a",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Defense"
+  },
+  {
    "id": "usajobs-896455200",
    "source": "USAJobs",
    "title": "Range Technician (Invasive Species) (Seasonal)",
@@ -1817,6 +1840,29 @@
     "training"
    ],
    "sector": "Federal"
+  },
+  {
+   "id": "usajobs-896667100",
+   "source": "USAJobs",
+   "title": "WARGAMING ASSISTANT",
+   "organization": "Department of Defense - National Defense University",
+   "locations": [
+    "Fort McNair, District of Columbia",
+    "Bethesda, Maryland"
+   ],
+   "remote": false,
+   "pay_min": 57736,
+   "pay_max": 64881,
+   "grade": "AD-1/1",
+   "posted": "2026-12-15",
+   "closes": "2026-12-29",
+   "url": "https://www.usajobs.gov:443/job/896667100",
+   "summary": "Required Qualifications: A bachelor's degree from a regionally accredited institution of higher education (or equivalent) in an appropriate discipline (such as political science, history, international relations, intelligence analysis, economics, etc.) is required for the position. Demonstrated potential to conduct research, academic writing, and perform teaching tasks, particularly in the fields of international relations and national/homeland security. Experience relevant to planning academic-oriented programs and events, working with program stakeholders/clients to ensure the project meets ",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Defense"
   },
   {
    "id": "usajobs-896341900",
@@ -1862,6 +1908,29 @@
     "training"
    ],
    "sector": "Federal"
+  },
+  {
+   "id": "usajobs-896666600",
+   "source": "USAJobs",
+   "title": "WARGAMING FELLOW",
+   "organization": "Department of Defense - National Defense University",
+   "locations": [
+    "Fort McNair, District of Columbia",
+    "Bethesda, Maryland"
+   ],
+   "remote": false,
+   "pay_min": 124231,
+   "pay_max": 148053,
+   "grade": "AD-3/3",
+   "posted": "2026-12-15",
+   "closes": "2026-12-29",
+   "url": "https://www.usajobs.gov:443/job/896666600",
+   "summary": "Required Qualifications: A master's degree from a regionally accredited institution of higher education (or international equivalent) in an appropriate discipline (such as Political Science, Public Administration, International Relations, Economics, Operations Research/Systems Analysis, Modeling and Simulation, etc.). Seven or more years of specific wargaming experience in analysis and/or educational wargames at the national level may be substituted for a master's degree. At least five years of relevant professional experience in wargaming and has demonstrated success in wargame design, schola",
+   "score": 2,
+   "matched_terms": [
+    "training"
+   ],
+   "sector": "Defense"
   },
   {
    "id": "usajobs-896589800",
@@ -2855,26 +2924,6 @@
    "sector": "Federal"
   },
   {
-   "id": "usajobs-890212100",
-   "source": "USAJobs",
-   "title": "Land Surveyor",
-   "organization": "Department of the Army - U.S. Army Corps of Engineers",
-   "locations": [
-    "Portland, Oregon"
-   ],
-   "remote": false,
-   "pay_min": 96443,
-   "pay_max": 125378,
-   "grade": "GS-12/12",
-   "posted": "2026-10-26",
-   "closes": "2026-12-23",
-   "url": "https://www.usajobs.gov:443/job/890212100",
-   "summary": "Who May Apply: Only applicants who meet one of the employment authority categories below are eligible to apply for this job. You will be asked to identify which category or categories you meet, and to provide documents which prove you meet the category or categories you selected. See Proof of Eligibility for an extensive list of document requirements for all employment authorities. 30 Percent or More Disabled Veterans Current Department of Army Civilian Employees Interagency Career Transition Assistance Plan Land Management Workforce Flexibility Act Military Spouses, under Executive Order (E.O",
-   "score": 0,
-   "matched_terms": [],
-   "sector": "Defense"
-  },
-  {
    "id": "usajobs-892915700",
    "source": "USAJobs",
    "title": "Biological Science Technician (Wildlife) (Seasonal)",
@@ -2895,6 +2944,26 @@
    "sector": "Federal"
   },
   {
+   "id": "usajobs-890212100",
+   "source": "USAJobs",
+   "title": "Land Surveyor",
+   "organization": "Department of the Army - U.S. Army Corps of Engineers",
+   "locations": [
+    "Portland, Oregon"
+   ],
+   "remote": false,
+   "pay_min": 96443,
+   "pay_max": 125378,
+   "grade": "GS-12/12",
+   "posted": "2026-10-26",
+   "closes": "2026-12-23",
+   "url": "https://www.usajobs.gov:443/job/890212100",
+   "summary": "Who May Apply: Only applicants who meet one of the employment authority categories below are eligible to apply for this job. You will be asked to identify which category or categories you meet, and to provide documents which prove you meet the category or categories you selected. See Proof of Eligibility for an extensive list of document requirements for all employment authorities. 30 Percent or More Disabled Veterans Current Department of Army Civilian Employees Interagency Career Transition Assistance Plan Land Management Workforce Flexibility Act Military Spouses, under Executive Order (E.O",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Defense"
+  },
+  {
    "id": "usajobs-895917400",
    "source": "USAJobs",
    "title": "COMMUNITY PLANNER",
@@ -2913,6 +2982,27 @@
    "score": 0,
    "matched_terms": [],
    "sector": "Defense"
+  },
+  {
+   "id": "usajobs-896581000",
+   "source": "USAJobs",
+   "title": "Biological Science Technician (Wildlife) (Seasonal)",
+   "organization": "Department of the Interior - Bureau of Land Management",
+   "locations": [
+    "Spokane, Washington",
+    "Wenatchee, Washington"
+   ],
+   "remote": false,
+   "pay_min": 40602,
+   "pay_max": 65374,
+   "grade": "GS-5/7",
+   "posted": "2026-12-14",
+   "closes": "2026-12-21",
+   "url": "https://www.usajobs.gov:443/job/896581000",
+   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Federal"
   },
   {
    "id": "usajobs-891900000",
@@ -2964,25 +3054,28 @@
    "sector": "Federal"
   },
   {
-   "id": "usajobs-896581000",
+   "id": "usajobs-896664200",
    "source": "USAJobs",
-   "title": "Biological Science Technician (Wildlife) (Seasonal)",
-   "organization": "Department of the Interior - Bureau of Land Management",
+   "title": "SENIOR WARGAMING FELLOW",
+   "organization": "Department of Defense - National Defense University",
    "locations": [
-    "Spokane, Washington",
-    "Wenatchee, Washington"
+    "Fort McNair, District of Columbia",
+    "Bethesda, Maryland"
    ],
    "remote": false,
-   "pay_min": 40602,
-   "pay_max": 65374,
-   "grade": "GS-5/7",
-   "posted": "2026-12-14",
-   "closes": "2026-12-21",
-   "url": "https://www.usajobs.gov:443/job/896581000",
-   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
+   "pay_min": 124231,
+   "pay_max": 148053,
+   "grade": "AD-4/4",
+   "posted": "2026-12-15",
+   "closes": "2026-12-29",
+   "url": "https://www.usajobs.gov:443/job/896664200",
+   "summary": "Required Qualifications: A master's degree from a regionally accredited institution of higher education (or equivalent) in an appropriate discipline (such as Political Science, Public Administration, International Relations, Economics, Operations Research/Systems Analysis, Modeling and Simulation, etc.) is required for the position. A minimum of 10 years of experience in conducting research, academic writing, and performing teaching tasks, wargaming, and exercise design, particularly in national defense, homeland security, and international relations. Ten or more years of experience in plannin",
    "score": 0,
-   "matched_terms": [],
-   "sector": "Federal"
+   "matched_terms": [
+    "training",
+    "-senior"
+   ],
+   "sector": "Defense"
   },
   {
    "id": "usajobs-896432700",
@@ -3063,6 +3156,26 @@
    "sector": "Federal"
   },
   {
+   "id": "usajobs-895314800",
+   "source": "USAJobs",
+   "title": "COMMUNITY PLANNER INTERDISCIPLINARY",
+   "organization": "Department of the Air Force - Air Combat Command",
+   "locations": [
+    "Nellis AFB, Nevada"
+   ],
+   "remote": false,
+   "pay_min": 51542,
+   "pay_max": 118857,
+   "grade": "GS-7/12",
+   "posted": "2026-12-07",
+   "closes": "2026-12-18",
+   "url": "https://www.usajobs.gov:443/job/895314800",
+   "summary": "In order to qualify, you must meet the specialized experience requirements described in the Office of Personnel Management (OPM) Qualification Standards for General Schedule Positions, Group Coverage Qualification Standard for Professional and Scientific Positions. BASIC REQUIREMENT OR INDIVIDUAL OCCUPATIONAL REQUIREMENT GS-0020 COMMUNITY PLANNER: https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/0000/community-planning-series-0020/ BASIC REQUIREMENT OR INDIVIDUAL OCCUPATIONAL REQUIREMENT GS-0801 GENERAL ENGINEER: https://www.opm.g",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Defense"
+  },
+  {
    "id": "usajobs-896520200",
    "source": "USAJobs",
    "title": "Supervisory Realty Specialist",
@@ -3114,26 +3227,6 @@
     "training",
     "-supervisor"
    ],
-   "sector": "Defense"
-  },
-  {
-   "id": "usajobs-895314800",
-   "source": "USAJobs",
-   "title": "COMMUNITY PLANNER INTERDISCIPLINARY",
-   "organization": "Department of the Air Force - Air Combat Command",
-   "locations": [
-    "Nellis AFB, Nevada"
-   ],
-   "remote": false,
-   "pay_min": 51542,
-   "pay_max": 118857,
-   "grade": "GS-7/12",
-   "posted": "2026-12-07",
-   "closes": "2026-12-18",
-   "url": "https://www.usajobs.gov:443/job/895314800",
-   "summary": "In order to qualify, you must meet the specialized experience requirements described in the Office of Personnel Management (OPM) Qualification Standards for General Schedule Positions, Group Coverage Qualification Standard for Professional and Scientific Positions. BASIC REQUIREMENT OR INDIVIDUAL OCCUPATIONAL REQUIREMENT GS-0020 COMMUNITY PLANNER: https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/0000/community-planning-series-0020/ BASIC REQUIREMENT OR INDIVIDUAL OCCUPATIONAL REQUIREMENT GS-0801 GENERAL ENGINEER: https://www.opm.g",
-   "score": 0,
-   "matched_terms": [],
    "sector": "Defense"
   },
   {
@@ -3330,28 +3423,6 @@
    "sector": "Federal"
   },
   {
-   "id": "usajobs-895456000",
-   "source": "USAJobs",
-   "title": "Director, GEOINT Innovation an",
-   "organization": "Department of Defense - National Geospatial-Intelligence Agency",
-   "locations": [
-    "Springfield, Virginia"
-   ],
-   "remote": false,
-   "pay_min": 151661,
-   "pay_max": 219000,
-   "grade": "IE-02/02",
-   "posted": "2026-11-30",
-   "closes": "2026-12-15",
-   "url": "https://www.usajobs.gov:443/job/895456000",
-   "summary": "Eligibility for this executive level position will be based upon a clear demonstration that the applicant has experience of the scope and quality sufficient to effectively carry out the assignments of the position. Successful applicants will be distinguished from other applicants by a review of the Executive Competencies, Technical Competencies, Technical Qualifications, Executive Core Qualifications, Intelligence Community Senior Officer Core Qualifications, and Education Requirements, if required. An applicant's resume must show that their experience, education and accomplishments reflect th",
-   "score": 0,
-   "matched_terms": [
-    "-director"
-   ],
-   "sector": "Defense"
-  },
-  {
    "id": "usajobs-895456100",
    "source": "USAJobs",
    "title": "Director, GEOINT Innovation an",
@@ -3391,6 +3462,29 @@
    "summary": "Eligibility for this executive level position will be based upon a clear demonstration that the applicant has experience of the scope and quality sufficient to effectively carry out the assignments of the position. Successful applicants will be distinguished from other applicants by a review of the Executive Competencies, Technical Competencies, Technical Qualifications, Executive Core Qualifications, Intelligence Community Senior Officer Core Qualifications, and Education Requirements, if required. An applicant's resume must show that their experience, education and accomplishments reflect th",
    "score": 0,
    "matched_terms": [
+    "-director"
+   ],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-896650300",
+   "source": "USAJobs",
+   "title": "Director, IT Portfolio Management and Acquisition Governance",
+   "organization": "Department of Defense - National Geospatial-Intelligence Agency",
+   "locations": [
+    "Springfield, Virginia"
+   ],
+   "remote": false,
+   "pay_min": 151661,
+   "pay_max": 209600,
+   "grade": "IE-01/01",
+   "posted": "2026-12-14",
+   "closes": "2026-12-30",
+   "url": "https://www.usajobs.gov:443/job/896650300",
+   "summary": "Eligibility for this executive level position will be based upon a clear demonstration that the applicant has experience of the scope and quality sufficient to effectively carry out the assignments of the position. Successful applicants will be distinguished from other applicants by a review of the Executive Competencies, Technical Competencies, Technical Qualifications, Executive Core Qualifications, Intelligence Community Senior Officer Core Qualifications, and Education Requirements, if required. An applicant's resume must show that their experience, education and accomplishments reflect th",
+   "score": 0,
+   "matched_terms": [
+    "automation",
     "-director"
    ],
    "sector": "Defense"
