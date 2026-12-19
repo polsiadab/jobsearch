@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-19T00:59+00:00",
+ "generated": "2026-12-19T16:33+00:00",
  "sources": [
   {
    "source": "USAJobs",
    "ok": true,
-   "fetched": 81,
-   "kept": 81
+   "fetched": 74,
+   "kept": 74
   },
   {
    "source": "Email alerts",
@@ -21,14 +21,14 @@
   {
    "source": "City of Fort Worth",
    "ok": true,
-   "fetched": 47,
-   "kept": 26
+   "fetched": 40,
+   "kept": 23
   },
   {
    "source": "CPS Energy",
    "ok": true,
-   "fetched": 10,
-   "kept": 10
+   "fetched": 9,
+   "kept": 9
   },
   {
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
@@ -38,76 +38,6 @@
   }
  ],
  "jobs": [
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Data-Analyst-V-TX-78751/1422756600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Data Analyst V",
-   "organization": "Texas HHS",
-   "locations": [
-    "AUSTIN, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Fri, 18 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Data-Analyst-V-TX-78751/1422756600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Data Analyst V Job Title: Data Anal",
-   "score": 29,
-   "matched_terms": [
-    "python",
-    "address",
-    "automation",
-    "data integrity",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "usajobs-895653200",
-   "source": "USAJobs",
-   "title": "DATA SCIENTIST",
-   "organization": "Department of Agriculture - Risk Management Agency",
-   "locations": [
-    "Salt Lake City, Utah",
-    "Seattle, Washington",
-    "Phoenix, Arizona",
-    "Los Angeles, California",
-    "San Francisco, California",
-    "Denver, Colorado",
-    "Washington, District of Columbia",
-    "Miami, Florida",
-    "Atlanta, Georgia",
-    "Chicago, Illinois",
-    "Indianapolis, Indiana",
-    "New Orleans, Louisiana",
-    "Boston, Massachusetts",
-    "Minneapolis, Minnesota",
-    "Kansas City, Missouri",
-    "Albuquerque, New Mexico",
-    "New York, New York",
-    "Oklahoma City, Oklahoma",
-    "Portland, Oregon",
-    "Austin, Texas"
-   ],
-   "remote": false,
-   "pay_min": 107446,
-   "pay_max": 139684,
-   "grade": "GS-14/14",
-   "posted": "2026-12-08",
-   "closes": "2026-12-18",
-   "url": "https://www.usajobs.gov:443/job/895653200",
-   "summary": "In order to qualify, you must meet the eligibility and qualifications requirements as defined below by the closing date of the announcement. For more information on the qualifications for this position, visit the Office of Personnel Management's General Schedule Qualification Standards. Time-in-Grade Requirement: If you are a current federal employee in the General Schedule (GS) pay plan and applying for a promotion opportunity, you must meet time-in-grade (TIG) requirements of 52 weeks of service at the next lower grade level in the normal line of progression for the position being filled. Yo",
-   "score": 26,
-   "matched_terms": [
-    "python",
-    "arcgis pro",
-    "address",
-    "training"
-   ],
-   "sector": "Federal"
-  },
   {
    "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Data-Analyst-V-TX-78751/1430015100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
@@ -232,54 +162,6 @@
    "sector": "Federal"
   },
   {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Research-Specialist-V-TX-78751/1422649900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Research Specialist V",
-   "organization": "Texas HHS",
-   "locations": [
-    "AUSTIN, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Fri, 18 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Research-Specialist-V-TX-78751/1422649900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Research Specialist V Job Title: Re",
-   "score": 19,
-   "matched_terms": [
-    "python",
-    "address",
-    "quality control"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Research-Specialist-V-TX-78751/1422757300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Research Specialist V",
-   "organization": "Texas HHS",
-   "locations": [
-    "AUSTIN, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Fri, 18 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Research-Specialist-V-TX-78751/1422757300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Research Specialist V Job Title: Re",
-   "score": 19,
-   "matched_terms": [
-    "python",
-    "address",
-    "quality control"
-   ],
-   "sector": "State Government"
-  },
-  {
    "id": "usajobs-756730800",
    "source": "USAJobs",
    "title": "Cartographer",
@@ -362,7 +244,7 @@
    "pay_min": null,
    "pay_max": null,
    "grade": "",
-   "posted": "Fri, 20 Nov 2026",
+   "posted": "Sat, 19 Dec 2026",
    "closes": "",
    "url": "https://careers.cpsenergy.com/job/San-Antonio-IT-Service-Mgmt-Platform-Administrator-3-TX-78205/1452542400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "summary": "We are engineers, high line workers, power plant managers, accountants, electricians, project coordinators, risk analysts, customer service operators, community representatives, safety and security specialists, communicators, human resources partners, information technology technicians and much, much more. We are 3,500 people committed to enhancing the lives of the communities we serve. Together, we are powering the growth and success of our community progress every day! Deadline to apply: Open until filled Pay Grade 15 *Qualifications may warrant placement at a different job level* Position S",
@@ -401,26 +283,26 @@
    "sector": "State Government"
   },
   {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Systems-Analyst-VII-TX-78751/1456155900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Programmer-IV-Application-Engineering-100-Remote-TX-78751/1452563700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Systems Analyst VII",
+   "title": "Programmer IV - Application Engineering - 100% Remote",
    "organization": "Texas HHS",
    "locations": [
     "AUSTIN, TX"
    ],
-   "remote": false,
+   "remote": true,
    "pay_min": null,
    "pay_max": null,
    "grade": "",
-   "posted": "Fri, 04 Dec 2026",
+   "posted": "Sat, 19 Dec 2026",
    "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Systems-Analyst-VII-TX-78751/1456155900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Systems Analyst VII Job Title: Syst",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Programmer-IV-Application-Engineering-100-Remote-TX-78751/1452563700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Programmer IV - Application Enginee",
    "score": 15,
    "matched_terms": [
-    "domains",
     "address",
-    "automation"
+    "automation",
+    "workflow"
    ],
    "sector": "State Government"
   },
@@ -472,25 +354,26 @@
    "sector": "Utility"
   },
   {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Systems-Administrator-IV-TX-78751/1455960800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/COPPERAS-COVE-TIERS-Applications-Analyst-TX-76522/1452812400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Systems Administrator IV",
+   "title": "TIERS Applications Analyst",
    "organization": "Texas HHS",
    "locations": [
-    "AUSTIN, TX"
+    "COPPERAS COVE, TX"
    ],
    "remote": false,
    "pay_min": null,
    "pay_max": null,
    "grade": "",
-   "posted": "Fri, 04 Dec 2026",
+   "posted": "Sat, 19 Dec 2026",
    "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Systems-Administrator-IV-TX-78751/1455960800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Systems Administrator IV Job Title:",
-   "score": 12,
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/COPPERAS-COVE-TIERS-Applications-Analyst-TX-76522/1452812400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: TIERS Applications Analyst Job Titl",
+   "score": 11,
    "matched_terms": [
     "address",
-    "automation"
+    "workflow",
+    "training"
    ],
    "sector": "State Government"
   },
@@ -844,44 +727,21 @@
    "sector": "City Government"
   },
   {
-   "id": "City of Fort Worth|https://boards.greenhouse.io/cityoffortworth/jobs/8233176003?gh_jid=8233176003",
-   "source": "City of Fort Worth",
-   "title": "Transportation Impact Fee - Project Assistant",
-   "organization": "City of Fort Worth",
-   "locations": [
-    "Development Services"
-   ],
-   "remote": false,
-   "pay_min": 55268,
-   "pay_max": 69085,
-   "grade": "",
-   "posted": "2026-12-14",
-   "closes": "",
-   "url": "https://boards.greenhouse.io/cityoffortworth/jobs/8233176003?gh_jid=8233176003",
-   "summary": "Pay Range: $26.57/hr. \u2013 $33.21/hr. | $55,268 \u2013 $69,085 annual compensation Job Posting Closing on: Friday, December 18, 2026 \ud83d\udcc5 Workdays & Hours: Monday \u2013 Friday 8am \u2013 5pm Benefits for this position include: 11 Paid Holidays, Medical, Dental, Vision, Paid Time Off, Pension Plan, Professional Development Opportunities. Find Out More! The City of Fort Worth is one of the fastest growing large cities in the U.S. Our employees serve the needs of over 1,000,000 residents, promoting our values of exceptional customer experience, mutual respect, embracing our diversity, continuous improvement, ethical",
-   "score": 8,
-   "matched_terms": [
-    "automation",
-    "training"
-   ],
-   "sector": "Transportation"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/SAN-ANTONIO-Rehab-Therapy-Tech-IV-TX-78223/1452244500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/RICHMOND-Licensed-Vocational-Nurse-II-TX-77469/1432943600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Rehab Therapy Tech IV",
+   "title": "Licensed Vocational Nurse II",
    "organization": "Texas HHS",
    "locations": [
-    "SAN ANTONIO, TX"
+    "RICHMOND, TX"
    ],
    "remote": false,
    "pay_min": null,
    "pay_max": null,
    "grade": "",
-   "posted": "Fri, 18 Dec 2026",
+   "posted": "Sat, 19 Dec 2026",
    "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/SAN-ANTONIO-Rehab-Therapy-Tech-IV-TX-78223/1452244500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Rehab Therapy Tech IV Job Title: Re",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/RICHMOND-Licensed-Vocational-Nurse-II-TX-77469/1432943600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Licensed Vocational Nurse II Job Ti",
    "score": 8,
    "matched_terms": [
     "address",
@@ -890,21 +750,21 @@
    "sector": "State Government"
   },
   {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/EL-PASO-Nurse-ll-TX-79905/1452251300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/VERNON-Rehab-Therapy-Tech-Patient-Services-TX-76385/1433013700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Nurse ll",
+   "title": "Rehab Therapy Tech-Patient Services",
    "organization": "Texas HHS",
    "locations": [
-    "EL PASO, TX"
+    "VERNON, TX"
    ],
    "remote": false,
    "pay_min": null,
    "pay_max": null,
    "grade": "",
-   "posted": "Fri, 18 Dec 2026",
+   "posted": "Sat, 19 Dec 2026",
    "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/EL-PASO-Nurse-ll-TX-79905/1452251300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Nurse ll Job Title: Nurse II Agency",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/VERNON-Rehab-Therapy-Tech-Patient-Services-TX-76385/1433013700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Rehab Therapy Tech-Patient Services",
    "score": 8,
    "matched_terms": [
     "address",
@@ -913,9 +773,55 @@
    "sector": "State Government"
   },
   {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dfpsjobs/job/AUSTIN-Accountant-IV-Gen-Ledger-TX-78751/1452215100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/RICHMOND-Staff-Physician-TX-77469/1432945900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Accountant IV Gen Ledger",
+   "title": "Staff Physician",
+   "organization": "Texas HHS",
+   "locations": [
+    "RICHMOND, TX"
+   ],
+   "remote": false,
+   "pay_min": 20971,
+   "pay_max": 25432,
+   "grade": "",
+   "posted": "Sat, 19 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/RICHMOND-Staff-Physician-TX-77469/1432945900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Staff Physician Job Title: Physicia",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/TERRELL-Psychologist-III-TX-75160/1433179800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Psychologist III",
+   "organization": "Texas HHS",
+   "locations": [
+    "TERRELL, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 19 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/TERRELL-Psychologist-III-TX-75160/1433179800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Psychologist III Job Title: Psychol",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Mobile-Crisis-Outreach-Team-%28MCOT%29-Program-Specialist-TX-78751/1452580700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Mobile Crisis Outreach Team (MCOT) Program Specialist",
    "organization": "Texas HHS",
    "locations": [
     "AUSTIN, TX"
@@ -924,9 +830,78 @@
    "pay_min": null,
    "pay_max": null,
    "grade": "",
-   "posted": "Fri, 18 Dec 2026",
+   "posted": "Sat, 19 Dec 2026",
    "closes": "",
-   "url": "https://careers.hhs.texas.gov/dfpsjobs/job/AUSTIN-Accountant-IV-Gen-Ledger-TX-78751/1452215100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Mobile-Crisis-Outreach-Team-%28MCOT%29-Program-Specialist-TX-78751/1452580700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Mobile Crisis Outreach Team (MCOT) ",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-988-Suicide-and-Crisis-Lifeline-Evaluator-TX-78751/1452579300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "988 Suicide and Crisis Lifeline Evaluator",
+   "organization": "Texas HHS",
+   "locations": [
+    "AUSTIN, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 19 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-988-Suicide-and-Crisis-Lifeline-Evaluator-TX-78751/1452579300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: 988 Suicide and Crisis Lifeline Eva",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/SAN-ANTONIO-Licensed-Vocational-Nurse-III-TX-78223/1452794000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Licensed Vocational Nurse III",
+   "organization": "Texas HHS",
+   "locations": [
+    "SAN ANTONIO, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 19 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/SAN-ANTONIO-Licensed-Vocational-Nurse-III-TX-78223/1452794000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Licensed Vocational Nurse III Job T",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dfpsjobs/job/TAYLOR-CPS-Family-Based-Safety-Services-Worker-ALTERNATE-WORK-SCHEDULE-TUES-FRI-8AM-7PM-TX-76574/1452808400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "CPS Family Based Safety Services Worker **ALTERNATE WORK SCHEDULE - TUES-FRI; 8AM-7PM",
+   "organization": "Texas HHS",
+   "locations": [
+    "TAYLOR, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 19 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/dfpsjobs/job/TAYLOR-CPS-Family-Based-Safety-Services-Worker-ALTERNATE-WORK-SCHEDULE-TUES-FRI-8AM-7PM-TX-76574/1452808400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "summary": "The Texas Department of Family and Protective Services (DFPS) works to build on strengths of families and communities to keep children and vulnerable adults safe, so they thrive. We do this through investigations, services, and referrals. What You Get Beyond Your Paycheck When you join the State of Texas, your monthly paycheck is just one part of your real income. Our benefits provide extra value that many private employers simply don\u2019t match\u2014often adding hundreds of dollars each month to what you take home or save. Here\u2019s what you get as a full-time employee: 100% paid health insurance for yo",
    "score": 8,
    "matched_terms": [
@@ -936,21 +911,90 @@
    "sector": "State Government"
   },
   {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/DENTON-Physical-Therapist-TX-76210/1452438000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/LUBBOCK-Food-Service-Worker-II-TX-79415/1452761900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Physical Therapist",
+   "title": "Food Service Worker II",
    "organization": "Texas HHS",
    "locations": [
-    "DENTON, TX"
+    "LUBBOCK, TX"
    ],
    "remote": false,
    "pay_min": null,
    "pay_max": null,
    "grade": "",
-   "posted": "Fri, 18 Dec 2026",
+   "posted": "Sat, 19 Dec 2026",
    "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/DENTON-Physical-Therapist-TX-76210/1452438000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Physical Therapist Job Title: Physi",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/LUBBOCK-Food-Service-Worker-II-TX-79415/1452761900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Food Service Worker II Job Title: F",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/WACO-LTCR-ICFIID-QIDP-Surveyor-TX-76701/1452733200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "LTCR ICF/IID QIDP Surveyor",
+   "organization": "Texas HHS",
+   "locations": [
+    "WACO, TX"
+   ],
+   "remote": false,
+   "pay_min": 60431,
+   "pay_max": 60431,
+   "grade": "",
+   "posted": "Sat, 19 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/WACO-LTCR-ICFIID-QIDP-Surveyor-TX-76701/1452733200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: LTCR ICF/IID QIDP Surveyor Job Titl",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dfpsjobs/job/AMARILLO-Human-Services-Technician-TX-79102/1452798300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Human Services Technician",
+   "organization": "Texas HHS",
+   "locations": [
+    "AMARILLO, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 19 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/dfpsjobs/job/AMARILLO-Human-Services-Technician-TX-79102/1452798300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "The Texas Department of Family and Protective Services (DFPS) works to build on strengths of families and communities to keep children and vulnerable adults safe, so they thrive. We do this through investigations, services, and referrals. What You Get Beyond Your Paycheck When you join the State of Texas, your monthly paycheck is just one part of your real income. Our benefits provide extra value that many private employers simply don\u2019t match\u2014often adding hundreds of dollars each month to what you take home or save. Here\u2019s what you get as a full-time employee: 100% paid health insurance for yo",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/CORPUS-CHRISTI-Licensed-Vocational-Nurse-III-TX-78405/1452798800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Licensed Vocational Nurse III",
+   "organization": "Texas HHS",
+   "locations": [
+    "CORPUS CHRISTI, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 19 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/CORPUS-CHRISTI-Licensed-Vocational-Nurse-III-TX-78405/1452798800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Licensed Vocational Nurse III Job T",
    "score": 8,
    "matched_terms": [
     "address",
@@ -974,190 +1018,6 @@
    "closes": "",
    "url": "https://careers.hhs.texas.gov/dshsjobs/job/EL-PASO-Epidemiologist-II-TX-79901/1452207400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "summary": "DSHS is committed to hiring skilled and dedicated individuals who share a passion for public health to pursue our vision of A Healthy Texas . If you are looking to make an impact and tackle new challenges, we encourage you to consider a career with us. Employee Benefits: DSHS offers insurance coverage and other benefits available through the State of Texas Group Benefits Plan administered by the Employee Retirement System of Texas (ERS). To learn more about all the benefits available to you as a DSHS employee and other DSHS opportunities for early career pathways, visit the DSHS Careers Page .",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/EL-PASO-Campus-Administrator-TX-79905/1452230700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Campus Administrator",
-   "organization": "Texas HHS",
-   "locations": [
-    "EL PASO, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Fri, 18 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/EL-PASO-Campus-Administrator-TX-79905/1452230700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Campus Administrator Job Title: RS ",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/VAN-HORN-Eligibility-Advisor-I-TX-79855/1452342900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Eligibility Advisor I",
-   "organization": "Texas HHS",
-   "locations": [
-    "VAN HORN, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Fri, 18 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/VAN-HORN-Eligibility-Advisor-I-TX-79855/1452342900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Eligibility Advisor I Job Title: El",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dshsjobs/job/TEMPLE-Immunization-Generalist-TX-76502/1452408600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Immunization Generalist",
-   "organization": "Texas HHS",
-   "locations": [
-    "TEMPLE, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Fri, 18 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/dshsjobs/job/TEMPLE-Immunization-Generalist-TX-76502/1452408600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "DSHS is committed to hiring skilled and dedicated individuals who share a passion for public health to pursue our vision of A Healthy Texas . If you are looking to make an impact and tackle new challenges, we encourage you to consider a career with us. Employee Benefits: DSHS offers insurance coverage and other benefits available through the State of Texas Group Benefits Plan administered by the Employee Retirement System of Texas (ERS). To learn more about all the benefits available to you as a DSHS employee and other DSHS opportunities for early career pathways, visit the DSHS Careers Page .",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/BIG-SPRING-Staff-Nurse-TX-79720/1452181700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Staff Nurse",
-   "organization": "Texas HHS",
-   "locations": [
-    "BIG SPRING, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Fri, 18 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/BIG-SPRING-Staff-Nurse-TX-79720/1452181700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Staff Nurse Job Title: Nurse I Agen",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/EL-PASO-Psychiatric-Nursing-Asst-IV-FT-TX-79905/1452353400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Psychiatric Nursing Asst IV /FT",
-   "organization": "Texas HHS",
-   "locations": [
-    "EL PASO, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Fri, 18 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/EL-PASO-Psychiatric-Nursing-Asst-IV-FT-TX-79905/1452353400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Psychiatric Nursing Asst IV /FT Job",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/WACO-Telemedicine-Staff-Psychiatrist-TX-76708/1448500500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Telemedicine Staff Psychiatrist",
-   "organization": "Texas HHS",
-   "locations": [
-    "WACO, TX"
-   ],
-   "remote": false,
-   "pay_min": 20971,
-   "pay_max": 23120,
-   "grade": "",
-   "posted": "Fri, 18 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/WACO-Telemedicine-Staff-Psychiatrist-TX-76708/1448500500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Telemedicine Staff Psychiatrist Job",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-CHW-Training-Certification-Specialist-TX-78756/1423485500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "CHW Training Certification Specialist",
-   "organization": "Texas HHS",
-   "locations": [
-    "AUSTIN, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Fri, 18 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-CHW-Training-Certification-Specialist-TX-78756/1423485500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "DSHS is committed to hiring skilled and dedicated individuals who share a passion for public health to pursue our vision of A Healthy Texas . If you are looking to make an impact and tackle new challenges, we encourage you to consider a career with us. Employee Benefits: DSHS offers insurance coverage and other benefits available through the State of Texas Group Benefits Plan administered by the Employee Retirement System of Texas (ERS). To learn more about all the benefits available to you as a DSHS employee and other DSHS opportunities for early career pathways, visit the DSHS Careers Page .",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dfpsjobs/job/TYLER-CPI-Investigation-Worker-Trainee-TX-75702/1438653100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "CPI Investigation Worker Trainee",
-   "organization": "Texas HHS",
-   "locations": [
-    "TYLER, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Fri, 18 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/dfpsjobs/job/TYLER-CPI-Investigation-Worker-Trainee-TX-75702/1438653100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "The Texas Department of Family and Protective Services (DFPS) works to build on strengths of families and communities to keep children and vulnerable adults safe, so they thrive. We do this through investigations, services, and referrals. What You Get Beyond Your Paycheck When you join the State of Texas, your monthly paycheck is just one part of your real income. Our benefits provide extra value that many private employers simply don\u2019t match\u2014often adding hundreds of dollars each month to what you take home or save. Here\u2019s what you get as a full-time employee: 100% paid health insurance for yo",
    "score": 8,
    "matched_terms": [
     "address",
@@ -1203,6 +1063,29 @@
    "posted": "Fri, 04 Dec 2026",
    "closes": "",
    "url": "https://careers.hhs.texas.gov/dshsjobs/job/AMARILLO-Preparedness-and-Response-Specialist-TX-79118/1455936300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "DSHS is committed to hiring skilled and dedicated individuals who share a passion for public health to pursue our vision of A Healthy Texas . If you are looking to make an impact and tackle new challenges, we encourage you to consider a career with us. Employee Benefits: DSHS offers insurance coverage and other benefits available through the State of Texas Group Benefits Plan administered by the Employee Retirement System of Texas (ERS). To learn more about all the benefits available to you as a DSHS employee and other DSHS opportunities for early career pathways, visit the DSHS Careers Page .",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dshsjobs/job/MIDLAND-Communicable-Disease-Nurse-TX-79703/1442796700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Communicable Disease Nurse",
+   "organization": "Texas HHS",
+   "locations": [
+    "MIDLAND, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 19 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/dshsjobs/job/MIDLAND-Communicable-Disease-Nurse-TX-79703/1442796700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "summary": "DSHS is committed to hiring skilled and dedicated individuals who share a passion for public health to pursue our vision of A Healthy Texas . If you are looking to make an impact and tackle new challenges, we encourage you to consider a career with us. Employee Benefits: DSHS offers insurance coverage and other benefits available through the State of Texas Group Benefits Plan administered by the Employee Retirement System of Texas (ERS). To learn more about all the benefits available to you as a DSHS employee and other DSHS opportunities for early career pathways, visit the DSHS Careers Page .",
    "score": 8,
    "matched_terms": [
@@ -1271,28 +1154,6 @@
    "sector": "Federal"
   },
   {
-   "id": "City of Fort Worth|https://boards.greenhouse.io/cityoffortworth/jobs/8233170003?gh_jid=8233170003",
-   "source": "City of Fort Worth",
-   "title": "Contract Compliance Specialist",
-   "organization": "City of Fort Worth",
-   "locations": [
-    "Development Services"
-   ],
-   "remote": false,
-   "pay_min": 54879,
-   "pay_max": 54879,
-   "grade": "",
-   "posted": "2026-12-14",
-   "closes": "",
-   "url": "https://boards.greenhouse.io/cityoffortworth/jobs/8233170003?gh_jid=8233170003",
-   "summary": "Pay Range: $26.38/hr. \u2013 $34.30/hr. | $54,879 \u2013 $71.343 annual compensation Job Posting Closing on: Friday, December 18, 2026 \ud83d\udcc5 Workdays & Hours: Monday \u2013 Friday 8am \u2013 5pm Benefits for this position include: 11 Paid Holidays, Medical, Dental, Vision, Paid Time Off, Pension Plan, Professional Development Opportunities, and Find out More! The City of Fort Worth is one of the fastest growing large cities in the U.S. Our employees serve the needs of over 1,000,000 residents, promoting our values of exceptional customer experience, mutual respect, embracing our diversity, continuous improvement, eth",
-   "score": 6,
-   "matched_terms": [
-    "automation"
-   ],
-   "sector": "City Government"
-  },
-  {
    "id": "City of Fort Worth|https://boards.greenhouse.io/cityoffortworth/jobs/8237688003?gh_jid=8237688003",
    "source": "City of Fort Worth",
    "title": "Professional Engineer",
@@ -1359,9 +1220,9 @@
    "sector": "City Government"
   },
   {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Chronic-Disease-Epidemiologist-II-TX-78756/1455993900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Financial-Analyst-III-TX-78751/1427790000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Chronic Disease Epidemiologist II",
+   "title": "Financial Analyst III",
    "organization": "Texas HHS",
    "locations": [
     "AUSTIN, TX"
@@ -1370,98 +1231,76 @@
    "pay_min": null,
    "pay_max": null,
    "grade": "",
-   "posted": "Fri, 04 Dec 2026",
+   "posted": "Sat, 19 Dec 2026",
    "closes": "",
-   "url": "https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Chronic-Disease-Epidemiologist-II-TX-78756/1455993900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Financial-Analyst-III-TX-78751/1427790000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Financial Analyst III Job Title: Fi",
+   "score": 6,
+   "matched_terms": [
+    "address"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/VERNON-Security-Officer-II-TX-76385/1452798500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Security Officer II",
+   "organization": "Texas HHS",
+   "locations": [
+    "VERNON, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 19 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/VERNON-Security-Officer-II-TX-76385/1452798500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Security Officer II Job Title: Secu",
+   "score": 6,
+   "matched_terms": [
+    "address"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/VERNON-Administrative-Assistant-I-General-TX-76385/1452791700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Administrative Assistant I-General",
+   "organization": "Texas HHS",
+   "locations": [
+    "VERNON, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 19 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/VERNON-Administrative-Assistant-I-General-TX-76385/1452791700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Administrative Assistant I-General ",
+   "score": 6,
+   "matched_terms": [
+    "address"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dshsjobs/job/SAN-ANTONIO-Social-Worker-II-TX-78223/1442807700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Social Worker II",
+   "organization": "Texas HHS",
+   "locations": [
+    "SAN ANTONIO, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 19 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/dshsjobs/job/SAN-ANTONIO-Social-Worker-II-TX-78223/1442807700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "summary": "DSHS is committed to hiring skilled and dedicated individuals who share a passion for public health to pursue our vision of A Healthy Texas . If you are looking to make an impact and tackle new challenges, we encourage you to consider a career with us. Employee Benefits: DSHS offers insurance coverage and other benefits available through the State of Texas Group Benefits Plan administered by the Employee Retirement System of Texas (ERS). To learn more about all the benefits available to you as a DSHS employee and other DSHS opportunities for early career pathways, visit the DSHS Careers Page .",
-   "score": 6,
-   "matched_terms": [
-    "address"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/EL-PASO-Psychiatric-Nursing-Asst-ll-FT-TX-79905/1452178600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Psychiatric Nursing Asst ll /FT",
-   "organization": "Texas HHS",
-   "locations": [
-    "EL PASO, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Fri, 18 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/EL-PASO-Psychiatric-Nursing-Asst-ll-FT-TX-79905/1452178600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Psychiatric Nursing Asst ll /FT Job",
-   "score": 6,
-   "matched_terms": [
-    "address"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/LUBBOCK-LTCR-Life-Safety-Code-Architect-IV-TX-79424/1442330400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "LTCR Life Safety Code Architect IV",
-   "organization": "Texas HHS",
-   "locations": [
-    "LUBBOCK, TX"
-   ],
-   "remote": false,
-   "pay_min": 128136,
-   "pay_max": 128136,
-   "grade": "",
-   "posted": "Fri, 18 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/LUBBOCK-LTCR-Life-Safety-Code-Architect-IV-TX-79424/1442330400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: LTCR Life Safety Code Architect IV ",
-   "score": 6,
-   "matched_terms": [
-    "address"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Financial-Examiner-IV-TX-78751/1422457200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Financial Examiner IV",
-   "organization": "Texas HHS",
-   "locations": [
-    "AUSTIN, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Fri, 18 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Financial-Examiner-IV-TX-78751/1422457200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Financial Examiner IV Job Title: Fi",
-   "score": 6,
-   "matched_terms": [
-    "address"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Financial-Examiner-IV-TX-78751/1422715400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Financial Examiner IV",
-   "organization": "Texas HHS",
-   "locations": [
-    "AUSTIN, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Fri, 18 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Financial-Examiner-IV-TX-78751/1422715400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Financial Examiner IV Job Title: Fi",
    "score": 6,
    "matched_terms": [
     "address"
@@ -1738,28 +1577,6 @@
    "sector": "Federal"
   },
   {
-   "id": "usajobs-896313900",
-   "source": "USAJobs",
-   "title": "PHYSICAL SCIENTIST",
-   "organization": "Department of the Navy - United States Fleet Forces Command",
-   "locations": [
-    "Stennis Space Center, Mississippi"
-   ],
-   "remote": false,
-   "pay_min": 106437,
-   "pay_max": 138370,
-   "grade": "GS-13/13",
-   "posted": "2026-12-14",
-   "closes": "2026-12-18",
-   "url": "https://www.usajobs.gov:443/job/896313900",
-   "summary": "In addition to the Basic Requirements for this position, your resume must also demonstrate at least one year of specialized experience at or equivalent to the GS-12 grade level or pay band in the Federal service or equivalent experience in the private or public sector. Specialized experience must demonstrate the following: Experience designing, planning, preparing, executing, post-processing, delivering data, and reporting the results within varying aspects of hydrography/bathymetry or related field and extensive survey experience. Experience utilizing advanced software and systems such as geo",
-   "score": 2,
-   "matched_terms": [
-    "training"
-   ],
-   "sector": "Defense"
-  },
-  {
    "id": "usajobs-896663700",
    "source": "USAJobs",
    "title": "ASSISTANT WARGAMING FELLOW",
@@ -1960,28 +1777,6 @@
    "closes": "2026-12-22",
    "url": "https://www.usajobs.gov:443/job/896421900",
    "summary": "A resume must be no more than two pages. If an applicant's resume exceeds two pages, the USAJOBS database will not allow the application to be submitted. For additional assistance, please visit: USAJOBS Help Center - Update your resume now so it meets new resume requirements This position has a Selective Placement Factor (SPF). If your resume does not demonstrate possession of the SPF, you will be rated ineligible. SELECTIVE PLACEMENT FACTOR: In order to be considered for this position you must: A. Possess experience as a sworn law enforcement officer or agent with full arrest authority in the",
-   "score": 2,
-   "matched_terms": [
-    "training"
-   ],
-   "sector": "Federal"
-  },
-  {
-   "id": "usajobs-894284700",
-   "source": "USAJobs",
-   "title": "Law Enforcement Information Systems Specialist",
-   "organization": "Department of Homeland Security - Customs and Border Protection",
-   "locations": [
-    "Laredo, Texas"
-   ],
-   "remote": false,
-   "pay_min": 52413,
-   "pay_max": 83349,
-   "grade": "GS-7/9",
-   "posted": "2026-12-14",
-   "closes": "2026-12-18",
-   "url": "https://www.usajobs.gov:443/job/894284700",
-   "summary": "Required Experience:To qualify for the GS-07 grade level you must possess 1 year of specialized experience equivalent to at least the next lower grade level, performing duties such as: Receiving, compiling and updating intelligence reports during real-time law enforcement operations. Gathering and analyzing data collected through numerous automated systems ensuring proper status determinations are quick and accurate. Directing and advising law enforcement officers using information derived automated systems. Analyzing actionable information during specific events that involve officer safety. I",
    "score": 2,
    "matched_terms": [
     "training"
@@ -2554,9 +2349,9 @@
    "sector": "City Government"
   },
   {
-   "id": "CPS Energy|https://careers.cpsenergy.com/job/San-Antonio-Analyst-Employee-Development-2-TX-78205/1448104600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "id": "CPS Energy|https://careers.cpsenergy.com/job/San-Antonio-Mgr-PG-Mechanical-Projects-&-Programs-TX-78205/1452788100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "CPS Energy",
-   "title": "Analyst Employee Development 2",
+   "title": "Mgr PG Mechanical Projects & Programs",
    "organization": "CPS Energy",
    "locations": [
     "San Antonio, TX"
@@ -2565,10 +2360,10 @@
    "pay_min": null,
    "pay_max": null,
    "grade": "",
-   "posted": "Fri, 11 Dec 2026",
+   "posted": "Sat, 19 Dec 2026",
    "closes": "",
-   "url": "https://careers.cpsenergy.com/job/San-Antonio-Analyst-Employee-Development-2-TX-78205/1448104600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "We are engineers, high line workers, power plant managers, accountants, electricians, project coordinators, risk analysts, customer service operators, community representatives, safety and security specialists, communicators, human resources partners, information technology technicians and much, much more. We are 3,500 people committed to enhancing the lives of the communities we serve. Together, we are powering the growth and success of our community progress every day! Pay Grade 13 DEADLINE TO APPLY: December 18, 2026 *Qualifications may warrant placement in a different job level Position Su",
+   "url": "https://careers.cpsenergy.com/job/San-Antonio-Mgr-PG-Mechanical-Projects-&-Programs-TX-78205/1452788100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "We are engineers, high line workers, power plant managers, accountants, electricians, project coordinators, risk analysts, customer service operators, community representatives, safety and security specialists, communicators, human resources partners, information technology technicians and much, much more. We are 3,500 people committed to enhancing the lives of the communities we serve. Together, we are powering the growth and success of our community progress every day! Pay Grade 18 Deadline to Apply: December 22, 2026, at 11:59 p.m. CST PG Operations & Maintenance at Calaveras Location: San ",
    "score": 2,
    "matched_terms": [
     "training"
@@ -2613,28 +2408,6 @@
    "closes": "",
    "url": "https://careers.cpsenergy.com/job/San-Antonio-Analyst-IT-Compliance-&-Controls-3-TX-78205/1447718000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "summary": "We are engineers, high line workers, power plant managers, accountants, electricians, project coordinators, risk analysts, customer service operators, community representatives, safety and security specialists, communicators, human resources partners, information technology technicians and much, much more. We are 3,500 people committed to enhancing the lives of the communities we serve. Together, we are powering the growth and success of our community progress every day! Deadline to apply: Open Until Filled Pay Grade 14 Qualifications may warrant placement in a different job level (Levels 3-4)",
-   "score": 2,
-   "matched_terms": [
-    "training"
-   ],
-   "sector": "Utility"
-  },
-  {
-   "id": "CPS Energy|https://careers.cpsenergy.com/job/San-Antonio-Mgr-PG-Mechanical-Projects-&-Programs-TX-78205/1452788100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "CPS Energy",
-   "title": "Mgr PG Mechanical Projects & Programs",
-   "organization": "CPS Energy",
-   "locations": [
-    "San Antonio, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Fri, 20 Nov 2026",
-   "closes": "",
-   "url": "https://careers.cpsenergy.com/job/San-Antonio-Mgr-PG-Mechanical-Projects-&-Programs-TX-78205/1452788100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "We are engineers, high line workers, power plant managers, accountants, electricians, project coordinators, risk analysts, customer service operators, community representatives, safety and security specialists, communicators, human resources partners, information technology technicians and much, much more. We are 3,500 people committed to enhancing the lives of the communities we serve. Together, we are powering the growth and success of our community progress every day! Pay Grade 18 Deadline to Apply: December 22, 2026, at 11:59 p.m. CST PG Operations & Maintenance at Calaveras Location: San ",
    "score": 2,
    "matched_terms": [
     "training"
@@ -2701,46 +2474,6 @@
    "closes": "2027-03-30",
    "url": "https://www.usajobs.gov:443/job/863324300",
    "summary": "For additional information on direct hire opportunities with the Air Force please click here. The Air Force offers qualified applicants opportunities to be hired for certain occupations covered by Direct Hire Authorities (DHA). The use of DHA is a fast-track method of hiring applicants from the public with no prior federal status using a non-traditional method of recruitment. To find additional information on \"What Is DHA\" and to view and/or apply to current DHA opportunities listed on Air Force Civilian Service's \"Direct Hire Job Board\", please click here. For additional information on direct",
-   "score": 0,
-   "matched_terms": [],
-   "sector": "Defense"
-  },
-  {
-   "id": "usajobs-895147300",
-   "source": "USAJobs",
-   "title": "Interdisciplinary",
-   "organization": "Department of the Army - U.S. Army Corps of Engineers",
-   "locations": [
-    "District of Columbia, District of Columbia"
-   ],
-   "remote": false,
-   "pay_min": 169279,
-   "pay_max": 197200,
-   "grade": "DB-5/5",
-   "posted": "2026-12-04",
-   "closes": "2026-12-18",
-   "url": "https://www.usajobs.gov:443/job/895147300",
-   "summary": "Who May Apply: Only applicants who meet one of the employment authority categories below are eligible to apply for this job. You will be asked to identify which category or categories you meet, and to provide documents which prove you meet the category or categories you selected. See Proof of Eligibility for an extensive list of document requirements for all employment authorities. Current Civilian Employees of the Command Interagency Career Transition Assistance Plan Land Management Workforce Flexibility Act Military Spouses, under Executive Order (E.O.) 13473 Veterans Employment Opportunity ",
-   "score": 0,
-   "matched_terms": [],
-   "sector": "Defense"
-  },
-  {
-   "id": "usajobs-896840700",
-   "source": "USAJobs",
-   "title": "Interdisciplinary",
-   "organization": "Department of the Army - U.S. Army Corps of Engineers",
-   "locations": [
-    "Charleston, South Carolina"
-   ],
-   "remote": false,
-   "pay_min": 89508,
-   "pay_max": 116362,
-   "grade": "GS-12/12",
-   "posted": "2026-12-16",
-   "closes": "2026-12-18",
-   "url": "https://www.usajobs.gov:443/job/896840700",
-   "summary": "This is a Direct Hire Authority (DHA) solicitation utilizing the DHA for Certain Personnel of the DoD, Section 9905 to recruit and appoint qualified candidates to positions in the competitive service. Veterans' preference does not apply to this announcement. Who May Apply: US Citizens In order to qualify, you must meet the education and /or experience requirements described below. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; ",
    "score": 0,
    "matched_terms": [],
    "sector": "Defense"
@@ -2897,43 +2630,6 @@
    "posted": "2026-12-14",
    "closes": "2026-12-21",
    "url": "https://www.usajobs.gov:443/job/896043700",
-   "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
-   "score": 0,
-   "matched_terms": [],
-   "sector": "Federal"
-  },
-  {
-   "id": "usajobs-896046000",
-   "source": "USAJobs",
-   "title": "Biological Science Technician (Wildlife) (Seasonal)",
-   "organization": "Department of the Interior - U.S. Fish and Wildlife Service",
-   "locations": [
-    "Galena, Alaska",
-    "King Salmon, Alaska",
-    "Kodiak, Alaska",
-    "Soldotna, Alaska",
-    "Carr, Colorado",
-    "Commerce City, Colorado",
-    "Honolulu, Hawaii",
-    "Coeur d'Alene, Idaho",
-    "Fergus Falls, Minnesota",
-    "Gautier, Mississippi",
-    "Bismarck, North Dakota",
-    "Kenmare, North Dakota",
-    "Moffit, North Dakota",
-    "Basom, New York",
-    "Warsaw, Virginia",
-    "Swanton, Vermont",
-    "Cheney, Washington",
-    "Ridgefield, Washington"
-   ],
-   "remote": false,
-   "pay_min": 36296,
-   "pay_max": 65374,
-   "grade": "GS-4/7",
-   "posted": "2026-12-14",
-   "closes": "2026-12-21",
-   "url": "https://www.usajobs.gov:443/job/896046000",
    "summary": "All qualifications must be met by the closing date of this announcement-12/21/2026-unless otherwise stated in this vacancy announcement. Credit will be given for all appropriate qualifying experience. To receive credit for experience, your 2 page resume MUST clearly indicate the nature of the duties and responsibilities for each position, starting and ending dates of employment (month/year), and the resume must reflect full and/or part-time or total number of hours worked (i.e., work 40+ hours a week, rather than indicating full-time). If part-time, the hours must be annotated to be able to pr",
    "score": 0,
    "matched_terms": [],
@@ -3097,26 +2793,6 @@
    "score": 0,
    "matched_terms": [],
    "sector": "Federal"
-  },
-  {
-   "id": "usajobs-895314800",
-   "source": "USAJobs",
-   "title": "COMMUNITY PLANNER INTERDISCIPLINARY",
-   "organization": "Department of the Air Force - Air Combat Command",
-   "locations": [
-    "Nellis AFB, Nevada"
-   ],
-   "remote": false,
-   "pay_min": 51542,
-   "pay_max": 118857,
-   "grade": "GS-7/12",
-   "posted": "2026-12-07",
-   "closes": "2026-12-18",
-   "url": "https://www.usajobs.gov:443/job/895314800",
-   "summary": "In order to qualify, you must meet the specialized experience requirements described in the Office of Personnel Management (OPM) Qualification Standards for General Schedule Positions, Group Coverage Qualification Standard for Professional and Scientific Positions. BASIC REQUIREMENT OR INDIVIDUAL OCCUPATIONAL REQUIREMENT GS-0020 COMMUNITY PLANNER: https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/0000/community-planning-series-0020/ BASIC REQUIREMENT OR INDIVIDUAL OCCUPATIONAL REQUIREMENT GS-0801 GENERAL ENGINEER: https://www.opm.g",
-   "score": 0,
-   "matched_terms": [],
-   "sector": "Defense"
   },
   {
    "id": "usajobs-891900000",
@@ -3462,26 +3138,6 @@
    "sector": "Defense"
   },
   {
-   "id": "usajobs-873443700",
-   "source": "USAJobs",
-   "title": "Security Guard",
-   "organization": "Department of the Army - U.S. Army Corps of Engineers",
-   "locations": [
-    "Alexandria, Virginia"
-   ],
-   "remote": false,
-   "pay_min": 51442,
-   "pay_max": 66872,
-   "grade": "GS-6/6",
-   "posted": "2026-06-18",
-   "closes": "2026-12-18",
-   "url": "https://www.usajobs.gov:443/job/873443700",
-   "summary": "This is an open continuous announcement. The announcement will close, without notice, when all the vacancies have been filled. The first applicant list will be pulled on 09 July 2026, which means the applications received between 18 June and 08 July 2026 will be the first to be reviewed. Applicant lists will be pulled in three week increments until the vacancies have been filled. Who May Apply: US Citizens In order to qualify, you must meet the experience requirements described below. Experience refers to paid and unpaid experience, including volunteer work done through National Service progra",
-   "score": 0,
-   "matched_terms": [],
-   "sector": "Defense"
-  },
-  {
    "id": "usajobs-895945300",
    "source": "USAJobs",
    "title": "Land Surveyor",
@@ -3497,6 +3153,26 @@
    "closes": "2026-12-27",
    "url": "https://www.usajobs.gov:443/job/895945300",
    "summary": "This is a Direct Hire Authority (DHA) Announcement. Who May Apply: US Citizens In order to qualify, you must meet the education and experience requirements described below. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community; student; social). You will receive credit for all qualifying experience, including volunteer experience. Your resume must clearly describe your relevant experience; if qualifying based on e",
+   "score": 0,
+   "matched_terms": [],
+   "sector": "Defense"
+  },
+  {
+   "id": "usajobs-897166600",
+   "source": "USAJobs",
+   "title": "Land Surveyor",
+   "organization": "Department of the Army - U.S. Army Corps of Engineers",
+   "locations": [
+    "Walla Walla, Washington"
+   ],
+   "remote": false,
+   "pay_min": 50460,
+   "pay_max": 116362,
+   "grade": "GS-7/12",
+   "posted": "2026-12-19",
+   "closes": "2027-01-05",
+   "url": "https://www.usajobs.gov:443/job/897166600",
+   "summary": "Who May Apply: US Citizens In order to qualify, you must meet the education and/or experience requirements described below. Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community; student; social). You will receive credit for all qualifying experience, including volunteer experience. Your resume must clearly describe your relevant experience; if qualifying based on education, your transcripts will be required as pa",
    "score": 0,
    "matched_terms": [],
    "sector": "Defense"
@@ -3963,32 +3639,6 @@
    "sector": "Regional Government"
   },
   {
-   "id": "City of Fort Worth|https://boards.greenhouse.io/cityoffortworth/jobs/8208315003?gh_jid=8208315003",
-   "source": "City of Fort Worth",
-   "title": "Assistant Development Services Director",
-   "organization": "City of Fort Worth",
-   "locations": [
-    "Development Services"
-   ],
-   "remote": false,
-   "pay_min": 117396,
-   "pay_max": 155549,
-   "grade": "",
-   "posted": "2026-11-19",
-   "closes": "",
-   "url": "https://boards.greenhouse.io/cityoffortworth/jobs/8208315003?gh_jid=8208315003",
-   "summary": "Pay Range: $56.44 \u2013 $74.78/hr. | $117,396 - $155,549 annual compensation Job Posting Closing on: Friday, December 18, 2026 \ud83d\udcc5 Workdays & Hours: Monday \u2013 Friday 8am \u2013 5pm; Some evening/weekend work required. Benefits for this position include: 11 Paid Holidays, Medical, Dental, Vision, Paid Time Off, Pension Plan, Professional Development Opportunities. Find out More! The City of Fort Worth is one of the fastest growing large cities in the U.S. Our employees serve the needs of over 1,000,000 residents, promoting our values of exceptional customer experience, mutual respect, embracing our diversi",
-   "score": 0,
-   "matched_terms": [
-    "address",
-    "quality control",
-    "workflow",
-    "training",
-    "-director"
-   ],
-   "sector": "City Government"
-  },
-  {
    "id": "City of Fort Worth|https://boards.greenhouse.io/cityoffortworth/jobs/8236459003?gh_jid=8236459003",
    "source": "City of Fort Worth",
    "title": "Customer Service Supervisor",
@@ -4306,6 +3956,78 @@
    "summary": "Click above to see other opportunities available at TX-HHSC-DSHS-DFPS",
    "score": 0,
    "matched_terms": [],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/WICHITA-FALLS-Psychiatric-Nursing-Assistant-IV-Team-Lead-TX-76308/1433194600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Psychiatric Nursing Assistant IV Team Lead",
+   "organization": "Texas HHS",
+   "locations": [
+    "WICHITA FALLS, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 19 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/WICHITA-FALLS-Psychiatric-Nursing-Assistant-IV-Team-Lead-TX-76308/1433194600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Psychiatric Nursing Assistant IV Te",
+   "score": 0,
+   "matched_terms": [
+    "address",
+    "training",
+    "-lead"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AMARILLO-Competency%2C-Training%2C-and-Development-Director-TX-79106/1450196900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Competency, Training, and Development Director",
+   "organization": "Texas HHS",
+   "locations": [
+    "AMARILLO, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 19 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AMARILLO-Competency%2C-Training%2C-and-Development-Director-TX-79106/1450196900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Competency, Training, and Developme",
+   "score": 0,
+   "matched_terms": [
+    "address",
+    "training",
+    "-director"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dfpsjobs/job/PLAINVIEW-CPI-Investigation-Worker-Trainee-Current-DFPS-Interns-Only-TX-79072/1442875800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "CPI Investigation Worker Trainee- Current DFPS Interns Only",
+   "organization": "Texas HHS",
+   "locations": [
+    "PLAINVIEW, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 19 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/dfpsjobs/job/PLAINVIEW-CPI-Investigation-Worker-Trainee-Current-DFPS-Interns-Only-TX-79072/1442875800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "The Texas Department of Family and Protective Services (DFPS) works to build on strengths of families and communities to keep children and vulnerable adults safe, so they thrive. We do this through investigations, services, and referrals. What You Get Beyond Your Paycheck When you join the State of Texas, your monthly paycheck is just one part of your real income. Our benefits provide extra value that many private employers simply don\u2019t match\u2014often adding hundreds of dollars each month to what you take home or save. Here\u2019s what you get as a full-time employee: 100% paid health insurance for yo",
+   "score": 0,
+   "matched_terms": [
+    "address",
+    "training",
+    "-intern"
+   ],
    "sector": "State Government"
   },
   {
