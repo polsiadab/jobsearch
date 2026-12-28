@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:48+00:00",
+ "generated": "2026-12-28T01:53+00:00",
  "sources": [
   {
    "source": "USAJobs",
@@ -14,9 +14,8 @@
   },
   {
    "source": "Texas Regional Councils (COGs)",
-   "ok": true,
-   "fetched": 22,
-   "kept": 22
+   "ok": false,
+   "error": "504 Server Error: Gateway Timeout for url: https://txregionalcouncil.org/jobs"
   },
   {
    "source": "City of Fort Worth",
@@ -141,29 +140,6 @@
     "data integrity"
    ],
    "sector": "State Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/911-network-education-specialist-cbcog/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "911 Network Education Specialist-CBCOG",
-   "organization": "",
-   "locations": [
-    "Texas"
-   ],
-   "remote": false,
-   "pay_min": 52000,
-   "pay_max": 62000,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/911-network-education-specialist-cbcog/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb 911 Network Education Specialist-CBCOG 911 Network Education Specialist-CBCOG Coastal Bend Council of Governments Job Posting Job Title: 9-1-1 Network/Education Specialist Department: 9-1-1 Network FLSA status: Exempt Effective date: Aug",
-   "score": 22,
-   "matched_terms": [
-    "911",
-    "training"
-   ],
-   "sector": "Public Safety / 911"
   },
   {
    "id": "usajobs-759326100",
@@ -729,12 +705,12 @@
    "sector": "City Government"
   },
   {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Rules-Coordinator-TX-78756/1446542000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/WICHITA-FALLS-Dental-Assistant-II-TX-76308/1420650800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Rules Coordinator",
+   "title": "Dental Assistant II",
    "organization": "Texas HHS",
    "locations": [
-    "AUSTIN, TX"
+    "WICHITA FALLS, TX"
    ],
    "remote": false,
    "pay_min": null,
@@ -742,8 +718,8 @@
    "grade": "",
    "posted": "Sun, 27 Dec 2026",
    "closes": "",
-   "url": "https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Rules-Coordinator-TX-78756/1446542000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "DSHS is committed to hiring skilled and dedicated individuals who share a passion for public health to pursue our vision of A Healthy Texas . If you are looking to make an impact and tackle new challenges, we encourage you to consider a career with us. Employee Benefits: DSHS offers insurance coverage and other benefits available through the State of Texas Group Benefits Plan administered by the Employee Retirement System of Texas (ERS). To learn more about all the benefits available to you as a DSHS employee and other DSHS opportunities for early career pathways, visit the DSHS Careers Page .",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/WICHITA-FALLS-Dental-Assistant-II-TX-76308/1420650800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Dental Assistant II Job Title: Dent",
    "score": 8,
    "matched_terms": [
     "address",
@@ -766,6 +742,52 @@
    "posted": "Sun, 27 Dec 2026",
    "closes": "",
    "url": "https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Rules-Coordinator-TX-78756/1446535100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "DSHS is committed to hiring skilled and dedicated individuals who share a passion for public health to pursue our vision of A Healthy Texas . If you are looking to make an impact and tackle new challenges, we encourage you to consider a career with us. Employee Benefits: DSHS offers insurance coverage and other benefits available through the State of Texas Group Benefits Plan administered by the Employee Retirement System of Texas (ERS). To learn more about all the benefits available to you as a DSHS employee and other DSHS opportunities for early career pathways, visit the DSHS Careers Page .",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/SAN-ANTONIO-Direct-Support-Professional-II-TX-78223/1426046000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Direct Support Professional II",
+   "organization": "Texas HHS",
+   "locations": [
+    "SAN ANTONIO, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sun, 27 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/SAN-ANTONIO-Direct-Support-Professional-II-TX-78223/1426046000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Direct Support Professional II Job ",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Rules-Coordinator-TX-78756/1446542000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Rules Coordinator",
+   "organization": "Texas HHS",
+   "locations": [
+    "AUSTIN, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sun, 27 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Rules-Coordinator-TX-78756/1446542000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "summary": "DSHS is committed to hiring skilled and dedicated individuals who share a passion for public health to pursue our vision of A Healthy Texas . If you are looking to make an impact and tackle new challenges, we encourage you to consider a career with us. Employee Benefits: DSHS offers insurance coverage and other benefits available through the State of Texas Group Benefits Plan administered by the Employee Retirement System of Texas (ERS). To learn more about all the benefits available to you as a DSHS employee and other DSHS opportunities for early career pathways, visit the DSHS Careers Page .",
    "score": 8,
    "matched_terms": [
@@ -798,75 +820,6 @@
    "sector": "State Government"
   },
   {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/SAN-ANTONIO-Direct-Support-Professional-II-TX-78223/1426046000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Direct Support Professional II",
-   "organization": "Texas HHS",
-   "locations": [
-    "SAN ANTONIO, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Sun, 27 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/SAN-ANTONIO-Direct-Support-Professional-II-TX-78223/1426046000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Direct Support Professional II Job ",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/WICHITA-FALLS-Dental-Assistant-II-TX-76308/1420650800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Dental Assistant II",
-   "organization": "Texas HHS",
-   "locations": [
-    "WICHITA FALLS, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Sun, 27 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/WICHITA-FALLS-Dental-Assistant-II-TX-76308/1420650800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Dental Assistant II Job Title: Dent",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Sanitarian-III-TX-78756/1445194300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Sanitarian III",
-   "organization": "Texas HHS",
-   "locations": [
-    "AUSTIN, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Sat, 26 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Sanitarian-III-TX-78756/1445194300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "DSHS is committed to hiring skilled and dedicated individuals who share a passion for public health to pursue our vision of A Healthy Texas . If you are looking to make an impact and tackle new challenges, we encourage you to consider a career with us. Employee Benefits: DSHS offers insurance coverage and other benefits available through the State of Texas Group Benefits Plan administered by the Employee Retirement System of Texas (ERS). To learn more about all the benefits available to you as a DSHS employee and other DSHS opportunities for early career pathways, visit the DSHS Careers Page .",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
    "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/DENTON-Facility-investigator-TX-76210/1415503000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
    "title": "Facility investigator",
@@ -890,21 +843,21 @@
    "sector": "State Government"
   },
   {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/KERRVILLE-Food-Service-Worker-II-TX-78028/1445184600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/TEMPLE-LTCR-Nursing-Facilities-Nurse-Surveyor-%28Nurse-III%29-TX-76502/1445020500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Food Service Worker II",
+   "title": "LTCR Nursing Facilities Nurse Surveyor (Nurse III)",
    "organization": "Texas HHS",
    "locations": [
-    "KERRVILLE, TX"
+    "TEMPLE, TX"
    ],
    "remote": false,
-   "pay_min": null,
-   "pay_max": null,
+   "pay_min": 89690,
+   "pay_max": 89690,
    "grade": "",
    "posted": "Sat, 26 Dec 2026",
    "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/KERRVILLE-Food-Service-Worker-II-TX-78028/1445184600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Food Service Worker II Job Title: F",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/TEMPLE-LTCR-Nursing-Facilities-Nurse-Surveyor-%28Nurse-III%29-TX-76502/1445020500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: LTCR Nursing Facilities Nurse Surve",
    "score": 8,
    "matched_terms": [
     "address",
@@ -936,29 +889,6 @@
    "sector": "State Government"
   },
   {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/MEXIA-Speech-Language-Pathologist-TX-76667/1425444200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Speech-Language Pathologist",
-   "organization": "Texas HHS",
-   "locations": [
-    "MEXIA, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Sat, 26 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/MEXIA-Speech-Language-Pathologist-TX-76667/1425444200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Speech-Language Pathologist Job Tit",
-   "score": 8,
-   "matched_terms": [
-    "address",
-    "training"
-   ],
-   "sector": "State Government"
-  },
-  {
    "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/LUBBOCK-Nurse-II-Direct-Care-RN-TX-79415/1372232500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
    "title": "Nurse II - Direct Care RN",
@@ -974,6 +904,52 @@
    "closes": "",
    "url": "https://careers.hhs.texas.gov/hhscjobs/job/LUBBOCK-Nurse-II-Direct-Care-RN-TX-79415/1372232500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Nurse II - Direct Care RN Job Title",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Sanitarian-III-TX-78756/1445194300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Sanitarian III",
+   "organization": "Texas HHS",
+   "locations": [
+    "AUSTIN, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 26 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Sanitarian-III-TX-78756/1445194300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "DSHS is committed to hiring skilled and dedicated individuals who share a passion for public health to pursue our vision of A Healthy Texas . If you are looking to make an impact and tackle new challenges, we encourage you to consider a career with us. Employee Benefits: DSHS offers insurance coverage and other benefits available through the State of Texas Group Benefits Plan administered by the Employee Retirement System of Texas (ERS). To learn more about all the benefits available to you as a DSHS employee and other DSHS opportunities for early career pathways, visit the DSHS Careers Page .",
+   "score": 8,
+   "matched_terms": [
+    "address",
+    "training"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/MEXIA-Speech-Language-Pathologist-TX-76667/1425444200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Speech-Language Pathologist",
+   "organization": "Texas HHS",
+   "locations": [
+    "MEXIA, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 26 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/MEXIA-Speech-Language-Pathologist-TX-76667/1425444200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Speech-Language Pathologist Job Tit",
    "score": 8,
    "matched_terms": [
     "address",
@@ -1074,21 +1050,21 @@
    "sector": "State Government"
   },
   {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/TEMPLE-LTCR-Nursing-Facilities-Nurse-Surveyor-%28Nurse-III%29-TX-76502/1445020500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/KERRVILLE-Food-Service-Worker-II-TX-78028/1445184600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "LTCR Nursing Facilities Nurse Surveyor (Nurse III)",
+   "title": "Food Service Worker II",
    "organization": "Texas HHS",
    "locations": [
-    "TEMPLE, TX"
+    "KERRVILLE, TX"
    ],
    "remote": false,
-   "pay_min": 89690,
-   "pay_max": 89690,
+   "pay_min": null,
+   "pay_max": null,
    "grade": "",
    "posted": "Sat, 26 Dec 2026",
    "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/TEMPLE-LTCR-Nursing-Facilities-Nurse-Surveyor-%28Nurse-III%29-TX-76502/1445020500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: LTCR Nursing Facilities Nurse Surve",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/KERRVILLE-Food-Service-Worker-II-TX-78028/1445184600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Food Service Worker II Job Title: F",
    "score": 8,
    "matched_terms": [
     "address",
@@ -1274,28 +1250,6 @@
    "sector": "State Government"
   },
   {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Psychiatric-Nursing-Assistant-I-TX-78751/1446366900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Psychiatric Nursing Assistant I",
-   "organization": "Texas HHS",
-   "locations": [
-    "AUSTIN, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "Sun, 27 Dec 2026",
-   "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Psychiatric-Nursing-Assistant-I-TX-78751/1446366900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Psychiatric Nursing Assistant I Job",
-   "score": 6,
-   "matched_terms": [
-    "address"
-   ],
-   "sector": "State Government"
-  },
-  {
    "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Licensed-Vocational-Nurse-I-TX-78751/1446324800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
    "title": "Licensed Vocational Nurse I",
@@ -1318,21 +1272,21 @@
    "sector": "State Government"
   },
   {
-   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/TERRELL-Psychiatric-Nursing-Assistant-II-TX-75160/1445186000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Psychiatric-Nursing-Assistant-I-TX-78751/1446366900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
-   "title": "Psychiatric Nursing Assistant II",
+   "title": "Psychiatric Nursing Assistant I",
    "organization": "Texas HHS",
    "locations": [
-    "TERRELL, TX"
+    "AUSTIN, TX"
    ],
    "remote": false,
    "pay_min": null,
    "pay_max": null,
    "grade": "",
-   "posted": "Sat, 26 Dec 2026",
+   "posted": "Sun, 27 Dec 2026",
    "closes": "",
-   "url": "https://careers.hhs.texas.gov/hhscjobs/job/TERRELL-Psychiatric-Nursing-Assistant-II-TX-75160/1445186000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Psychiatric Nursing Assistant II Jo",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Psychiatric-Nursing-Assistant-I-TX-78751/1446366900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Psychiatric Nursing Assistant I Job",
    "score": 6,
    "matched_terms": [
     "address"
@@ -1355,6 +1309,28 @@
    "closes": "",
    "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Litigation-Attorney-IV-%28DSHS%29-TX-78751/1413950900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Litigation Attorney IV (DSHS) Job T",
+   "score": 6,
+   "matched_terms": [
+    "address"
+   ],
+   "sector": "State Government"
+  },
+  {
+   "id": "Texas Health & Human Services (incl. DSHS emergency preparedness)|https://careers.hhs.texas.gov/hhscjobs/job/TERRELL-Psychiatric-Nursing-Assistant-II-TX-75160/1445186000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Texas Health & Human Services (incl. DSHS emergency preparedness)",
+   "title": "Psychiatric Nursing Assistant II",
+   "organization": "Texas HHS",
+   "locations": [
+    "TERRELL, TX"
+   ],
+   "remote": false,
+   "pay_min": null,
+   "pay_max": null,
+   "grade": "",
+   "posted": "Sat, 26 Dec 2026",
+   "closes": "",
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/TERRELL-Psychiatric-Nursing-Assistant-II-TX-75160/1445186000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "summary": "Join the Texas Health and Human Services Commission (HHSC) and be part of a team committed to creating a positive impact in the lives of fellow Texans. At HHSC, your contributions matter, and we support you at each stage of your life and work journey. Our comprehensive benefits package includes 100% paid employee health insurance for full-time eligible employees, a defined benefit pension plan, generous time off benefits, numerous opportunities for career advancement and more. Explore more details on the Benefits of Working at HHS webpage . Functional Title: Psychiatric Nursing Assistant II Jo",
    "score": 6,
    "matched_terms": [
     "address"
@@ -1982,72 +1958,6 @@
     "training"
    ],
    "sector": "Defense"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/building-engineer-aacog/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Building Engineer-AACOG",
-   "organization": "",
-   "locations": [
-    "Texas"
-   ],
-   "remote": false,
-   "pay_min": 72384,
-   "pay_max": 72384,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/building-engineer-aacog/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Building Engineer-AACOG Building Engineer-AACOG Building Engineer Performs general preventive maintenance and corrective repair of buildings, industrial systems, equipment, and grounds while ensuring a safe and secure environment for ten",
-   "score": 2,
-   "matched_terms": [
-    "training"
-   ],
-   "sector": "Regional Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/marketing-events-coordinator/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Marketing & Events Coordinator",
-   "organization": "",
-   "locations": [
-    "Arlington, TX"
-   ],
-   "remote": false,
-   "pay_min": 59390,
-   "pay_max": 70080,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/marketing-events-coordinator/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Marketing & Events Coordinator Marketing & Events Coordinator Job Title-Marketing & Events Coordinator Job Type-Full-Time Category-Communications, Public Affairs, & Marketing Location-NCTCOG - ARLINGTON, TX 76005 US (Primary) Job Descrip",
-   "score": 2,
-   "matched_terms": [
-    "training"
-   ],
-   "sector": "Regional Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/accountant/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Accountant",
-   "organization": "",
-   "locations": [
-    "Texas"
-   ],
-   "remote": false,
-   "pay_min": 40918,
-   "pay_max": 51024,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/accountant/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Accountant Accountant POSITION DESCRIPTION TITLE: Accountant SALARY: B16 ($40,918 - $51,024) FLSA: Non - Exempt SUMMARY OF POSITION: Performs accounting functions for the Administration Department under the direction of the Finance Direc",
-   "score": 2,
-   "matched_terms": [
-    "training"
-   ],
-   "sector": "Regional Government"
   },
   {
    "id": "City of Fort Worth|https://boards.greenhouse.io/cityoffortworth/jobs/8221603003?gh_jid=8221603003",
@@ -2989,407 +2899,6 @@
     "-supervisor"
    ],
    "sector": "Defense"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/director-of-workforce-and-economic-development/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Director of Workforce and Economic Development",
-   "organization": "",
-   "locations": [
-    "Kilgore, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/director-of-workforce-and-economic-development/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Director of Workforce and Economic Development Director of Workforce and Economic Development Director of Workforce and Economic Development East Texas Council of Governments (ETCOG) | Kilgore, Texas The East Texas Council of Governments",
-   "score": 0,
-   "matched_terms": [
-    "-director"
-   ],
-   "sector": "Regional Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/director-of-data-analytics-research/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Director of Data Analytics & Research",
-   "organization": "",
-   "locations": [
-    "Texas"
-   ],
-   "remote": true,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/director-of-data-analytics-research/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Director of Data Analytics & Research Director of Data Analytics & Research The Director of Data Analytics & Research provides strategic leadership and oversight of the Houston-Galveston Area Council's (H-GAC) Data Analytics & Research (",
-   "score": 0,
-   "matched_terms": [
-    "automation",
-    "training",
-    "-director"
-   ],
-   "sector": "Regional Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/air-quality-conformity-analyst/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Air Quality Conformity Analyst",
-   "organization": "",
-   "locations": [
-    "San Antonio, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/air-quality-conformity-analyst/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Air Quality Conformity Analyst Air Quality Conformity Analyst At the Alamo Area Metropolitan Planning Organization (AAMPO), we are dedicated to designing safe, efficient, and sustainable transportation systems for our community. As a lea",
-   "score": 0,
-   "matched_terms": [],
-   "sector": "Regional Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/public-involvement-manager/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Public Involvement Manager",
-   "organization": "",
-   "locations": [
-    "Texas"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/public-involvement-manager/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Public Involvement Manager Public Involvement Manager At the Alamo Area Metropolitan Planning Organization (AAMPO), we are dedicated to designing safe, efficient, and sustainable transportation systems for our community. As a leading MPO",
-   "score": 0,
-   "matched_terms": [
-    "-manager"
-   ],
-   "sector": "Regional Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/executive-director-2/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Executive Director",
-   "organization": "",
-   "locations": [
-    "Lufkin, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/executive-director-2/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Executive Director Executive Director The Deep East Texas Council of Governments and Economic Development District (DETCOG) is seeking a candidate to fill the position of Executive Director in early 2027. The Executive Director is the ch",
-   "score": 0,
-   "matched_terms": [
-    "address",
-    "-director"
-   ],
-   "sector": "Regional Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/director-of-finance/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Director of Finance",
-   "organization": "",
-   "locations": [
-    "Texas"
-   ],
-   "remote": false,
-   "pay_min": 84182,
-   "pay_max": 115374,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/director-of-finance/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Director of Finance Director of Finance DETCOG Director of Finance POSITION: Director of Finance REPORTS TO: Executive Director FLSA STATUS: EXEMPT FULL TIME BASIC FUNCTION: The Director of Finance performs highly advanced policy adminis",
-   "score": 0,
-   "matched_terms": [
-    "training",
-    "-director"
-   ],
-   "sector": "Regional Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/intern-fiscal-management-project-support/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Intern- Fiscal Management & Project Support",
-   "organization": "",
-   "locations": [
-    "Arlington, TX"
-   ],
-   "remote": false,
-   "pay_min": 35568,
-   "pay_max": 35568,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/intern-fiscal-management-project-support/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Intern- Fiscal Management & Project Support Intern- Fiscal Management & Project Support Job Title-Intern \u2013 Fiscal Management and Project Support Job Type-Temporary Category-Internships Location-NCTCOG - ARLINGTON, TX 76005 US (Primary) T",
-   "score": 0,
-   "matched_terms": [
-    "address",
-    "workflow",
-    "-intern"
-   ],
-   "sector": "Regional Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/senior-administrative-assistant-transportation-department/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Senior Administrative Assistant \u2013 Transportation Department",
-   "organization": "",
-   "locations": [
-    "Arlington, TX"
-   ],
-   "remote": false,
-   "pay_min": 49022,
-   "pay_max": 49022,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/senior-administrative-assistant-transportation-department/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Senior Administrative Assistant \u2013 Transportation Department Senior Administrative Assistant \u2013 Transportation Department Job Title-Senior Administrative Assistant \u2013 Transportation Department Job Type-Full-Time Category-Administrative Supp",
-   "score": 0,
-   "matched_terms": [
-    "address",
-    "-senior"
-   ],
-   "sector": "Transportation"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/community-development-director-city-of-tomball/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Community Development Director- City of Tomball",
-   "organization": "",
-   "locations": [
-    "Texas"
-   ],
-   "remote": false,
-   "pay_min": 116480,
-   "pay_max": 145600,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/community-development-director-city-of-tomball/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Community Development Director- City of Tomball Community Development Director- City of Tomball As a senior leader in our City\u2019s executive team, the Community Development Director will have the opportunity to shape the future of our comm",
-   "score": 0,
-   "matched_terms": [
-    "-director"
-   ],
-   "sector": "Regional Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/accounting-technician/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Accounting Technician",
-   "organization": "",
-   "locations": [
-    "Texas"
-   ],
-   "remote": false,
-   "pay_min": 43618,
-   "pay_max": 43618,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/accounting-technician/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Accounting Technician Accounting Technician This is a non-supervisory position at Alamo Area Council of Governments that will primarily be responsible for accounts receivable, accounts payable, payroll support/backup, and accountant supp",
-   "score": 0,
-   "matched_terms": [],
-   "sector": "Regional Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/senior-accountant-iv/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Senior Accountant IV",
-   "organization": "",
-   "locations": [
-    "Texas"
-   ],
-   "remote": false,
-   "pay_min": 63000,
-   "pay_max": 70000,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/senior-accountant-iv/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Senior Accountant IV Senior Accountant IV CAPCOG Title Senior Accountant IV Position Number FIN_08 Reports to Director of Finance Division Finance Employment Category Regular-Full Time GENERAL DESCRIPTION Performs complex (journal-level)",
-   "score": 0,
-   "matched_terms": [
-    "-senior"
-   ],
-   "sector": "Regional Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/lindale-city-manager/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Lindale City Manager",
-   "organization": "",
-   "locations": [
-    "Texas"
-   ],
-   "remote": false,
-   "pay_min": 127000,
-   "pay_max": 166000,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/lindale-city-manager/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Lindale City Manager Lindale City Manager The City of Lindale is seeking applicants for the role of City Manager. Lindale is a member of the East Texas Council of Governments, partnering with ETCOG to fill this position as part of our Ex",
-   "score": 0,
-   "matched_terms": [
-    "-manager"
-   ],
-   "sector": "Regional Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/executive-director/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Executive Director",
-   "organization": "",
-   "locations": [
-    "Houston, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/executive-director/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Executive Director Executive Director Executive Director Houston-Galveston Area Council (H-GAC) Houston, Texas Mackenzie Eason & Associates has been retained by the Houston-Galveston Area Council (H-GAC) to recruit its next Executive Dir",
-   "score": 0,
-   "matched_terms": [
-    "address",
-    "-director"
-   ],
-   "sector": "Regional Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/principal-planner-air-quality/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Principal Planner- Air Quality",
-   "organization": "",
-   "locations": [
-    "Environmental Protection Agency, TX"
-   ],
-   "remote": false,
-   "pay_min": 95000,
-   "pay_max": 123000,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/principal-planner-air-quality/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Principal Planner- Air Quality Principal Planner- Air Quality About the Houston-Galveston Area Council The Houston-Galveston Area Council is one of the largest regional planning commissions in the country, with a diverse service area of ",
-   "score": 0,
-   "matched_terms": [
-    "address",
-    "-principal"
-   ],
-   "sector": "Regional Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/alamo-area-short-range-transportation-planner/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Alamo Area: Short-Range Transportation Planner",
-   "organization": "",
-   "locations": [
-    "San Antonio, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/alamo-area-short-range-transportation-planner/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Alamo Area: Short-Range Transportation Planner Alamo Area: Short-Range Transportation Planner The Alamo Area Metropolitan Planning Organization (AAMPO) seeks a SHORT-RANGE TRANSPORTATION PLANNER to develop, maintain, track, and analyze i",
-   "score": 0,
-   "matched_terms": [],
-   "sector": "Transportation"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/houston-galveston-area-council-manager-human-services/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Houston-Galveston Area Council, Manager: Human Services",
-   "organization": "",
-   "locations": [
-    "Texas"
-   ],
-   "remote": false,
-   "pay_min": 92600,
-   "pay_max": 114000,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/houston-galveston-area-council-manager-human-services/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Houston-Galveston Area Council, Manager: Human Services Houston-Galveston Area Council, Manager: Human Services The Manager is responsible for leading and coaching employees in certain programs, grants or support services, managing and a",
-   "score": 0,
-   "matched_terms": [
-    "training",
-    "-manager"
-   ],
-   "sector": "Regional Government"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/transportation-planning-program-manager/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "TRANSPORTATION PLANNING PROGRAM MANAGER",
-   "organization": "",
-   "locations": [
-    "San Antonio, TX"
-   ],
-   "remote": false,
-   "pay_min": null,
-   "pay_max": null,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/transportation-planning-program-manager/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb TRANSPORTATION PLANNING PROGRAM MANAGER TRANSPORTATION PLANNING PROGRAM MANAGER The Alamo Area Metropolitan Planning Organization (AAMPO) seeks a motivated, well organized, detailed-oriented TRANSPORTATION PLANNING PROGRAM MANAGER. The i",
-   "score": 0,
-   "matched_terms": [
-    "address",
-    "workflow",
-    "training",
-    "-manager"
-   ],
-   "sector": "Transportation"
-  },
-  {
-   "id": "Texas Regional Councils (COGs)|https://txregionalcouncil.org/job/accountant-major-program/",
-   "source": "Texas Regional Councils (COGs)",
-   "title": "Accountant - Major Program",
-   "organization": "",
-   "locations": [
-    "Bryan, TX"
-   ],
-   "remote": false,
-   "pay_min": 55000,
-   "pay_max": 65000,
-   "grade": "",
-   "posted": "",
-   "closes": "",
-   "url": "https://txregionalcouncil.org/job/accountant-major-program/",
-   "summary": "Texas Association of Regional Councils Search for: Jobs Contact Us Regional Councils Regional Programs Community and Economic Development Criminal Justice Emergency Communications Emergency Preparedness Financial Transparency and Reports Health and Human Services Municipal Solid Waste News About Us Associate Member Affiliates Non-Discrimination Notice Home \u00bb \u00bb Accountant - Major Program Accountant - Major Program Job Description For assigned programs, serves as the Primary Point of contact for the Finance Department with Program Management. Provides reports with analysis including Cost Analysi",
-   "score": 0,
-   "matched_terms": [],
-   "sector": "Regional Government"
   },
   {
    "id": "City of Fort Worth|https://boards.greenhouse.io/cityoffortworth/jobs/8236459003?gh_jid=8236459003",
